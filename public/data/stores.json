@@ -9687,6 +9687,36 @@
       "verification": true,
       "disabled": false,
       "verificationNote": "使用者指定 Threads 帳號收錄。依伺服器查證的官方個人頁，店名為洄嶼，地址為臺中市東區互助街40號；依簡介所列早午餐及客製餐盒歸為正餐。已比對名冊（含下架紀錄）的店名、地址及社群帳號，未發現重複。未查得可確認的官方 Facebook 或 Instagram。"
+    },
+    {
+      "id": "kau-kuai-life",
+      "name": "狡怪飯丸",
+      "address": "臺南市中西區民權路一段78號",
+      "addressSource": "https://www.google.com/searchviewer/10?output=search&sa=X&svid=CCYSKSonOiUweDM0NmU3NzViMGYyMDM5MTE6MHhiMTAxNTQ3Y2FmNDE0Nzk0GAo&ved=2ahUKEwjSk6yclKCYAxX4J7wBHXpkDOAQsrgEegUIABD3AQ",
+      "category": "小吃",
+      "latlng": {
+        "lat": 22.990096400561,
+        "lng": 120.20996797626
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/67-%E6%B0%91%E6%AC%8A%E8%B7%AF.csv",
+      "coordinateNote": "OpenStreetMap 查詢未取得可核對的門牌結果。採用標示源自 TGOS 的公開門牌 CSV，取臺南市中西區民權路一段78號（資料列舊里名萬昌里）的 X 為經度、Y 為緯度；此為門牌定位點，非店家入口實測點。",
+      "social": {
+        "threads": "https://www.threads.com/@kau.kuai.life",
+        "instagram": "https://www.instagram.com/kau.kuai.life/"
+      },
+      "visitNote": "以臺南16號越光米製作飯丸，有虱目魚、肉酥皮蛋等口味，另供應臺灣紅茶與蕎麥茶。",
+      "shopPhoto": {
+        "url": "./media/library/kau-kuai-life/logo.webp?v=1d350570a4dc88f2",
+        "source": "https://www.threads.com/@kau.kuai.life",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 kau.kuai.life 的 hd_profile_pic_versions"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "verificationNote": "使用者指定 Threads 帳號收錄；伺服器查證的個人頁名稱為狡怪飯丸，簡介主打飯丸與臺灣茶，沿用小吃分類。Google 商家卡與夏祭民主線活動店家頁均列民權路一段78號。Google 商家網站欄及國家電影及視聽文化中心館慶活動頁（https://www.tfai.org.tw/zh/program/detail/2c9680829be501b8019cff308d3e01f8）均連至同一 Instagram 帳號。未取得可確認的官方 Facebook。已比對名冊（含下架紀錄）的店名、地址與社群帳號，未發現重複。"
     }
   ]
 }
