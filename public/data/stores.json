@@ -9717,6 +9717,32 @@
       "verification": true,
       "disabled": false,
       "verificationNote": "使用者指定 Threads 帳號收錄；伺服器查證的個人頁名稱為狡怪飯丸，簡介主打飯丸與臺灣茶，沿用小吃分類。Google 商家卡與夏祭民主線活動店家頁均列民權路一段78號。Google 商家網站欄及國家電影及視聽文化中心館慶活動頁（https://www.tfai.org.tw/zh/program/detail/2c9680829be501b8019cff308d3e01f8）均連至同一 Instagram 帳號。未取得可確認的官方 Facebook。已比對名冊（含下架紀錄）的店名、地址與社群帳號，未發現重複。"
+    },
+    {
+      "id": "ichijiku-cafe-and-living",
+      "name": "珈琲無花果 ichijiku cafe & living",
+      "address": "臺北市大同區安西街19號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0597559,
+        "lng": 121.510088
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=25.0597559%2C121.510088&query_place_id=ChIJ_1xNQ0mpQjQRtCu3WCjMsBc",
+      "coordinateNote": "取自使用者提供的 Google Maps 短網址轉址中的店家地點座標（!3d25.0597559、!4d121.510088），與 Corner 同門牌店家頁的導航連結一致。",
+      "social": {
+        "facebook": "https://www.facebook.com/ichijikucafeandliving/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/ichijiku-cafe-and-living/logo.webp?v=631aaece46403013",
+        "source": "https://www.facebook.com/ichijikucafeandliving/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；珈琲無花果Ichijiku Cafe & Living | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 599 × 599。"
+      }
     }
   ]
 }
