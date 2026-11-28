@@ -6725,7 +6725,10 @@
         "lng": 120.7153141
       },
       "coordinateSource": "https://maps.app.goo.gl/REUiY7xYk3G6TvUW8",
-      "social": {},
+      "social": {
+        "instagram": "https://www.instagram.com/zali_breakfast520/",
+        "threads": "https://www.threads.com/@zali_breakfast520"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：總匯三明治、招牌漢堡、早日奶茶、黑胡椒里肌蛋吐司、培根蛋餅。"
@@ -8922,7 +8925,11 @@
         "lng": 120.7034874
       },
       "coordinateSource": "https://maps.app.goo.gl/5jPy1j1oGQju7vRx9",
-      "social": {},
+      "social": {
+        "instagram": "https://www.instagram.com/ru_mo_pain/",
+        "threads": "https://www.threads.com/@ru_mo_pain",
+        "facebook": "https://www.facebook.com/husbandandwifebakery/"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：招牌白吐司、明太子法國、酸種麵包、蛋黃酥。"
