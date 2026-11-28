@@ -9743,6 +9743,34 @@
         "checkedAt": "2026-11-29",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；珈琲無花果Ichijiku Cafe & Living | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 599 × 599。"
       }
+    },
+    {
+      "id": "shimami-tw",
+      "name": "SHIMAMI ⛁ 島三製作",
+      "address": "台南市東區長榮路三段50巷4號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 22.9934205,
+        "lng": 120.2221962
+      },
+      "coordinateSource": "https://ifoodie.tw/post/68aa9c73eb74c48a2b461b8d-%E5%90%83-%E5%8F%B0%E5%8D%97%E5%B8%82-%E7%BE%8E%E9%A3%9F-%E6%9D%B1%E5%8D%80-%E5%B3%B6%E4%B8%89%E8%A3%BD%E4%BD%9C-SHI",
+      "coordinateNote": "愛食記店家食記的 Google Maps「檢視較大的地圖」連結在 q=loc 參數明示該門牌的座標，門牌與官網一致；未採用地圖視窗中心。",
+      "social": {
+        "instagram": "https://www.instagram.com/shimami.tw/",
+        "threads": "https://www.threads.com/@shimami.tw",
+        "website": "https://shimamitw.com/"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/shimami-tw/logo.webp?v=34aee4a0e328820e",
+        "source": "https://www.threads.com/@shimami.tw",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 shimami.tw 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
