@@ -3360,8 +3360,12 @@
         "text": "採預約制，請透過官方LINE提前預約；暫無固定公休日。起始營業時間待確認，實際可約時段及其他時間預約請洽店家。"
       },
       "shopPhoto": {
-        "url": "./media/library/chun-massage/logo.webp",
-        "status": "verified"
+        "url": "./media/library/chun-massage/logo.webp?v=9866821ba166e81d",
+        "status": "verified",
+        "source": "https://www.threads.com/@chun_massage",
+        "platform": "threads",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 chun_massage 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       },
       "social": {
         "instagram": "https://www.instagram.com/chun_massage/",
@@ -3369,7 +3373,7 @@
       },
       "verification": false,
       "visitNote": "舒筋活絡🌿肌肉回復🌿\n深層放鬆🌿疲勞消除🌿\n💪🏻💪🏻💪🏻\n春舒壓是個人工作室\n目前只有春一位男師傅喔👤\n💆🏻‍♂️💆🏻‍♀️💆🏻\n服務項目請查看價目表\n請至官方LINE預約⬇️謝謝😘",
-      "verificationNote": "使用者指定收錄，verification依本次指示設為JSON布林值false。查證子代理與主代理核對官方Threads及Instagram，顯示名均為春·舒壓按摩工作室chun_massage，介紹為個人按摩工作室，沿用日常生活分類；兩個官方社群的LINE預約短鏈均導向@939xuiwt。Instagram貼文確認高雄市阿蓮區忠孝路352號，Threads個人頁「導航按我」連結指向同門牌並列A2室。已比對全部146筆既有紀錄（含disabled）的店名、地址及社群，未發現重複。Facebook未確認，留空。"
+      "verificationNote": "使用者指定收錄，verification依本次指示設為JSON布林值false。查證子代理與主代理核對官方Threads及Instagram，顯示名均為春·舒壓按摩工作室chun_massage，介紹為個人按摩工作室，沿用日常生活分類；兩個官方社群的LINE預約短鏈均導向@939xuiwt。Instagram貼文確認高雄市阿蓮區忠孝路352號，Threads個人頁「導航按我」連結指向同門牌並列A2室。已比對全部146筆既有紀錄（含disabled）的店名、地址及社群，未發現重複。Facebook未確認，留空。本次使用者提供的 Google Maps 短網址轉址至同名地點（識別碼 /g/11w8lw5ly4）；台派店家名錄高雄第3374筆的公開搜尋索引同列店名、忠孝路352號A2室及 @chun_massage。比對本次名冊（含下架紀錄）後確認為既有 chun-massage，不另新增。"
     },
     {
       "id": "smoko-salad-bar",
