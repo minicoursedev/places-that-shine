@@ -3644,7 +3644,9 @@
         "status": "verified"
       },
       "social": {
-        "facebook": "https://www.facebook.com/61552790738076"
+        "facebook": "https://www.facebook.com/61552790738076",
+        "instagram": "https://www.instagram.com/yuantea2200/",
+        "threads": "https://www.threads.com/@yuantea2200"
       },
       "verification": false,
       "verificationNote": "使用者提供官網指定收錄，新增店家verification依本次指示設為JSON布林值false。查證子代理及主代理核對官網，店名為原韻茶庄，頁尾明列烏日區三榮北一路19-21號為品茶地址，並要求提前預約；非僅以公司登記推定對外地址。官網「追蹤原韻茶庄」實際連至Facebook帳號61552790738076，該頁名稱為梨山原韻茶庄，與官網及Logo相符。依茶葉、茶包與茶具販售及預約品茶內容歸甜點飲料。已比對全部157筆既有紀錄（含disabled）的店名、地址與社群，未發現重複。未找到可確認的官方Instagram或Threads，留空。"
@@ -9081,7 +9083,9 @@
       },
       "coordinateSource": "https://maps.app.goo.gl/E8eTHeo8rD3e2Mo6A",
       "social": {
-        "threads": "https://www.threads.com/@47canteen"
+        "threads": "https://www.threads.com/@47canteen",
+        "facebook": "https://www.facebook.com/47canteen/",
+        "instagram": "https://www.instagram.com/47canteen/"
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」。使用者指定補入 Threads；伺服器查證 @47canteen 的公開個人頁名稱為「肆柒 預約制料理食堂」，簡介列臺中市西區五權六街79-2號，與指定店家頁及台派店家名錄（第2160筆）的門牌相符，確認為既有紀錄。未取得可確認的官方 Facebook 或 Instagram 網址。",
@@ -9124,7 +9128,9 @@
         "lng": 120.6972309
       },
       "coordinateSource": "https://maps.app.goo.gl/o955kCNxqjTh9Zhe7",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/woofon/"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：牛奶豆腐鍋燒、韓式泡菜豆腐鍋燒、日式豆腐鍋燒。"
@@ -9140,7 +9146,8 @@
       },
       "coordinateSource": "https://maps.app.goo.gl/NFjqF8h21q8fMe7u5",
       "social": {
-        "instagram": "https://www.instagram.com/house157_eatery/"
+        "instagram": "https://www.instagram.com/house157_eatery/",
+        "facebook": "https://www.facebook.com/100063632245376/"
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
@@ -9158,7 +9165,8 @@
       "coordinateSource": "https://maps.app.goo.gl/GRLz7csfPVxSpfCw5",
       "social": {
         "instagram": "https://www.instagram.com/sunnybageltw/",
-        "threads": "https://www.threads.com/@sunnybageltw"
+        "threads": "https://www.threads.com/@sunnybageltw",
+        "facebook": "https://www.facebook.com/sunnybagel02/"
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
@@ -9174,7 +9182,11 @@
         "lng": 120.6807456
       },
       "coordinateSource": "https://maps.app.goo.gl/1u9vSECQyzRpLFFy7",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/100083139348377/",
+        "instagram": "https://www.instagram.com/big_gg_boss/",
+        "threads": "https://www.threads.com/@big_gg_boss"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：三角骨、雞腿、無骨雞丁、米雞。"
@@ -9240,7 +9252,11 @@
         "lng": 120.6758482
       },
       "coordinateSource": "https://maps.app.goo.gl/H6eXaQrNrycnbyxV9",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/southcafe158/",
+        "instagram": "https://www.instagram.com/south_legend_cafe/",
+        "threads": "https://www.threads.com/@south_legend_cafe"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：費南雪、焦糖香草布丁、手沖咖啡。"
@@ -9255,7 +9271,11 @@
         "lng": 120.6637532
       },
       "coordinateSource": "https://maps.app.goo.gl/vgkCSayy1N2Fnxbq8",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/61558039514713/",
+        "instagram": "https://www.instagram.com/men_men_cake/",
+        "threads": "https://www.threads.com/@men_men_cake"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：雞蛋糕愛（牽絲起司）、（原味奶酥）、桂花烏龍茶。"
@@ -9272,7 +9292,8 @@
       "coordinateSource": "https://maps.app.goo.gl/yxzACavCfC4CmMYi7",
       "social": {
         "instagram": "https://www.instagram.com/sanshi0704/",
-        "threads": "https://www.threads.com/@sanshi0704"
+        "threads": "https://www.threads.com/@sanshi0704",
+        "facebook": "https://www.facebook.com/sanshi0704/"
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
@@ -9308,7 +9329,9 @@
       },
       "coordinateSource": "https://maps.app.goo.gl/3YdvJMyRGY7n9m2b7",
       "social": {
-        "instagram": "https://www.instagram.com/guavabookstore/"
+        "instagram": "https://www.instagram.com/guavabookstore/",
+        "facebook": "https://www.facebook.com/guavabookstw/",
+        "threads": "https://www.threads.com/@guavabooks.2486"
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
@@ -9343,7 +9366,9 @@
         "lng": 120.5891778
       },
       "coordinateSource": "https://maps.app.goo.gl/abfE7iG55fhALFM26",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/61553262225450/"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：雪藏紅豆鬆餅、柚韻茶敘。"
