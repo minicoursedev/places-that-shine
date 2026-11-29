@@ -5851,7 +5851,7 @@
         "threads": "https://www.threads.com/@pegcoffee"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "bonicacafe",
@@ -6216,18 +6216,21 @@
     },
     {
       "id": "goodman-home-to",
-      "name": "好人好室咖啡廳／好土書店",
+      "name": "好人好室 × 七二聚場",
       "address": "臺北市中山區中山北路二段72巷18-1號3樓",
       "addressSource": "https://www.taipeiface.com/2024/events/preview/975.html",
-      "category": "書店",
+      "category": "咖啡廳",
       "latlng": {
         "lat": 25.05699893,
         "lng": 121.52159276
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "visitNote": "好人好室位於中山北路二段72巷18-1號3樓。好土書店位於同巷20號1樓。",
-      "disabled": true
+      "visitNote": "位於中山北路二段72巷18-1號3樓，與七二聚場共用空間。",
+      "disabled": false,
+      "social": {
+        "facebook": "https://www.facebook.com/hoursinhouse/"
+      }
     },
     {
       "id": "gashapon-duke",
@@ -6554,7 +6557,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "boven-magazine-library-taipei",
@@ -9828,6 +9831,503 @@
         "checkedAt": "2026-11-29",
         "note": "未找到可確認屬於該店的官方社群個人頁，無法驗證頭像。"
       }
+    },
+    {
+      "id": "duck-noodles",
+      "name": "鴨香飽",
+      "address": "臺北市內湖區內湖路一段285巷59弄3號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.08376911,
+        "lng": 121.5671419
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/DuckNoodles/",
+        "instagram": "https://www.instagram.com/duck_noodles_/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E9%B4%A8%E9%A6%99%E9%A3%BD+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5285%E5%B7%B759%E5%BC%843%E8%99%9F",
+        "https://page.line.me/474fudgm",
+        "https://jeterbecky.pixnet.net/blog/posts/10355741663"
+      ],
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 10:30–20:00\n週日公休，連續假日依店家公告。",
+        "source": "https://page.line.me/474fudgm"
+      },
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E9%B4%A8%E9%A6%99%E9%A3%BD+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5285%E5%B7%B759%E5%BC%843%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "080910-shop",
+      "name": "八九十手作",
+      "address": "臺北市內湖區康寧路三段99巷17弄28之1號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.07289919,
+        "lng": 121.60996705
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/080910shop/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E4%B9%9D%E5%8D%81%E6%89%8B%E4%BD%9C+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%BA%B7%E5%AF%A7%E8%B7%AF%E4%B8%89%E6%AE%B599%E5%B7%B717%E5%BC%8428%E4%B9%8B1%E8%99%9F",
+        "https://openchat.line.me/tw/cover/5h7MoD4Sy6_Bn3W1oFe_nvZsX3WVXayhS_TtnAxmp5EylKdMmwfvH9tpMuI"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E4%B9%9D%E5%8D%81%E6%89%8B%E4%BD%9C+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%BA%B7%E5%AF%A7%E8%B7%AF%E4%B8%89%E6%AE%B599%E5%B7%B717%E5%BC%8428%E4%B9%8B1%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "ms-lazy-bird",
+      "name": "懶的鳥小姐",
+      "address": "臺北市內湖區東湖路113巷5弄21號1樓",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.06928064,
+        "lng": 121.61451018
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/Ms.LazyBird/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E6%87%B6%E7%9A%84%E9%B3%A5%E5%B0%8F%E5%A7%90+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%9D%B1%E6%B9%96%E8%B7%AF113%E5%B7%B75%E5%BC%8421%E8%99%9F1%E6%A8%93",
+        "https://www.friendlystore.taipei/store/tw/pg1/3/company/8410",
+        "https://customer.posky.net/store/44a3a694-972c-4d98-a86c-8c721058291e/menu?openExternalBrowser=1"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E6%87%B6%E7%9A%84%E9%B3%A5%E5%B0%8F%E5%A7%90+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%9D%B1%E6%B9%96%E8%B7%AF113%E5%B7%B75%E5%BC%8421%E8%99%9F1%E6%A8%93",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "moosi-douhua",
+      "name": "木西製甜所",
+      "address": "臺北市南港區舊莊街一段3巷36號1樓",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.04261927,
+        "lng": 121.61861153
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100093084354615",
+        "instagram": "https://www.instagram.com/moosi_douhua/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E8%A5%BF%E8%A3%BD%E7%94%9C%E6%89%80+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E8%88%8A%E8%8E%8A%E8%A1%97%E4%B8%80%E6%AE%B53%E5%B7%B736%E8%99%9F1%E6%A8%93",
+        "https://lin.ee/qH0YuzG",
+        "https://nowhot01.com/moosi-sweet-factory/",
+        "https://vocus.cc/article/6ad8685cfd89780001d7e3d0"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E8%A5%BF%E8%A3%BD%E7%94%9C%E6%89%80+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E8%88%8A%E8%8E%8A%E8%A1%97%E4%B8%80%E6%AE%B53%E5%B7%B736%E8%99%9F1%E6%A8%93",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "book-cafe-miao-donut",
+      "name": "書與咖啡&喵甜圈",
+      "address": "臺北市南港區研究院路二段7之8號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.04682644,
+        "lng": 121.61551991
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/226435114162830/",
+        "instagram": "https://www.instagram.com/bookcafe27827530/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E6%9B%B8%E8%88%87%E5%92%96%E5%95%A1%26%E5%96%B5%E7%94%9C%E5%9C%88+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E7%A0%94%E7%A9%B6%E9%99%A2%E8%B7%AF%E4%BA%8C%E6%AE%B57%E4%B9%8B8%E8%99%9F",
+        "https://food.timetables.tw/restaurant/ChIJ1ZAwuFqrQjQREgLj6Squj9U/",
+        "https://www.beauty321.com/amp/post/68896"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E6%9B%B8%E8%88%87%E5%92%96%E5%95%A1%26%E5%96%B5%E7%94%9C%E5%9C%88+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E7%A0%94%E7%A9%B6%E9%99%A2%E8%B7%AF%E4%BA%8C%E6%AE%B57%E4%B9%8B8%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "lost-alley-cafe",
+      "name": "陋巷咖啡廳",
+      "address": "臺北市南港區忠孝東路七段487巷5號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.05309079,
+        "lng": 121.61154312
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100085888092679",
+        "instagram": "https://www.instagram.com/lost.alley_cafe/"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E9%99%8B%E5%B7%B7%E5%92%96%E5%95%A1%E5%BB%B3+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%B8%83%E6%AE%B5487%E5%B7%B75%E8%99%9F",
+        "https://www.104.com.tw/company/1a2x6bnwpo",
+        "https://ha-blog.tw/54-254044-20250815/"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E9%99%8B%E5%B7%B7%E5%92%96%E5%95%A1%E5%BB%B3+%E8%87%BA%E5%8C%97%E5%B8%82%E5%8D%97%E6%B8%AF%E5%8D%80%E5%BF%A0%E5%AD%9D%E6%9D%B1%E8%B7%AF%E4%B8%83%E6%AE%B5487%E5%B7%B75%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "a-tsai-mushroom-pork-soup",
+      "name": "阿財香菇肉羹",
+      "address": "臺北市內湖區內湖路二段426號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.08328864,
+        "lng": 121.59204766
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "臺北市門牌位置資料同址的 TWD97 座標轉為 WGS84。",
+      "social": {},
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%B2%A1%E9%A6%99%E8%8F%87%E8%82%89%E7%BE%B9+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5426%E8%99%9F",
+        "https://www.ubereats.com/tw/store/%E9%98%BF%E8%B2%A1%E9%A6%99%E8%8F%87%E8%82%89%E7%BE%B9/jwMcT-PsWYasS5II-tkG4Q",
+        "https://www.findcompany.com.tw/%E5%AE%8F%E8%B2%A1%E8%82%89%E7%BE%B9"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%B2%A1%E9%A6%99%E8%8F%87%E8%82%89%E7%BE%B9+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5426%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "supei-kitchen-neihu",
+      "name": "素配灶咖（內湖店）",
+      "address": "臺北市內湖區內湖路二段424號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.08326096,
+        "lng": 121.59201276
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "facebook": "https://www.facebook.com/vspkitchen/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "週二、三、五至日 11:00–19:30\n週一、四公休。",
+        "source": "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E9%85%8D%E7%81%B6%E5%92%96%EF%BC%88%E5%85%A7%E6%B9%96%E5%BA%97%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5424%E8%99%9F"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E9%85%8D%E7%81%B6%E5%92%96%EF%BC%88%E5%85%A7%E6%B9%96%E5%BA%97%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5424%E8%99%9F",
+        "https://www.foodpanda.com.tw/restaurant/j5tv/su-pei-zao-ka-tai-bei-nei-hu-dian",
+        "https://vege.club/taipei-vegetarian-restaurants/"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E9%85%8D%E7%81%B6%E5%92%96%EF%BC%88%E5%85%A7%E6%B9%96%E5%BA%97%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%BA%8C%E6%AE%B5424%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "apang-shoubo",
+      "name": "阿龐師手撥法養生堂",
+      "address": "臺北市內湖區成功路四段303號",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 25.08448712,
+        "lng": 121.59802619
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {},
+      "openingHours": {
+        "status": "verified",
+        "text": "週一、二、四、五 09:00–12:00、14:30–17:00、19:00–22:00\n週三 14:30–17:00、19:00–22:00\n週六 09:00–12:00、14:30–17:00\n週日公休。",
+        "source": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%BE%90%E5%B8%AB%E6%89%8B%E6%92%A5%E6%B3%95%E9%A4%8A%E7%94%9F%E5%A0%82+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E5%9B%9B%E6%AE%B5303%E8%99%9F"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%BE%90%E5%B8%AB%E6%89%8B%E6%92%A5%E6%B3%95%E9%A4%8A%E7%94%9F%E5%A0%82+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E5%9B%9B%E6%AE%B5303%E8%99%9F",
+        "https://www.twinfoo.com/post/44113.html"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%BE%90%E5%B8%AB%E6%89%8B%E6%92%A5%E6%B3%95%E9%A4%8A%E7%94%9F%E5%A0%82+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%88%90%E5%8A%9F%E8%B7%AF%E5%9B%9B%E6%AE%B5303%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "two-dots-neihu",
+      "name": "兩點（手作茶飲＋車輪餅）",
+      "address": "臺北市內湖區內湖路一段425號1樓右室",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.08148921,
+        "lng": 121.57151309
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "facebook": "https://www.facebook.com/Twodots2018/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週五 11:00–20:00\n週六 11:00–18:20\n週日 12:00–17:00。",
+        "source": "https://www.google.com/maps/search/?api=1&query=%E5%85%A9%E9%BB%9E%EF%BC%88%E6%89%8B%E4%BD%9C%E8%8C%B6%E9%A3%B2%EF%BC%8B%E8%BB%8A%E8%BC%AA%E9%A4%85%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5425%E8%99%9F1%E6%A8%93%E5%8F%B3%E5%AE%A4"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E5%85%A9%E9%BB%9E%EF%BC%88%E6%89%8B%E4%BD%9C%E8%8C%B6%E9%A3%B2%EF%BC%8B%E8%BB%8A%E8%BC%AA%E9%A4%85%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5425%E8%99%9F1%E6%A8%93%E5%8F%B3%E5%AE%A4",
+        "https://tpxihu.tw/2026_bubble_tea/goodfood2026/",
+        "https://www.104.com.tw/company/1a2x6bkkkm",
+        "https://footinder.com.tw/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80/17628/"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E5%85%A9%E9%BB%9E%EF%BC%88%E6%89%8B%E4%BD%9C%E8%8C%B6%E9%A3%B2%EF%BC%8B%E8%BB%8A%E8%BC%AA%E9%A4%85%EF%BC%89+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5425%E8%99%9F1%E6%A8%93%E5%8F%B3%E5%AE%A4",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "timama-kitchen",
+      "name": "Timama Kitchen",
+      "address": "臺北市內湖區江南街71巷16弄32號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0755555,
+        "lng": 121.57746271
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "facebook": "https://www.facebook.com/timama2008/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 11:00–15:00、17:00–20:00\n週日公休。",
+        "source": "https://www.google.com/maps/search/?api=1&query=Timama+Kitchen+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B1%9F%E5%8D%97%E8%A1%9771%E5%B7%B716%E5%BC%8432%E8%99%9F"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=Timama+Kitchen+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B1%9F%E5%8D%97%E8%A1%9771%E5%B7%B716%E5%BC%8432%E8%99%9F",
+        "https://www.woowa.tw/restaurant/7281",
+        "https://smiletaiwan.cw.com.tw/article/8969"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=Timama+Kitchen+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B1%9F%E5%8D%97%E8%A1%9771%E5%B7%B716%E5%BC%8432%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "kaffaforest",
+      "name": "自家屋珈琲焙煎所",
+      "address": "臺北市內湖區內湖路一段437巷4弄2號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.08175843,
+        "lng": 121.57210888
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "facebook": "https://www.facebook.com/kaffaforest/",
+        "instagram": "https://www.instagram.com/kaffaforest/",
+        "website": "https://kaffaforest.zeabur.app/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週五 08:30–16:00\n週六 09:00–15:00\n週日公休。",
+        "source": "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E5%AE%B6%E5%B1%8B%E7%8F%88%E7%90%B2%E7%84%99%E7%85%8E%E6%89%80+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5437%E5%B7%B74%E5%BC%842%E8%99%9F"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E5%AE%B6%E5%B1%8B%E7%8F%88%E7%90%B2%E7%84%99%E7%85%8E%E6%89%80+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5437%E5%B7%B74%E5%BC%842%E8%99%9F",
+        "https://kaffaforest.zeabur.app/",
+        "https://marsfood.tw/zijiawu-coffee/"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E5%AE%B6%E5%B1%8B%E7%8F%88%E7%90%B2%E7%84%99%E7%85%8E%E6%89%80+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5437%E5%B7%B74%E5%BC%842%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "chill-cafe-neihu",
+      "name": "CHILL CAFE 去喝咖啡",
+      "address": "臺北市內湖區江南街115號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.07637354,
+        "lng": 121.57609509
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "facebook": "https://www.facebook.com/1958680554432271"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=CHILL+CAFE+%E5%8E%BB%E5%96%9D%E5%92%96%E5%95%A1+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B1%9F%E5%8D%97%E8%A1%97115%E8%99%9F1%E6%A8%93",
+        "https://www.foodpanda.com.tw/chain/cd8qc/chill-cafe-qiu-ka-pei",
+        "https://www.cafeography.com/taiwan/taipei/neihu-nangang",
+        "https://www.facebook.com/1958680554432271"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=CHILL+CAFE+%E5%8E%BB%E5%96%9D%E5%92%96%E5%95%A1+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B1%9F%E5%8D%97%E8%A1%97115%E8%99%9F1%E6%A8%93",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "and-whisky",
+      "name": "安德威洋酒",
+      "address": "臺北市內湖區港墘路73號",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 25.08100961,
+        "lng": 121.57820211
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "依臺北市門牌位置資料的同址門牌，將 TWD97 二度分帶座標換算為經緯度。",
+      "social": {
+        "website": "https://www.andwhisky.com.tw/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 13:00–23:00\n週日公休。",
+        "source": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%BE%B7%E5%A8%81%E6%B4%8B%E9%85%92+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B8%AF%E5%A2%98%E8%B7%AF73%E8%99%9F"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%BE%B7%E5%A8%81%E6%B4%8B%E9%85%92+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B8%AF%E5%A2%98%E8%B7%AF73%E8%99%9F",
+        "https://www.andwhisky.com.tw/pages/4",
+        "https://vip.shop1688.com.tw/aom20210126002/"
+      ],
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%BE%B7%E5%A8%81%E6%B4%8B%E9%85%92+%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E6%B8%AF%E5%A2%98%E8%B7%AF73%E8%99%9F",
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "enjoy-life-coffee-yongle",
+      "name": "慢工快活咖啡",
+      "address": "臺北市大同區迪化街一段21號1樓（永樂市場）",
+      "addressSource": "https://walkin.tw/blog-1711/",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.05450084,
+        "lng": 121.51032503
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "coordinateNote": "採永樂市場門牌座標。1306 本店與 1329 新店都在市場一樓。",
+      "visitNote": "1306 攤為老媽本店，1329 攤為兒子新店。",
+      "social": {
+        "facebook": "https://www.facebook.com/EnjoyLifeCoffee/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "luguo-cafe-artyard",
+      "name": "爐鍋咖啡 小藝埕",
+      "address": "臺北市大同區迪化街一段32巷1號2樓",
+      "addressSource": "https://luguo-cafe.myshopify.com/pages/artyard-cafe",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.054633,
+        "lng": 121.509949
+      },
+      "coordinateSource": "https://goo.gl/maps/PsY7eb4jt9y",
+      "visitNote": "位於永樂市場對面的小藝埕二樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/luguocafeartyard/",
+        "instagram": "https://www.instagram.com/luguocafe/",
+        "website": "https://luguo-cafe.myshopify.com/pages/artyard-cafe"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "home-to-bookstore",
+      "name": "好土：home to",
+      "address": "臺北市中山區中山北路二段72巷20號1樓",
+      "addressSource": "https://www.accupass.com/event/2604291254361618386680",
+      "category": "書店",
+      "latlng": {
+        "lat": 25.05699908,
+        "lng": 121.52154834
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100064107672553",
+        "instagram": "https://www.instagram.com/hometo7220/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "belly-daily",
+      "name": "Belly Daily",
+      "address": "臺北市大安區新生南路三段19巷3號",
+      "addressSource": "https://www.shophyphy.com/zh-hant/pages/exclusive-partner-guide",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.02504454,
+        "lng": 121.53539299
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "social": {
+        "facebook": "https://www.facebook.com/bellydaily/",
+        "instagram": "https://www.instagram.com/bellydailycafe/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "masterlaku",
+      "name": "駱師傅法式台派冰淇淋之家",
+      "address": "臺北市信義區永吉路30巷101弄10號",
+      "addressSource": "https://icemaster.waca.tw/cn/about",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.04346126,
+        "lng": 121.56925893
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "visitNote": "門市為外帶店。",
+      "social": {
+        "facebook": "https://www.facebook.com/masterlaku/",
+        "instagram": "https://www.instagram.com/icemaster.lo/",
+        "website": "https://icemaster.waca.tw/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "oh-snow-xinyi",
+      "name": "Oh Snow 網美旗艦店",
+      "address": "臺北市信義區永吉路120巷72號1樓",
+      "addressSource": "https://www.ohsnow.com.tw/about",
+      "category": "服飾鞋店",
+      "latlng": {
+        "lat": 25.04304223,
+        "lng": 121.57011386
+      },
+      "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
+      "openingHours": {
+        "status": "verified",
+        "text": "週二至週五 14:00–18:00，週六至週日 11:00–18:00，週一公休。"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/ohsnow720/",
+        "website": "https://www.ohsnow.com.tw/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
     }
   ]
 }
