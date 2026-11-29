@@ -9814,7 +9814,9 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/64-%E6%AD%A6%E6%85%B6%E4%BA%8C%E8%B7%AF.csv",
       "coordinateNote": "公開門牌資料列有高雄市鳳山區武漢里28鄰武慶二路96號的座標，與 Uber Eats 店家頁所列門牌一致。",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61591980750859"
+      },
       "verification": true,
       "disabled": false,
       "giftStatus": "可能有小物",
