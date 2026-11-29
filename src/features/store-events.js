@@ -2,8 +2,8 @@ import { storeEventPath, storeEvents } from '../lib/store-events.js';
 
 const events = storeEvents.map(event => ({
   ...event,
-  start: Date.parse(event.startsAt),
-  end: Date.parse(event.endsAt),
+  start: event.startsAt === undefined ? -Infinity : Date.parse(event.startsAt),
+  end: event.endsAt === undefined ? Infinity : Date.parse(event.endsAt),
   storeIds: new Set(event.groups.flatMap(group => group.storeIds)),
 }));
 

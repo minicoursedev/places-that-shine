@@ -1,0 +1,18 @@
+{
+  "id": "tainan-anping-day-trip",
+  "name": "台南-安平一日遊",
+  "introduction": "1. 你知道林俊憲服務處嗎？從林俊憲中西區服務處出發。\n2. 慢慢走到 About Dream 關於夢想（安平夢裡店）。\n3. 再去 AT Coffee 艾緹咖啡喝杯咖啡。\n4. 最後到 Oh Mo貓吃，吃個隱藏版舒芙蕾。",
+  "connectMarkers": true,
+  "disableClusteringAtZoom": 0,
+  "groups": [
+    {
+      "name": "一日遊路線",
+      "storeIds": [
+        "letsgolin-service-office",
+        "about-dream-anping",
+        "at-coffee-tainan",
+        "oh-mo-meow"
+      ]
+    }
+  ]
+}

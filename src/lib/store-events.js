@@ -2,8 +2,8 @@
  * @typedef {Object} StoreEvent
  * @property {string} id
  * @property {string} name
- * @property {string} startsAt
- * @property {string} endsAt
+ * @property {string} [startsAt]
+ * @property {string} [endsAt]
  * @property {string} [organizerUrl]
  * @property {string} [sourceUrl]
  * @property {boolean} [connectMarkers]
