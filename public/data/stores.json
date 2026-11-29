@@ -10336,6 +10336,32 @@
       "giftStatus": "可能有小物",
       "verification": false,
       "disabled": false
+    },
+    {
+      "id": "chung-coffee",
+      "name": "從咖啡（Chung coffee）",
+      "address": "臺北市大同區哈密街59巷47號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0752954,
+        "lng": 121.5158035
+      },
+      "coordinateSource": "https://www.google.com.tw/maps/place/103%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%90%8C%E5%8D%80%E5%93%88%E5%AF%86%E8%A1%9759%E5%B7%B747%E8%99%9F/@25.0752954,121.5136148,17z/data=!3m1!4b1!4m5!3m4!1s0x3442a94a21771189:0x9ee87a1e24e74f26!8m2!3d25.0752954!4d121.5158035",
+      "coordinateNote": "店家公開地址與 Google 地圖門牌頁一致；採用門牌頁網址 !3d、!4d 的地點座標，未採用 @ 視窗中心。",
+      "social": {
+        "threads": "https://www.threads.com/@chung_coffee1.0"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/chung-coffee/logo.webp?v=9baea68e954718ba",
+        "source": "https://www.threads.com/@chung_coffee1.0",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 chung_coffee1.0 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
