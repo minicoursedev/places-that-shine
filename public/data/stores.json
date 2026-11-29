@@ -10362,6 +10362,58 @@
         "checkedAt": "2026-11-29",
         "note": "官方帳號 chung_coffee1.0 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "yuanqi-shizhong-zhongli",
+      "name": "元氣十盅（中壢店）",
+      "address": "桃園市中壢區力行北街27號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.9538375,
+        "lng": 121.24004
+      },
+      "coordinateSource": "https://maps.app.goo.gl/dDjb96jVskqq2Uxs9",
+      "coordinateNote": "Google 地圖短網址轉至「元氣十盅／台G店創始店」地點頁；連結對應力行北街27號，座標取自 !3d 與 !4d，非地圖視窗中心。",
+      "social": {
+        "threads": "https://www.threads.com/@mavies905"
+      },
+      "shopPhoto": {
+        "url": "./media/library/yuanqi-shizhong-zhongli/logo.webp?v=00d64c14dbf0f6ca",
+        "source": "https://www.threads.com/@mavies905",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 mavies905 的 hd_profile_pic_versions"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "yuanqi-shizhong-taoyuan",
+      "name": "元氣十盅（桃園概念店）",
+      "address": "桃園市桃園區宏昌十二街64號1樓",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.985526,
+        "lng": 121.29491
+      },
+      "coordinateSource": "https://www.google.com.tw/maps/place/330%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E5%AE%8F%E6%98%8C%E5%8D%81%E4%BA%8C%E8%A1%9764%E8%99%9F/@24.9855753,121.2944186,19.5z/data=!4m5!3m4!1s0x34681f17a5e9e409:0x8442992f338c823f!8m2!3d24.985526!4d121.29491?hl=zh-TW",
+      "coordinateNote": "Google 地圖宏昌十二街64號門牌點，與桃園概念店對外地址相符；座標取自 !3d 與 !4d，非地圖視窗中心。",
+      "social": {
+        "threads": "https://www.threads.com/@mavies905"
+      },
+      "shopPhoto": {
+        "url": "./media/library/yuanqi-shizhong-taoyuan/logo.webp?v=00d64c14dbf0f6ca",
+        "source": "https://www.threads.com/@mavies905",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 mavies905 的 hd_profile_pic_versions"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
