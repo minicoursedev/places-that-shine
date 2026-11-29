@@ -4669,7 +4669,15 @@
       },
       "verification": true,
       "visitNote": "▌手沖·咖啡課程·甜點·自烘咖啡豆·熟豆販售\n▌🈺9-21提供插座、WIFI、冷氣\n▌Line官方：@ at.coffee\n▌11/13-16台北國際咖啡展\nSCA授證講師AST\nWBrC世界盃沖煮大賽國際評審 \nWCRC世界盃烘豆大賽國際評審\n#台南安平咖啡廳 #咖啡豆專賣 #貓咪兒童友善",
-      "verificationNote": "使用者指定 Instagram 收錄；104 公司頁將該帳號列為艾緹咖啡網址，台南市精品咖啡協會列同名店家地址及 Facebook。Threads 未查證。"
+      "verificationNote": "使用者指定 Instagram 收錄；104 公司頁將該帳號列為艾緹咖啡網址，台南市精品咖啡協會列同名店家地址及 Facebook。Threads 未查證。",
+      "shopPhoto": {
+        "url": "./media/library/at-coffee-tainan/logo.webp?v=885c0311650460a3",
+        "status": "verified",
+        "source": "https://www.facebook.com/atcoffee.tainan/",
+        "platform": "facebook",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；AT Coffee 艾緹咖啡 | Tainan ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
     },
     {
       "id": "little-but-who-tainan",
