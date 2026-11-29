@@ -10450,6 +10450,32 @@
         "checkedAt": "2026-11-29",
         "note": "官方帳號 dooooog_888 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "yangcheng-hotpot",
+      "name": "楊城火鍋",
+      "address": "臺南市安平區文平路396號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 22.992194912377,
+        "lng": 120.17878433047
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/67-%E6%96%87%E5%B9%B3%E8%B7%AF.csv",
+      "coordinateNote": "taiwan-address-data 公開的 TGOS 門牌資料明列臺南市安平區建平里文平路396號；採該門牌的經緯度，非道路中心。",
+      "social": {
+        "facebook": "https://www.facebook.com/yangchenghotpot/?locale=zh_TW"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/yangcheng-hotpot/logo.webp?v=6995e70fc1269a8e",
+        "source": "https://www.facebook.com/yangchenghotpot/?locale=zh_TW",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；楊城火鍋 | Tainan ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
     }
   ]
 }
