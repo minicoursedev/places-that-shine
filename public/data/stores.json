@@ -9802,6 +9802,30 @@
       "verification": true,
       "disabled": false,
       "verificationNote": "使用者指定收錄，店名、地址與 Instagram 依原文保留；依店名中的 bar 沿用酒吧分類。TGOS 門牌資料確認地址的定位，未用作店家在該址營業的獨立證明。已比對名冊（含下架紀錄）的店名、地址及社群帳號，未發現重複。Facebook 與 Threads 未取得可確認的官方帳號，留空。"
+    },
+    {
+      "id": "haoqi-guoshao",
+      "name": "好七鍋燒",
+      "address": "830高雄市鳳山區武慶二路96號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 22.612072925266,
+        "lng": 120.33298550392
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/64-%E6%AD%A6%E6%85%B6%E4%BA%8C%E8%B7%AF.csv",
+      "coordinateNote": "公開門牌資料列有高雄市鳳山區武漢里28鄰武慶二路96號的座標，與 Uber Eats 店家頁所列門牌一致。",
+      "social": {},
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "2026-11-29",
+        "note": "未找到可確認屬於該店的官方社群個人頁，無法驗證頭像。"
+      }
     }
   ]
 }
