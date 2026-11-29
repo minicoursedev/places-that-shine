@@ -10424,6 +10424,32 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "why-not-rice-ball-xitun",
+      "name": "不如吃飯糰",
+      "address": "臺中市西屯區逢甲里西屯路二段260-11號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 24.172798521854,
+        "lng": 120.64537969404
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/66-%E8%A5%BF%E5%B1%AF%E8%B7%AF.csv",
+      "coordinateNote": "採用 taiwan-address-data 收錄的 TGOS 門牌座標；西屯區逢甲里西屯路二段260之11號與店家標示的260-11號相符。",
+      "social": {
+        "threads": "https://www.threads.com/@dooooog_888"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/why-not-rice-ball-xitun/logo.webp?v=a8b04bdc5af3e89e",
+        "source": "https://www.threads.com/@dooooog_888",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-29",
+        "note": "官方帳號 dooooog_888 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
