@@ -10964,6 +10964,28 @@
       "verification": false,
       "disabled": true,
       "verificationNote": "黑名單地址。臺南市政府115年7月違規旅宿業裁罰名單列有同名同址紀錄。https://data.tainan.gov.tw/Resource/1fdc0a45-5b09-4090-ab90-e7efacaf3628"
+    },
+    {
+      "id": "mushi-meal-linbian",
+      "name": "沐曦餐時",
+      "address": "屏東縣林邊鄉中林路55號邊間",
+      "category": "小吃",
+      "latlng": {
+        "lat": 22.433482,
+        "lng": 120.516636
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=11822733073247048309",
+      "coordinateNote": "店家 Threads 導航連結指向此 Google 地圖商家，圖釘與中林路55號門牌的定位相符。商家頁的文字地址另列中山路106號電動間旁。",
+      "addressSource": "https://mushimeal.kanorio.com/",
+      "visitNote": "在中林路55號邊間的小餐車，販售炒麵及便當。",
+      "social": {
+        "instagram": "https://www.instagram.com/mushi_meal/",
+        "threads": "https://www.threads.com/@mushi_meal",
+        "website": "https://mushimeal.kanorio.com/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
     }
   ]
 }
