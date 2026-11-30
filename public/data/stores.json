@@ -10949,6 +10949,21 @@
       "giftStatus": "可能有小物",
       "verification": false,
       "disabled": false
+    },
+    {
+      "id": "secret-base-yuguang",
+      "name": "祕密基地",
+      "address": "臺南市安平區漁光路150之2號",
+      "category": "其它",
+      "latlng": {
+        "lat": 22.9845279,
+        "lng": 120.1551381
+      },
+      "coordinateSource": "https://maps.app.goo.gl/8uoGM84x1mgTCihj9",
+      "addressSource": "https://data.tainan.gov.tw/Resource/1fdc0a45-5b09-4090-ab90-e7efacaf3628",
+      "verification": false,
+      "disabled": true,
+      "verificationNote": "黑名單地址。臺南市政府115年7月違規旅宿業裁罰名單列有同名同址紀錄。https://data.tainan.gov.tw/Resource/1fdc0a45-5b09-4090-ab90-e7efacaf3628"
     }
   ]
 }
