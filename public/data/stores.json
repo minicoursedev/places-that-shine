@@ -10502,6 +10502,32 @@
         "checkedAt": "2026-11-30",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；牽咖啡台灣茶飲 (@chencoffee_taiwan) • Threads, Say more"
       }
+    },
+    {
+      "id": "chillman-coffee",
+      "name": "萩眠咖啡",
+      "address": "新北市板橋區明德街4號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0101059,
+        "lng": 121.4599131
+      },
+      "coordinateSource": "https://maps.app.goo.gl/msXtDPk2MUD2wThx8",
+      "coordinateNote": "《現在夯什麼》店家資訊所連的 Google Maps 短網址轉址至「萩眠咖啡」地點頁，以 !3d25.0101059 與 !4d121.4599131 讀取地點座標；明德街4號與店家自介相符。",
+      "social": {
+        "threads": "https://www.threads.com/@chillman.coffee"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/chillman-coffee/logo.webp?v=601a1d72dbea3366",
+        "source": "https://www.threads.com/@chillman.coffee",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "note": "官方帳號 chillman.coffee 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
