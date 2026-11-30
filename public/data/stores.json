@@ -10585,6 +10585,32 @@
         "https://www.woowa.tw/restaurant/6621"
       ],
       "verificationNote": "使用者指定 Threads 帳號收錄。伺服器查證資料確認店名及飲食空間、寵物友善的介紹；國立臺東大學美術產業學系活動公告與 Uber Eats 店家菜單均列廣州一街86號，依台式餐盒及簡餐歸為正餐。Instagram 帳號由指定 Threads 簡介明列，並與臺東大學公告實際外連相符；Instagram 個人頁未能直接讀取。以店名及地址搜尋 Facebook，並檢查 woowa 所連的同名 Google Maps 地點，未取得可確認的官方 Facebook 連結，留空。已比對名冊（含下架紀錄）的店名、地址與社群帳號，未發現重複。"
+    },
+    {
+      "id": "zhulian-mung-bean-soup-xinhua",
+      "name": "竹蓮綠豆湯（新化店）",
+      "address": "臺南市新化區護國里忠孝路57號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 23.03815,
+        "lng": 120.30655
+      },
+      "coordinateSource": "https://housetw.com/addr/%E8%87%BA%E5%8D%97%E5%B8%82-%E6%96%B0%E5%8C%96%E5%8D%80-%E5%BF%A0%E5%AD%9D%E8%B7%AF57%E8%99%9F",
+      "coordinateNote": "實價雷達明列新化區忠孝路57號的座標，與 FooTinder 的竹蓮綠豆湯新化店門牌一致；採用門牌座標。",
+      "social": {
+        "threads": "https://www.threads.com/@chengyawun"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/zhulian-mung-bean-soup-xinhua/logo.webp?v=0162c6a6dcab9ac1",
+        "source": "https://www.threads.com/@chengyawun",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "note": "官方帳號 chengyawun 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
