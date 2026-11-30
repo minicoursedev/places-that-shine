@@ -10611,6 +10611,344 @@
         "checkedAt": "2026-11-30",
         "note": "官方帳號 chengyawun 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "yuyue-cafe-bar",
+      "name": "寓曰 Cafe’ Bar Restaurant",
+      "address": "臺北市大安區市民大道四段34號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0448262,
+        "lng": 121.5453201
+      },
+      "coordinateSource": "https://maps.app.goo.gl/jxYoqhiGAdk3M1Sg9",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/jxYoqhiGAdk3M1Sg9",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "gauza-coffee",
+      "name": "Gauza 安安咖啡",
+      "address": "臺北市萬華區長沙街二段88號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.040367,
+        "lng": 121.5049
+      },
+      "coordinateSource": "https://maps.app.goo.gl/eDJfP1nbm64fgUKN6",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/eDJfP1nbm64fgUKN6",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "huawa-pet-grooming",
+      "name": "呼哇呼哇寵物美容工作室",
+      "address": "臺北市士林區忠誠路二段130巷3號1樓",
+      "category": "寵物",
+      "latlng": {
+        "lat": 25.1140857,
+        "lng": 121.5318625
+      },
+      "coordinateSource": "https://maps.app.goo.gl/r9ng8fy6Yz2Wzc3v7",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/r9ng8fy6Yz2Wzc3v7",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "ande-counseling",
+      "name": "安得心理諮商所",
+      "address": "臺中市烏日區民族街16號",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 24.1092156,
+        "lng": 120.6262195
+      },
+      "coordinateSource": "https://maps.app.goo.gl/1yjCipNkxnADyfTN9",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://andunderpsy.com/",
+      "social": {
+        "website": "https://andunderpsy.com/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false,
+      "openingHours": {
+        "status": "appointment",
+        "text": "採全預約制，請依官網資訊預約。"
+      }
+    },
+    {
+      "id": "wu-er-bento-zhubei",
+      "name": "五二雞腿排骨飯",
+      "address": "新竹縣竹北市中正西路168號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.841345,
+        "lng": 120.9998412
+      },
+      "coordinateSource": "https://maps.app.goo.gl/U51t5MVxJZaiMKqG6",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/U51t5MVxJZaiMKqG6",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "meow-circle-donuts-daxi",
+      "name": "喵喫茶＆喵圈圈現烤甜甜圈",
+      "address": "桃園市大溪區介壽路8號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 24.9236623,
+        "lng": 121.2955534
+      },
+      "coordinateSource": "https://maps.app.goo.gl/CbrajvSHRCCduQCo6",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/CbrajvSHRCCduQCo6",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "gongxia-coffee-xinpi",
+      "name": "共下咖啡",
+      "address": "屏東縣新埤鄉新華路47號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 22.4666808,
+        "lng": 120.5497779
+      },
+      "coordinateSource": "https://maps.app.goo.gl/nTmh5ceqn4E1zWre8",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/nTmh5ceqn4E1zWre8",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "pududu-waffle-yancheng",
+      "name": "胖嘟嘟の鬆餅",
+      "address": "高雄市鹽埕區莒光街159號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 22.6234937,
+        "lng": 120.2845921
+      },
+      "coordinateSource": "https://maps.app.goo.gl/MNr3Xi9efcx71ZMZ8",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/MNr3Xi9efcx71ZMZ8",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "hupushiduo-bento",
+      "name": "虎噗食多健康餐盒",
+      "address": "臺北市大安區和平東路一段11巷30-4號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0282798,
+        "lng": 121.5224026
+      },
+      "coordinateSource": "https://maps.app.goo.gl/aKP8Y2i1Fq6NpnUz5",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://maps.app.goo.gl/aKP8Y2i1Fq6NpnUz5",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "saturn-landing-city-hall",
+      "name": "登陸土星土耳其咖啡（市府店）",
+      "address": "臺北市信義區逸仙路42巷19號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0402601,
+        "lng": 121.5629834
+      },
+      "coordinateSource": "https://maps.app.goo.gl/gBPhwLMF4dcnyBgG6",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://www.opentable.com/restaurant/profile/180011",
+      "social": {
+        "facebook": "https://www.facebook.com/saturnlandingturkishcoffee/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "murenfish-private-kitchen",
+      "name": "牧人享魚 私房料理",
+      "address": "新竹縣竹北市鳳岡路三段278號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.8608695,
+        "lng": 120.962537
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=7460447356454990091",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://media.taiwan.net.tw/zh-tw/portal/travel/details/restaurant_376440000a_000541",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false,
+      "openingHours": {
+        "status": "appointment",
+        "text": "採預約制。"
+      }
+    },
+    {
+      "id": "liangmian-free-ntust",
+      "name": "涼麵自由吧（臺科大店）",
+      "address": "臺北市大安區基隆路四段43號B1（臺科大第一學生餐廳）",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0128577,
+        "lng": 121.5427043
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=17483296212066664385",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://www.general.ntust.edu.tw/var/file/54/1054/img/1993/596331142.pdf",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "adan-scallion-pancake-bade",
+      "name": "阿丹家蔥油餅",
+      "address": "桃園市八德區中山路4號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 24.9300801,
+        "lng": 121.2845573
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=15342063524751052477",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://www.google.com/maps?cid=15342063524751052477",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "heat-and-breeze-pottery",
+      "name": "慢火雅風陶藝工作室",
+      "address": "宜蘭縣宜蘭市復興路二段61巷49號",
+      "category": "其它",
+      "latlng": {
+        "lat": 24.7475231,
+        "lng": 121.748012
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%85%A2%E7%81%AB%E9%9B%85%E9%A2%A8%E9%99%B6%E8%97%9D%E5%B7%A5%E4%BD%9C%E5%AE%A4%20%E5%AE%9C%E8%98%AD%E7%B8%A3%E5%AE%9C%E8%98%AD%E5%B8%82%E5%BE%A9%E8%88%88%E8%B7%AF%E4%BA%8C%E6%AE%B561%E5%B7%B749%E8%99%9F",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://events.necoast-nsa.gov.tw/flower26/page-7.html",
+      "social": {
+        "facebook": "https://www.facebook.com/heatandbreeze/",
+        "instagram": "https://www.instagram.com/hab_pottery/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false,
+      "openingHours": {
+        "status": "appointment",
+        "text": "陶藝體驗須事先預約。"
+      }
+    },
+    {
+      "id": "yeyou-yakitori",
+      "name": "夜。遊 焼き鳥 串燒酒場",
+      "address": "臺南市中西區友愛街117號57攤（友愛市場）",
+      "category": "正餐",
+      "latlng": {
+        "lat": 22.9912197,
+        "lng": 120.1994158
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=11241154155902081089",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://www.google.com/maps?cid=11241154155902081089",
+      "social": {
+        "facebook": "https://www.facebook.com/yeyouyakitori/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "x-dining-bistro",
+      "name": "X Dining Bistro 艾克斯義式餐酒館",
+      "address": "臺南市東區大學路22巷18號1樓",
+      "category": "正餐",
+      "latlng": {
+        "lat": 22.9950274,
+        "lng": 120.2212603
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=6434012859159253815",
+      "coordinateNote": "採用 Google 地圖店家地點的標記座標。",
+      "addressSource": "https://xdiningbistro.com/",
+      "social": {
+        "website": "https://xdiningbistro.com/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "do-good-baking-studio",
+      "name": "都好 Do Good 烘焙工作室",
+      "address": "臺北市大同區哈密街59巷47號",
+      "category": "烘焙",
+      "latlng": {
+        "lat": 25.0753072,
+        "lng": 121.5158356
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=3963061531888891037",
+      "coordinateNote": "採用 Google 地圖都好烘焙工作室的標記座標。",
+      "addressSource": "https://www.google.com/maps?cid=3963061531888891037",
+      "visitNote": "提供烘焙點心與場地租借，營業及租借時間請向工作室確認。",
+      "social": {
+        "facebook": "https://www.facebook.com/gogodogood",
+        "instagram": "https://www.instagram.com/gogodogood/",
+        "threads": "https://www.threads.com/@gogodogood"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
+    },
+    {
+      "id": "mini-cochon-sanchong",
+      "name": "Mini Cochon",
+      "address": "新北市三重區秀江街253號1樓",
+      "category": "服飾鞋店",
+      "latlng": {
+        "lat": 25.0715891,
+        "lng": 121.4960637
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=13299607100563615017",
+      "coordinateNote": "採用 Google 地圖 Mini Cochon 的標記座標。",
+      "addressSource": "https://www.threads.com/@mini.cochon",
+      "social": {
+        "facebook": "https://www.facebook.com/groups/minicochon",
+        "instagram": "https://www.instagram.com/mini.cochon/",
+        "threads": "https://www.threads.com/@mini.cochon"
+      },
+      "giftStatus": "可能有小物",
+      "verification": false,
+      "disabled": false
     }
   ]
 }
