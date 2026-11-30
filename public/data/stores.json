@@ -10987,6 +10987,32 @@
       "giftStatus": "可能有小物",
       "verification": false,
       "disabled": false
+    },
+    {
+      "id": "masa-cafe-yujing",
+      "name": "瑪莎園",
+      "address": "臺南市玉井區沙田里25-66號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 23.129761,
+        "lng": 120.4831347
+      },
+      "coordinateSource": "https://goo.gl/maps/m1JtbLw2BEYyY8W99",
+      "coordinateNote": "取自 Google 地圖瑪莎園商家連結的 !3d／!4d 地點座標，並與交通部觀光署借問站資料核對店名、門牌及位置。",
+      "social": {
+        "threads": "https://www.threads.com/@masa_cafe168"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/masa-cafe-yujing/logo.webp?v=72162c77dda38b3f",
+        "source": "https://www.threads.com/@masa_cafe168",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "note": "官方帳號 masa_cafe168 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
