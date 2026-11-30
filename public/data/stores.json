@@ -10476,6 +10476,32 @@
         "checkedAt": "2026-11-29",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；楊城火鍋 | Tainan ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
       }
+    },
+    {
+      "id": "chencoffee-taiwan",
+      "name": "牽咖啡台灣茶飲",
+      "address": "臺南市中西區民權路一段219號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 22.9923481,
+        "lng": 120.207293
+      },
+      "coordinateSource": "Google Maps",
+      "coordinateNote": "OpenStreetMap 未能取得門牌座標；由同名店家地址頁連至 Google 地圖，採用地點網址中的 !3d 與 !4d 標記座標：https://www.google.com.tw/maps/place/%E7%89%BD%E5%92%96%E5%95%A1%E5%8F%B0%E7%81%A3%E8%8C%B6%E9%A3%B2/data=!4m7!3m6!1s0x346e76884d881b0b:0x5c63e8e00bfcdde3!8m2!3d22.9923481!4d120.207293!16s%2Fg%2F11b6_t2lwq!19sChIJCxuITYh2bjQR4938C-DoY1w?authuser=0&hl=zh-TW&rclk=1",
+      "social": {
+        "threads": "https://www.threads.com/@chencoffee_taiwan"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/chencoffee-taiwan/logo.webp?v=cd66f2ca00a879cf",
+        "source": "https://www.threads.com/@chencoffee_taiwan",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；牽咖啡台灣茶飲 (@chencoffee_taiwan) • Threads, Say more"
+      }
     }
   ]
 }
