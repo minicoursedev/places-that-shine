@@ -10552,6 +10552,39 @@
         "checkedAt": "2026-11-30",
         "note": "Bon Pain 台北麵包祭主辦方連至此帳號：https://www.funtasty.com.tw/blogs/funtastybazaar/20250414001 。未能驗證個人檔案頭像原圖；所附 Threads 頭像屬竹北店，不沿用。"
       }
+    },
+    {
+      "id": "give-it-to-me-kaohsiung",
+      "name": "想要那個 GIVE IT TO ME",
+      "address": "高雄市苓雅區廣州一街86號",
+      "addressSource": "https://art.nttu.edu.tw/p/406-1026-181823,r1645.php?Lang=zh-tw",
+      "category": "正餐",
+      "latlng": {
+        "lat": 22.621344749131,
+        "lng": 120.31830231878
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/64-%E5%BB%A3%E5%B7%9E%E4%B8%80%E8%A1%97.csv",
+      "coordinateNote": "OpenStreetMap 未取得可核對的門牌點；採用標示源自 TGOS 的公開門牌資料。CSV 明列高雄市苓雅區林中里19鄰廣州一街86號，取 Y 為緯度、X 為經度；此為門牌定位，非店家入口實測點。",
+      "visitNote": "高雄文化中心附近的寵物友善老宅餐廳，供應台式簡餐，有肉燥飯與煎烤嫩雞等餐點。電話：0908-644-912。",
+      "social": {
+        "threads": "https://www.threads.com/@give_it_to_me__kaohsiung"
+      },
+      "shopPhoto": {
+        "url": "./media/library/give-it-to-me-kaohsiung/logo.webp?v=6d9cff6b5c87dd19",
+        "source": "https://www.threads.com/@give_it_to_me__kaohsiung",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-11-30",
+        "note": "官方帳號 give_it_to_me__kaohsiung 的 hd_profile_pic_versions"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "sources": [
+        "https://www.ubereats.com/tw-en/store/%E6%83%B3%E8%A6%81%E9%82%A3%E5%80%8Bgive-it-to-me/2iIrt8-tX9y8QwezVfbCVQ",
+        "https://www.woowa.tw/restaurant/6621"
+      ],
+      "verificationNote": "使用者指定 Threads 帳號收錄。伺服器查證資料確認店名及飲食空間、寵物友善的介紹；國立臺東大學美術產業學系活動公告與 Uber Eats 店家菜單均列廣州一街86號，依台式餐盒及簡餐歸為正餐。Instagram 帳號由指定 Threads 簡介明列，並與臺東大學公告實際外連相符；Instagram 個人頁未能直接讀取。以店名及地址搜尋 Facebook，並檢查 woowa 所連的同名 Google Maps 地點，未取得可確認的官方 Facebook 連結，留空。已比對名冊（含下架紀錄）的店名、地址與社群帳號，未發現重複。"
     }
   ]
 }
