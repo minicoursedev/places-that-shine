@@ -11107,6 +11107,32 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "muwu-studio",
+      "name": "小沐屋書店",
+      "address": "屏東縣潮州鎮建基路73號",
+      "category": "書店",
+      "latlng": {
+        "lat": 22.5503532,
+        "lng": 120.5423711
+      },
+      "coordinateSource": "https://www.accupass.com/event/2602130704293656033170",
+      "coordinateNote": "主辦方的 ACCUPASS 場地頁明列小沐屋書店及建基路73號；嵌入地圖以 q=22.5503532,120.5423711 指定場地標記，並非地圖視窗中心。",
+      "social": {
+        "threads": "https://www.threads.com/@muwu__studio"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/muwu-studio/logo.webp?v=5da02f95b3a83bb2",
+        "source": "https://www.threads.com/@muwu__studio",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 muwu__studio 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
