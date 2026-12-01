@@ -11056,6 +11056,30 @@
         "checkedAt": "2026-12-01",
         "note": "官方帳號 morecafe.2019 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "linjia-braised-pork-rice-annan",
+      "name": "林家肉燥飯",
+      "address": "臺南市安南區安和路一段106號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 23.0280112,
+        "lng": 120.2147377
+      },
+      "coordinateSource": "https://maps.app.goo.gl/9cFyg8NZ8KwBC9y9A",
+      "coordinateNote": "由使用者提供的 Google 地圖短連結轉址取得店家標記 !3d23.0280112!4d120.2147377，非地圖視窗中心；台南意向的同名同址頁面所列導航座標相同。",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/124522067612850/",
+        "platform": "facebook",
+        "status": "unverified",
+        "checkedAt": "2026-12-01",
+        "note": "FooTinder 的同店同址頁面將此 Facebook 專頁列為官方網站，愛食記亦連至同一專頁。Facebook 限制讀取，未取得可驗證的頭像；另以店名及地址搜尋 Instagram、Threads，未找到可核實的店家帳號。"
+      }
     }
   ]
 }
