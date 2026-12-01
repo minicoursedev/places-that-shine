@@ -11013,6 +11013,32 @@
         "checkedAt": "2026-11-30",
         "note": "官方帳號 masa_cafe168 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "morecafe-shilin",
+      "name": "MoreCafe 摸咖啡",
+      "address": "臺北市士林區福佳里文林路587巷19號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0978923,
+        "lng": 121.5219786
+      },
+      "coordinateSource": "https://www.google.com.tw/maps/place/MoreCafe%2B%E6%91%B8%E5%92%96%E5%95%A1/data=!4m7!3m6!1s0x3442afef3706d64b:0xe60e40f23b713f5!8m2!3d25.0978923!4d121.5219786!16s%2Fg%2F11h23534t2!19sChIJS9YGN--vQjQR9RO3Iw_kYA4?hl=zh-TW&rclk=1",
+      "coordinateNote": "由 Eaters 同名同址的店家頁連至 Google 地圖，採用店家地點網址的 !3d 與 !4d 座標，非地圖視窗中心。",
+      "social": {
+        "threads": "https://www.threads.com/@morecafe.2019"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/morecafe-shilin/logo.webp?v=36004f4ab8ff5216",
+        "source": "https://www.threads.com/@morecafe.2019",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-01",
+        "note": "官方帳號 morecafe.2019 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
