@@ -1304,18 +1304,18 @@ export async function mountStores(root) {
     if (eventFilter.selected) filterStores();
     else void changeCategory(category.value);
   });
-  directory.querySelector('.store-event-itinerary')?.addEventListener('click', event => {
-    const placeButton = event.target.closest?.('button[aria-controls]');
+  directory.querySelector('.store-event-intro')?.addEventListener('click', event => {
+    const placeButton = event.target.closest?.('.store-event-itinerary button[aria-controls]');
     if (placeButton) {
       const dialog = document.getElementById(placeButton.getAttribute('aria-controls'));
       dialog.addEventListener('close', () => placeButton.focus({ preventScroll: true }), { once: true });
       dialog.showModal();
       return;
     }
-    const link = event.target.closest?.('a[data-itinerary-store]');
+    const link = event.target.closest?.('a[data-event-store]');
     if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
         event.shiftKey || event.altKey) return;
-    const shop = stores.find(store => store.id === link.dataset.itineraryStore);
+    const shop = stores.find(store => store.id === link.dataset.eventStore);
     if (!shop) return;
     event.preventDefault();
     cancelAutomaticLocation();

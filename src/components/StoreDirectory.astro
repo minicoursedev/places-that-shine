@@ -29,10 +29,16 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     <h1 id="stores-title" tabindex="-1">{title}</h1>
     {event && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
     {(event?.organizerUrl || event?.introduction || event?.sourceUrl || event?.itinerary?.length) && (
-      <details class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]}>
+      <details class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
         <summary>活動資訊</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
-        {event.introduction && <p class="store-event-description">{event.introduction}</p>}
+        {event.introduction && (
+          <p class="store-event-description">{Array.isArray(event.introduction)
+            ? event.introduction.map(part => typeof part === 'string' ? part : (
+                <a href={storePath(part.storeId)} data-event-store={part.storeId}>{part.text}</a>
+              ))
+            : event.introduction}</p>
+        )}
         {event.itinerary?.length && (
           <table class="store-event-itinerary" aria-label="行程">
             <thead>
@@ -47,7 +53,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
                 <tr>
                   <th scope="row">
                     {storeId ? (
-                      <a class="store-itinerary-item" href={storePath(storeId)} data-itinerary-store={storeId}>{item}</a>
+                      <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId}>{item}</a>
                     ) : places?.length ? (
                       places.map(({ name }, placeIndex) => (
                         <>
@@ -195,6 +201,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
   .store-event-intro p { margin: .3rem 0; overflow-wrap: anywhere; }
   .store-event-intro a { color: var(--accent); }
   .store-event-description { white-space: pre-line; }
+  .store-event-description a { text-decoration: underline; text-underline-offset: .18em; }
 
   .store-event-intro.has-itinerary { max-height: min(42dvh, 24rem); }
   .store-event-itinerary {

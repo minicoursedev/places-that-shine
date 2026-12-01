@@ -1,0 +1,77 @@
+{
+  "id": "taiwan-souvenirs",
+  "name": "台派兇派-伴手禮篇",
+  "series": "台派兇派",
+  "seo": {
+    "title": "伴手禮篇",
+    "description": "文創之旅的台派兇派伴手禮地圖，收錄 8 個縣市的 21 個據點。依縣市查找糕餅、茶禮、農產和手作選物。"
+  },
+  "introductionOpen": true,
+  "introduction": [
+    "要去走訪親朋，不知道該買什麼做伴手禮嗎？\n\n",
+    "來來來，我們幫你挑挑看，走進離你最近的地方。\n\n",
+    "「我……我想買塊蛋糕，祝我朋友出門都會遇到沈伯洋，幫我介紹看看，好嗎？」\n\n",
+    "從高雄 ",
+    { "text": "Miss Mimi", "storeId": "miss-mimi-coffee" },
+    "帶個檸檬塔，來追台南",
+    { "text": "大囍", "storeId": "dash-pound-cake" },
+    "的磅蛋糕，到台中",
+    { "text": "灣茶", "storeId": "wanchataiwan" },
+    "買茶，再到新竹",
+    { "text": "鬆砂糖", "storeId": "somsugar-hsinchu" },
+    "帶個小書籤。\n\n到了新北，在 ",
+    { "text": "Sweet Chen", "storeId": "sweetchen-tw" },
+    "買塊布朗尼犒賞自己，再搭著車去宜蘭",
+    { "text": "逗可可", "storeId": "dococo-dessert-yilan" },
+    "買個可麗露。\n\n從南到北，總有一樣，是適合你的伴手禮。"
+  ],
+  "groups": [
+    {
+      "name": "臺南市",
+      "storeIds": [
+        "old-laifa-bakery",
+        "shimami-tw",
+        "ganachoco",
+        "dash-pound-cake",
+        "achun-2179",
+        "smellscape-tainan",
+        "dnd-city-beauty",
+        "shiwustudio",
+        "about-dream-anping"
+      ]
+    },
+    {
+      "name": "宜蘭縣",
+      "storeIds": [
+        "dococo-dessert-yilan",
+        "yilan-20261107-09",
+        "yilan-20261107-57-b",
+        "heat-and-breeze-pottery"
+      ]
+    },
+    {
+      "name": "臺中市",
+      "storeIds": ["wanchataiwan", "achun-1507", "somsugar-taichung"]
+    },
+    {
+      "name": "新北市",
+      "storeIds": ["sweetchen-tw"]
+    },
+    {
+      "name": "新竹市",
+      "storeIds": ["somsugar-hsinchu"]
+    },
+    {
+      "name": "嘉義縣",
+      "storeIds": ["trippertea"]
+    },
+    {
+      "name": "花蓮縣",
+      "storeIds": ["yilan-20261107-55"]
+    },
+    {
+      "name": "高雄市",
+      "storeIds": ["miss-mimi-coffee"]
+    }
+  ]
+}

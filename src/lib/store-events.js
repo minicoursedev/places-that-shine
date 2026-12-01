@@ -10,7 +10,8 @@
  * @property {string} [sourceUrl]
  * @property {boolean} [connectMarkers]
  * @property {number} [disableClusteringAtZoom] Use 0 to show individual markers at every zoom.
- * @property {string} [introduction]
+ * @property {string | (string | { text: string, storeId: string })[]} [introduction]
+ * @property {boolean} [introductionOpen]
  * @property {StoreEventItineraryItem[]} [itinerary]
  * @property {string} [shareImageAlt]
  * @property {[number, number][]} [mapRoute] Road coordinates in latitude, longitude order.
