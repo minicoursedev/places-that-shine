@@ -3900,7 +3900,7 @@
       },
       "verification": true,
       "verificationNote": "使用者指定收錄。官方 Threads 顯示名為 SAN Coffee & Dessert｜咖啡 × 甜點 × 好日子，簡介明示杭州南路二段33號A2攤位及精品咖啡、台灣茶飲、手作甜點；Instagram 個人頁實際核對相同帳號、完整店名及試營運資訊。官方 Threads「來找我們」實際外連 Google Maps，該地點名為三san，地址核對為臺北市大安區杭州南路二段33號。地圖仍外連另一舊社群 santaipei，其簡介含不同舊址，未確認適用本攤位，未以舊資料覆寫現址或納入本店社群。Facebook 未能確認，故留空。",
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "jia-wei-motorcycle-yanshui",
@@ -3986,7 +3986,7 @@
       },
       "verification": true,
       "verificationNote": "本次指定 Facebook 帳號與快照既有 egg-milk-tree 紀錄相符，補查原紀錄，保留既有 verification 與 disabled。已比對全部紀錄（含 disabled 店家）的店名、地址及社群帳號，未發現第二筆相同店家。官方 Facebook 公開 HTML 的 profile_name 為「蛋奶樹 蔬食專賣 | Taipei」，簡介明示蔬食、水果及自家烘焙天然酵母歐式麵包；沿用正餐分類。觀光署海外資訊與蔬福生活所列完整營業門牌及電話與既有資料相符，保留原地址與座標。未取得可確認的官方 Instagram 或 Threads 帳號，留空。",
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "identitea-xinying",
@@ -5553,7 +5553,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "menwen-taipei-daan",
@@ -5584,7 +5584,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "menwen-tainan-anping",
@@ -5708,7 +5708,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "ample-leather",
@@ -5737,7 +5737,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "chef-dancingpig",
@@ -5768,7 +5768,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "jiala-beefnoodle",
@@ -5785,7 +5785,7 @@
         "threads": "https://www.threads.com/@jiala_beefnoodle"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "kauhoselect",
@@ -5818,7 +5818,7 @@
         "threads": "https://www.threads.com/@at.studio.mycoffee"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "xiaomao-curry",
@@ -5835,7 +5835,7 @@
         "threads": "https://www.threads.com/@xiaomao_curry"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "tuntun-booksnbooze",
@@ -5852,7 +5852,7 @@
         "threads": "https://www.threads.com/@tuntun_booksnbooze"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "wave-flower",
@@ -5869,7 +5869,7 @@
         "threads": "https://www.threads.com/@wave_flower"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "pegcoffee",
@@ -5903,7 +5903,7 @@
         "threads": "https://www.threads.com/@bonicacafe"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "galicoffee",
@@ -5920,7 +5920,7 @@
         "threads": "https://www.threads.com/@galicoffee"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "oa-cafe",
@@ -5937,7 +5937,7 @@
         "threads": "https://www.threads.com/@oa.cafe_"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "abd-coffeeandlife",
@@ -5954,7 +5954,7 @@
         "threads": "https://www.threads.com/@abd_coffeeandlife"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "point2coffee",
@@ -5971,7 +5971,7 @@
         "threads": "https://www.threads.com/@point2coffee"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "op-118-2",
@@ -5988,7 +5988,7 @@
         "threads": "https://www.threads.com/@op_118_2"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "yachingtsao",
@@ -6005,7 +6005,7 @@
         "threads": "https://www.threads.com/@yachingtsao"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "wan-fu-hao1926",
@@ -6022,7 +6022,7 @@
         "threads": "https://www.threads.com/@wan_fu_hao1926"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "coffeestand139",
@@ -6039,7 +6039,7 @@
         "threads": "https://www.threads.com/@coffeestand139"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "liminal-official-tw",
@@ -6056,7 +6056,7 @@
         "threads": "https://www.threads.com/@liminal_official_tw"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "cup-koko",
@@ -6073,7 +6073,7 @@
         "threads": "https://www.threads.com/@cup.koko"
       },
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "rende-sanxian-temple",
@@ -6119,7 +6119,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "utopia-taipei",
@@ -6133,7 +6133,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "hsieh-chih-chien-campaign",
@@ -6148,7 +6148,7 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%96%87%E5%8C%96%E5%8C%97%E8%B7%AF.csv",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "haoke250",
@@ -6162,7 +6162,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "hooah-jiangcui",
@@ -6177,7 +6177,7 @@
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%9D%BE%E6%9F%8F%E8%A1%97.csv",
       "verification": false,
       "visitNote": "分店公告指引從松柏街83號獨立樓梯上2樓。",
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "miaozai-bar",
@@ -6191,7 +6191,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "chishang-drink",
@@ -6204,7 +6204,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "crater-lounge",
@@ -6218,7 +6218,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "achun-2333",
@@ -6232,7 +6232,7 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%B0%B8%E4%BA%A8%E8%B7%AF.csv",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "chi-nan-church",
@@ -6247,7 +6247,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "goodman-home-to",
@@ -6279,7 +6279,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "icegyaru",
@@ -6293,7 +6293,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "rainma-cafe",
@@ -6307,7 +6307,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "boven-magazine-library",
@@ -6322,7 +6322,7 @@
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
       "visitNote": "B1 為雜誌圖書館，1F 為咖啡館。",
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "nekko-bar",
@@ -6336,7 +6336,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "adult-milk",
@@ -6350,7 +6350,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "bubu-jinwu",
@@ -6364,7 +6364,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "ka-lah-a",
@@ -6378,7 +6378,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "yanshi-bar",
@@ -6392,7 +6392,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "mimiice",
@@ -6406,7 +6406,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "one-way-bali",
@@ -6421,7 +6421,7 @@
       },
       "coordinateSource": "https://www.google.com/maps?cid=6018050053999044819",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "flash-grid-nangang",
@@ -6435,7 +6435,7 @@
       },
       "coordinateSource": "https://www.google.com/maps?cid=18050495265590730044",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "shinpaku-sake-bar",
@@ -6449,7 +6449,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "starto",
@@ -6462,7 +6462,7 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%B7%A1%E9%87%91%E8%B7%AF.csv",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "lele-boardgame",
@@ -6476,7 +6476,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "hello-study",
@@ -6491,7 +6491,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "koizumi-natural-wine",
@@ -6505,7 +6505,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "hippun",
@@ -6519,7 +6519,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "miracle-x-lab",
@@ -6534,7 +6534,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "collaplay",
@@ -6549,7 +6549,7 @@
       },
       "coordinateSource": "https://data.taipei/dataset/detail?id=b7c8e724-1e98-45ee-a0bd-f3840623ed97",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "tmd-xinzhuang",
@@ -6562,7 +6562,7 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%80%9D%E6%BA%90%E8%B7%AF.csv",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "seeu-coffee",
@@ -6623,7 +6623,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "boven-cafe-taipei",
@@ -6654,7 +6654,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "achun-2410",
@@ -8564,7 +8564,7 @@
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
       "visitNote": "推薦品項：澳式小白、墨爾本魔術、提拉米蘇跟巴斯克。",
-      "disabled": true
+      "disabled": false
     },
     {
       "id": "achun-1512",
@@ -9459,7 +9459,7 @@
         "threads": "https://www.threads.com/@famiii.cafe"
       },
       "verification": false,
-      "disabled": true,
+      "disabled": false,
       "giftStatus": "可能有小物",
       "shopPhoto": {
         "url": "./media/library/famiii-cafe/logo.webp?v=e6edcc2ca5404afb",
@@ -9576,7 +9576,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true,
+      "disabled": false,
       "shopPhoto": {
         "url": "./media/library/katasumi-betogether/logo.webp?v=6aa91b283786768b",
         "source": "https://www.threads.com/@katasumi_betogether",
@@ -9672,7 +9672,7 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": true,
+      "disabled": false,
       "verificationNote": "指定 Threads 帳號依伺服器回傳確認為鄭怡成香舖。品牌官網明列天母會館對外預約地址及提前兩天預約的規則，一卡通公開店家清單亦列士東路200巷43號。Facebook 與 Instagram 由官網連出的品牌賣貨便（https://myship.7-11.com.tw/general/detail/GM2409203665979）確認；課程預約連結取自品牌導覽頁（https://linkgoods.com/1856zyc）。依香品及香器專賣業態沿用選物雜貨。已比對名冊（含下架紀錄）的店名、地址與社群，未發現重複。"
     },
     {
