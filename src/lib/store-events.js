@@ -2,6 +2,8 @@
  * @typedef {Object} StoreEvent
  * @property {string} id
  * @property {string} name
+ * @property {string} [series]
+ * @property {{ title: string, description: string }} [seo]
  * @property {string} [startsAt]
  * @property {string} [endsAt]
  * @property {string} [organizerUrl]
