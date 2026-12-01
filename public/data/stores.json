@@ -1951,8 +1951,12 @@
         "text": "週一至週五 08:00–15:30\n週六、週日 09:00–15:30；不定休，請見店家公告。"
       },
       "shopPhoto": {
-        "url": "./media/library/screaming-bean/logo.webp",
-        "status": "verified"
+        "url": "./media/library/screaming-bean/logo.webp?v=da59e465139fbc0a",
+        "status": "verified",
+        "source": "https://www.threads.com/@sb.coffeeroaster",
+        "platform": "threads",
+        "checkedAt": "2026-12-01",
+        "note": "官方帳號 sb.coffeeroaster 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       },
       "social": {
         "facebook": "https://www.facebook.com/screamingbeantw",
@@ -1961,7 +1965,15 @@
       },
       "verification": true,
       "visitNote": "台南巷弄裡的咖啡店。公休日：週日。\n.\n臨時店休公告於限時動態\n.\n平日：0800-1530\n週六、國定假日：0900-1530\n.",
-      "verificationNote": "使用者提供 Threads；官方 Instagram 同名並連回同一 Threads 帳號。Google 商家卡確認西寧街33-4號及官方 Facebook。未採舊食記的33-3號地址。小物僅呈現靜態可能有小物，不代表即時庫存。"
+      "verificationNote": "使用者提供 Threads；官方 Instagram 同名並連回同一 Threads 帳號。Google 商家卡確認西寧街33-4號及官方 Facebook。未採舊食記的33-3號地址。小物僅呈現靜態可能有小物，不代表即時庫存。",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "url": "https://www.threads.com/@lmanliang/post/DgZ4yw_ElF3",
+          "excerpt": "（編註：本筆僅收錄探店原文連結。）"
+        }
+      ]
     },
     {
       "id": "shiroi-usagi",
