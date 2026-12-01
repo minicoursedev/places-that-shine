@@ -21,17 +21,49 @@ for (const store of categoryStores) {
   byCity.get(city)!.push(store);
 }
 const storesByCity = [...byCity].sort(([a], [b]) => compareText(a, b));
+const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-${row}-${place}`;
 ---
 
 <section class="stores-directory directory page-width" aria-labelledby="stores-title">
   <div class="directory-header">
     <h1 id="stores-title" tabindex="-1">{title}</h1>
     {event && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
-    {(event?.organizerUrl || event?.introduction || event?.sourceUrl) && (
-      <details class="store-event-intro">
+    {(event?.organizerUrl || event?.introduction || event?.sourceUrl || event?.itinerary?.length) && (
+      <details class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]}>
         <summary>活動資訊</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
         {event.introduction && <p class="store-event-description">{event.introduction}</p>}
+        {event.itinerary?.length && (
+          <table class="store-event-itinerary" aria-label="行程">
+            <thead>
+              <tr>
+                <th scope="col">項目</th>
+                <th scope="col">建議時間</th>
+                <th scope="col">內容</th>
+              </tr>
+            </thead>
+            <tbody>
+              {event.itinerary.map(({ item, time, description, storeId, places }, rowIndex) => (
+                <tr>
+                  <th scope="row">
+                    {storeId ? (
+                      <a class="store-itinerary-item" href={storePath(storeId)} data-itinerary-store={storeId}>{item}</a>
+                    ) : places?.length ? (
+                      places.map(({ name }, placeIndex) => (
+                        <>
+                          {placeIndex > 0 && '、'}
+                          <button class="store-itinerary-item" type="button" aria-haspopup="dialog" aria-controls={itineraryPlaceId(rowIndex, placeIndex)}>{name}</button>
+                        </>
+                      ))
+                    ) : item}
+                  </th>
+                  <td>{time}</td>
+                  <td>{description}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
         {event.sourceUrl && <p><a href={event.sourceUrl}>活動原文</a></p>}
       </details>
     )}
@@ -45,18 +77,40 @@ const storesByCity = [...byCity].sort(([a], [b]) => compareText(a, b));
       </label>
     )}
   </div>
-  {!event && (
-    <nav class="store-events" aria-label="現在進行式" hidden>
-      <div class="store-events-header">
-        <label for="store-event-select">現在進行式</label>
-        <button class="store-events-close" type="button" aria-label="關閉活動列">Ⓧ</button>
-      </div>
-      <select id="store-event-select" class="store-input"></select>
-    </nav>
-  )}
   <div id="stores-content" aria-label="店家目錄" data-category={category} data-event-id={event?.id}>
     <p role="status">正在載入店家資料…</p>
   </div>
+  {!event && (
+    <dialog id="store-trips-dialog" class="store-info-dialog store-trips-dialog" aria-labelledby="store-trips-title">
+      <div class="store-trips-header">
+        <h2 id="store-trips-title">文創之旅</h2>
+        <form method="dialog">
+          <button class="store-action store-trips-close" type="submit" aria-label="關閉文創之旅" autofocus>×</button>
+        </form>
+      </div>
+      <ul id="store-trips-list" class="store-trips-list" hidden></ul>
+      <p id="store-trips-empty">目前沒有可瀏覽的行程。</p>
+    </dialog>
+  )}
+  {event?.itinerary?.flatMap(({ places }, rowIndex) => places?.map((place, placeIndex) => {
+    const id = itineraryPlaceId(rowIndex, placeIndex);
+    const directions = new URL('https://www.google.com/maps/dir/');
+    directions.searchParams.set('api', '1');
+    directions.searchParams.set('destination', `${place.address} ${place.name}`);
+    return (
+      <dialog id={id} class="store-info-dialog store-itinerary-place" aria-labelledby={`${id}-title`}>
+        <h2 id={`${id}-title`}>{place.name}</h2>
+        <p class="store-itinerary-address">{place.address}</p>
+        <p>{place.description}</p>
+        {place.phone && <p><a href={`tel:${place.phone}`}>{place.phone}</a></p>}
+        <div class="store-itinerary-actions">
+          <a class="store-action" href={directions.href} target="_blank" rel="noopener noreferrer">導航 ↗</a>
+          <a class="store-action" href={place.sourceUrl} target="_blank" rel="noopener noreferrer">更多資訊 ↗</a>
+          <form method="dialog"><button class="store-action" type="submit" autofocus>關閉</button></form>
+        </div>
+      </dialog>
+    );
+  }) ?? [])}
   <dialog id="store-about-dialog" class="store-info-dialog" aria-labelledby="store-about-title">
     <h2 id="store-about-title">關於發光的店家</h2>
     <p>{description}</p>
@@ -141,6 +195,49 @@ const storesByCity = [...byCity].sort(([a], [b]) => compareText(a, b));
   .store-event-intro p { margin: .3rem 0; overflow-wrap: anywhere; }
   .store-event-intro a { color: var(--accent); }
   .store-event-description { white-space: pre-line; }
+
+  .store-event-intro.has-itinerary { max-height: min(42dvh, 24rem); }
+  .store-event-itinerary {
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 0;
+    line-height: 1.45;
+  }
+  .store-event-itinerary :is(th, td) {
+    padding: .45rem .4rem;
+    border-bottom: 1px solid var(--line);
+    text-align: start;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+  }
+  .store-event-itinerary thead th {
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+  }
+  .store-event-itinerary thead th:first-child { width: 29%; }
+  .store-event-itinerary thead th:nth-child(2) { width: 25%; }
+  .store-event-itinerary tbody td:nth-child(2) { font-variant-numeric: tabular-nums; }
+  .store-itinerary-item {
+    border: 0;
+    padding: 0;
+    background: none;
+    color: var(--accent);
+    font: inherit;
+    text-align: start;
+    text-decoration: underline;
+    text-underline-offset: .18em;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+  }
+  .store-itinerary-place {
+    max-height: calc(100dvh - 2rem);
+    overscroll-behavior: contain;
+  }
+  .store-itinerary-place::backdrop { background: rgb(33 25 18 / .55); }
+  .store-itinerary-address { color: var(--muted); }
+  .store-itinerary-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .store-itinerary-actions form { margin-inline-start: auto; }
 
   .stores-by-city-groups {
     display: grid;

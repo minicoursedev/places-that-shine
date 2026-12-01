@@ -8,13 +8,12 @@ const events = storeEvents.map(event => ({
 }));
 
 export function createStoreEventFilter(directory, pageEventId, onChange) {
-  const nav = directory.querySelector('.store-events');
-  const eventSelect = nav?.querySelector('select');
+  const tripList = directory.querySelector('#store-trips-list');
+  const emptyTrips = directory.querySelector('#store-trips-empty');
   const groupSelect = directory.querySelector('.store-event-group select');
   let available = [];
   let selected;
   let timer;
-  let dismissed = false;
 
   function sync() {
     clearTimeout(timer);
@@ -31,27 +30,23 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
     }
     if (legacyId !== null) history.replaceState(history.state, '', url);
     selected = nextSelected;
-    if (nav && (next.length !== available.length || next.some((event, i) => event !== available[i]))) {
+    if (tripList && (next.length !== available.length || next.some((event, i) => event !== available[i]))) {
       available = next;
-      nav.hidden = dismissed || available.length === 0;
-      const placeholder = new Option('選擇活動', '', true, true);
-      placeholder.disabled = true;
-      eventSelect.replaceChildren(placeholder, ...available.map(event => new Option(event.name, event.id)));
+      tripList.replaceChildren(...available.map(event => {
+        const row = document.createElement('li');
+        const link = document.createElement('a');
+        link.href = storeEventPath(event.id);
+        link.textContent = event.name;
+        row.append(link);
+        return row;
+      }));
+      tripList.hidden = !available.length;
+      emptyTrips.hidden = available.length > 0;
     }
     const boundary = Math.min(...events.flatMap(event => [event.start, event.end]).filter(time => time > now));
     if (Number.isFinite(boundary)) timer = setTimeout(sync, Math.min(boundary - now, 2_147_483_647));
   }
 
-  nav?.querySelector('.store-events-close').addEventListener('click', () => {
-    dismissed = nav.hidden = true;
-    directory.querySelector('h1').focus({ preventScroll: true });
-  });
-  eventSelect?.addEventListener('change', () => {
-    const id = eventSelect.value;
-    if (!id) return;
-    eventSelect.value = '';
-    location.assign(storeEventPath(id));
-  });
   groupSelect?.addEventListener('change', onChange);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
   window.addEventListener('pageshow', sync);

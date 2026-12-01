@@ -1,5 +1,6 @@
 import { readStores } from '../lib/oshen-store-data';
 import { storeCategoryPath, storeCity, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
+import { storeEventPath } from '../lib/store-events.js';
 import { setFullscreenScroll } from '../../public/js/fullscreen-scroll.js';
 import { createStoreCategoryNavigation, storeCategoryFromPath } from './store-category-navigation.js';
 import { storeCategoryIcon } from './store-marker-icons.js';
@@ -10,6 +11,7 @@ import { appendStoreWorkPreview } from './store-work-preview.js';
 const STORE_FEED = '/data/stores.json';
 const PAGE_SIZE = 12;
 const TAIWAN_BOUNDS = [[21.88, 117.97], [26.42, 122.05]];
+const EVENT_AREA_LABEL_OFFSETS = { top: [0, -6], bottom: [0, 10], left: [-4, 0], right: [4, 0] };
 const compareText = new Intl.Collator('zh-Hant-TW').compare;
 
 function element(tag, className, text) {
@@ -443,6 +445,61 @@ function storeCoordinates(shop) {
   return shop.latlng ? [shop.latlng.lat, shop.latlng.lng] : null;
 }
 
+function createMapLandmarkPicker(directory, areas, onChoose) {
+  const trigger = element('button', 'store-action store-map-landmarks', '景點總覽');
+  trigger.type = 'button';
+  trigger.setAttribute('aria-haspopup', 'dialog');
+  const dialog = element('dialog', 'store-info-dialog store-map-landmark-dialog');
+  dialog.id = 'store-map-landmark-dialog';
+  trigger.setAttribute('aria-controls', dialog.id);
+
+  const header = element('div', 'store-map-landmark-header');
+  const title = element('h2', '', '景點總覽');
+  title.id = 'store-map-landmark-title';
+  dialog.setAttribute('aria-labelledby', title.id);
+  const close = element('button', 'store-action store-map-landmark-close', '×');
+  close.type = 'button';
+  close.autofocus = true;
+  close.setAttribute('aria-label', '關閉景點總覽');
+  close.addEventListener('click', () => dialog.close());
+  header.append(title, close);
+
+  function choose(name) {
+    dialog.close();
+    onChoose(name);
+  }
+
+  const overview = element('button', 'store-action store-map-landmark-overview', '回到全圖');
+  overview.type = 'button';
+  overview.addEventListener('click', () => choose());
+  const list = element('ul', 'store-map-landmark-list');
+  for (const [name, { point }] of areas) {
+    const item = element('li');
+    const option = element('button', 'store-map-landmark-option');
+    option.type = 'button';
+    const swatch = element('span', 'store-map-landmark-swatch');
+    swatch.style.backgroundColor = point.options.fillColor;
+    swatch.setAttribute('aria-hidden', 'true');
+    option.append(swatch, element('span', '', name));
+    option.addEventListener('click', () => choose(name));
+    item.append(option);
+    list.append(item);
+  }
+
+  dialog.append(header, overview, list);
+  directory.append(dialog);
+  trigger.addEventListener('click', () => dialog.showModal());
+  dialog.addEventListener('close', () => trigger.focus({ preventScroll: true }));
+  dialog.addEventListener('click', click => {
+    if (click.target !== dialog) return;
+    const { left, right, top, bottom } = dialog.getBoundingClientRect();
+    if (click.clientX < left || click.clientX > right || click.clientY < top || click.clientY > bottom) {
+      dialog.close();
+    }
+  });
+  return trigger;
+}
+
 async function createStoreMap(container, layout, message, sortCenterButton, sheet, mobile, onSelectMobileStore, event) {
   const [{ default: L }] = await Promise.all([
     import('leaflet'),
@@ -451,7 +508,9 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
   ]);
   globalThis.L = L;
   await loadAsset('script', '/vendor/leaflet-markercluster/leaflet.markercluster.js');
-  const map = L.map(container, { scrollWheelZoom: false, maxZoom: 19 });
+  const map = L.map(container, {
+    scrollWheelZoom: false, maxZoom: 19, zoomSnap: event?.mapAreas?.length ? .25 : 1,
+  });
   let userMarker;
   let pendingFocus;
   let viewBeforeSheet;
@@ -473,6 +532,15 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     map.setView(map.unproject(center, zoom), zoom, { animate: false });
   }
 
+  function fitMapBounds(bounds, maxZoom) {
+    map.fitBounds(bounds, {
+      animate: false,
+      paddingTopLeft: overlayPadding().add([28, 28]),
+      paddingBottomRight: [28, 28],
+      maxZoom,
+    });
+  }
+
   function closeDetails() {
     pendingFocus = null;
     sheet.close();
@@ -488,11 +556,6 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
   }
   positionZoomControl();
   mobile.addEventListener('change', positionZoomControl);
-  const actions = L.control({ position: 'bottomright' });
-  actions.onAdd = () => {
-    L.DomEvent.disableClickPropagation(sortCenterButton);
-    return sortCenterButton;
-  };
 
   function basemapUnavailable() {
     message.textContent = '底圖目前無法載入，仍可選取標記查看店家，或切換回清單。';
@@ -508,13 +571,106 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       basemapUnavailable();
     }
   });
-  actions.addTo(map);
-
-  const connectedGroups = event?.connectMarkers ? event.groups : [];
-  const connections = connectedGroups.length ? L.polyline([], {
-    color: '#9a451e', weight: 4, opacity: .95, dashArray: '7 6',
-    interactive: false, className: 'store-event-connections',
+  const mapRoute = event?.mapRoute ?? [];
+  const hasMapRoute = mapRoute.length > 1;
+  const connectedGroups = !hasMapRoute && event?.connectMarkers ? event.groups : [];
+  const connections = hasMapRoute || connectedGroups.length ? L.polyline(mapRoute, {
+    color: '#9a451e', weight: 4, opacity: .95, dashArray: hasMapRoute ? undefined : '7 6',
+    interactive: false,
+    className: hasMapRoute ? 'store-event-connections store-event-route' : 'store-event-connections',
+    attribution: hasMapRoute ? '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' : undefined,
   }).addTo(map) : null;
+
+  const areaBounds = L.latLngBounds();
+  const areas = new Map();
+  for (const {
+    name, coordinates, color = '#74419c', fillColor = color, labelDirection = 'top', labelPosition,
+  } of event?.mapAreas ?? []) {
+    const area = L.polygon(coordinates, {
+      color, weight: 2, fillColor, fillOpacity: .42,
+      smoothFactor: 0, interactive: false, className: 'store-event-area',
+    }).addTo(map);
+    area.on('tooltipopen', ({ tooltip }) => {
+      tooltip.getElement().style.setProperty('--store-event-area-color', color);
+      if (labelPosition) tooltip.setLatLng(labelPosition);
+    });
+    area.bindTooltip(element('span', '', name), {
+      permanent: true, direction: labelDirection, offset: EVENT_AREA_LABEL_OFFSETS[labelDirection],
+      className: 'store-event-area-label',
+    });
+    const bounds = area.getBounds();
+    const point = L.circleMarker(bounds.getCenter(), {
+      radius: 3, stroke: false, fillColor: color, fillOpacity: 0,
+      interactive: false, className: 'store-event-area-point',
+    }).addTo(map);
+    const directions = [labelDirection, ...Object.keys(EVENT_AREA_LABEL_OFFSETS).filter(direction => direction !== labelDirection)];
+    areas.set(name, { bounds, point, tooltip: area.getTooltip(), directions });
+    areaBounds.extend(bounds);
+  }
+
+  let focusedArea;
+  let overviewBounds;
+  let labelFrame;
+  function layoutAreaLabels() {
+    const viewport = container.getBoundingClientRect();
+    const padding = overlayPadding();
+    const occupied = [...container.querySelectorAll('.store-marker, .store-map-actions, .leaflet-control-zoom')]
+      .map(marker => marker.getBoundingClientRect());
+    const order = [...areas.values()];
+    if (focusedArea) {
+      order.splice(order.indexOf(focusedArea), 1);
+      order.unshift(focusedArea);
+    }
+
+    for (const { bounds, point, tooltip, directions } of order) {
+      const size = map.project(bounds.getNorthEast()).subtract(map.project(bounds.getSouthWest()));
+      // Keep small footprints identifiable in the route overview.
+      point.setStyle({ fillOpacity: Math.max(size.x, -size.y) < 4 ? 1 : 0 });
+
+      const label = tooltip.getElement();
+      const visible = directions.some(direction => {
+        if (tooltip.options.direction !== direction) {
+          L.setOptions(tooltip, { direction, offset: EVENT_AREA_LABEL_OFFSETS[direction] });
+          tooltip.update();
+        }
+        const rect = label.getBoundingClientRect();
+        const fits = rect.left >= viewport.left + padding.x && rect.right <= viewport.right
+          && rect.top >= viewport.top + padding.y && rect.bottom <= viewport.bottom
+          && !occupied.some(other => rect.left < other.right + 4 && rect.right > other.left - 4
+            && rect.top < other.bottom + 4 && rect.bottom > other.top - 4);
+        if (fits) occupied.push(rect);
+        return fits;
+      });
+      label.style.visibility = visible ? '' : 'hidden';
+    }
+  }
+  function scheduleAreaLabels() {
+    cancelAnimationFrame(labelFrame);
+    labelFrame = requestAnimationFrame(layoutAreaLabels);
+  }
+
+  const actions = L.control({ position: 'bottomright' });
+  actions.onAdd = () => {
+    if (!areas.size) {
+      L.DomEvent.disableClickPropagation(sortCenterButton);
+      return sortCenterButton;
+    }
+    const group = element('div', 'store-map-actions');
+    const picker = createMapLandmarkPicker(container.closest('.stores-directory'), areas, name => {
+      focusedArea = areas.get(name);
+      const bounds = focusedArea?.bounds ?? overviewBounds;
+      if (!bounds) return;
+      closeDetails();
+      fitMapBounds(bounds, focusedArea ? 18 : 19);
+      scheduleAreaLabels();
+    });
+    group.append(picker, sortCenterButton);
+    L.DomEvent.disableClickPropagation(group);
+    return group;
+  };
+  actions.addTo(map);
+  if (areas.size) map.on('moveend resize', scheduleAreaLabels);
+
   const markers = L.markerClusterGroup({
     maxClusterRadius: 45,
     disableClusteringAtZoom: event?.disableClusteringAtZoom ?? (connections ? 17 : null),
@@ -543,7 +699,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (isMobile) map.invalidateSize({ pan: false });
       if (focusTarget) {
         // Returning focus to a marker outside the viewport would pan the map back to it.
-        const target = isMobile && !previousView ? container : focusTarget;
+        const target = isMobile && !previousView && container.contains(focusTarget) ? container : focusTarget;
         target.focus({ preventScroll: true });
       }
       if (isMobile && previousView) {
@@ -577,6 +733,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     },
     resize() {
       map.invalidateSize({ pan: false });
+      if (areas.size) scheduleAreaLabels();
     },
     focusStore(id, trigger) {
       const marker = markers.getLayers().find(pin => pin.options.storeId === id);
@@ -636,7 +793,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         });
         pins.push(marker);
       }
-      if (connections) {
+      if (connections && !hasMapRoute) {
         const positions = new Map(pins.map(pin => [pin.options.storeId, pin.getLatLng()]));
         const lines = connectedGroups.map(group => {
           const points = group.storeIds.map(id => positions.get(id)).filter(Boolean);
@@ -645,16 +802,11 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         });
         connections.setLatLngs(lines.filter(points => points.length > 1));
       }
+      const bounds = L.latLngBounds(pins.map(pin => pin.getLatLng())).extend(areaBounds);
+      if (hasMapRoute && connections) bounds.extend(connections.getBounds());
+      overviewBounds = bounds.isValid() ? bounds : TAIWAN_BOUNDS;
       if (center) centerView(center, 16);
-      else if (!previousView) {
-        const bounds = pins.length ? L.latLngBounds(pins.map(pin => pin.getLatLng())) : TAIWAN_BOUNDS;
-        map.fitBounds(bounds, {
-          animate: false,
-          paddingTopLeft: overlayPadding().add([28, 28]),
-          paddingBottomRight: [28, 28],
-          maxZoom: connections ? 19 : 15,
-        });
-      }
+      else if (!previousView) fitMapBounds(overviewBounds, connections ? 19 : 15);
       markers.addLayers(pins);
       markers.addTo(map);
       if (previousView) map.setView(previousView.center, previousView.zoom, { animate: false });
@@ -664,11 +816,13 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
 
 export async function mountStores(root) {
   const directory = root.closest('.stores-directory');
+  const pageEventId = root.dataset.eventId || '';
   const navigateCategoryPage = createStoreCategoryNavigation(root);
   const initialCategory = root.dataset.category || '';
   let activeCategory = initialCategory;
   const mobile = window.matchMedia('(max-width: 560px)');
-  const openShare = createStoreShare(document.getElementById('store-share-dialog'));
+  const shareDialog = document.getElementById('store-share-dialog');
+  const openShare = createStoreShare(shareDialog);
   let photoScroll = null;
   const openPhotos = createStorePhotoViewer(document.getElementById('store-photo-viewer'), () => {
     photoScroll = window.scrollY;
@@ -726,14 +880,26 @@ export async function mountStores(root) {
   tools.append(...directory.querySelectorAll('.store-static-directory, .store-category-directory'));
 
   const toolbar = element('div', 'store-toolbar');
+  toolbar.classList.toggle('is-event-toolbar', Boolean(pageEventId));
   toolbar.setAttribute('role', 'group');
-  toolbar.setAttribute('aria-label', '店家功能');
+  toolbar.setAttribute('aria-label', pageEventId ? '活動功能' : '店家功能');
   const homeLink = element('a', '', '首頁');
   homeLink.href = '/';
+  toolbar.append(homeLink);
+  const tripsDialog = directory.querySelector('#store-trips-dialog');
+  if (tripsDialog) {
+    const tripsButton = element('button', 'store-toolbar-trip', '文創之旅');
+    tripsButton.type = 'button';
+    tripsButton.setAttribute('aria-haspopup', 'dialog');
+    tripsButton.setAttribute('aria-controls', tripsDialog.id);
+    tripsButton.addEventListener('click', () => tripsDialog.showModal());
+    tripsDialog.addEventListener('close', () => tripsButton.focus({ preventScroll: true }));
+    toolbar.append(tripsButton);
+  }
   const aboutDialog = document.getElementById('store-about-dialog');
-  const aboutButton = element('button', '', '關於');
-  aboutButton.setAttribute('aria-haspopup', 'dialog');
-  aboutButton.setAttribute('aria-controls', aboutDialog.id);
+  const pageAction = element('button', '', pageEventId ? '分享' : '關於');
+  pageAction.setAttribute('aria-haspopup', 'dialog');
+  pageAction.setAttribute('aria-controls', pageEventId ? shareDialog.id : aboutDialog.id);
   const locateButton = element('button', 'store-toolbar-locate');
   const locateLabel = element('span', 'store-location-label', '定位');
   const locateIcon = element('span', 'store-locate-icon');
@@ -745,10 +911,14 @@ export async function mountStores(root) {
   locateButton.setAttribute('aria-controls', locationHelp.id);
   locateButton.setAttribute('aria-expanded', 'false');
   locateButton.disabled = true;
-  const toolsToggle = element('button', '', '工具');
-  toolsToggle.setAttribute('aria-controls', tools.id);
-  aboutButton.type = locateButton.type = toolsToggle.type = 'button';
-  toolbar.append(homeLink, aboutButton, locateButton, locationHelp, toolsToggle);
+  const toolsToggle = pageEventId ? null : element('button', '', '工具');
+  pageAction.type = locateButton.type = 'button';
+  toolbar.append(pageAction, locateButton, locationHelp);
+  if (toolsToggle) {
+    toolsToggle.type = 'button';
+    toolsToggle.setAttribute('aria-controls', tools.id);
+    toolbar.append(toolsToggle);
+  }
   root.after(toolbar);
 
   const retry = element('button', 'store-action', '重新載入');
@@ -799,7 +969,6 @@ export async function mountStores(root) {
   let locationPermission;
   let permissionCheck = 0;
   let firstMobileStoreSelected = false;
-  const pageEventId = root.dataset.eventId || '';
   const eventFilter = createStoreEventFilter(directory, pageEventId, () => {
     cancelAutomaticLocation();
     if (!search.disabled) filterStores();
@@ -816,7 +985,7 @@ export async function mountStores(root) {
 
   function setToolsExpanded(expanded) {
     tools.classList.toggle('is-collapsed', !expanded);
-    toolsToggle.setAttribute('aria-expanded', String(expanded));
+    toolsToggle?.setAttribute('aria-expanded', String(expanded));
     updateMap();
   }
 
@@ -1115,8 +1284,15 @@ export async function mountStores(root) {
     if (expanded && !showingMap) tools.scrollIntoView({ block: 'nearest' });
   }
 
-  aboutButton.addEventListener('click', () => aboutDialog.showModal());
-  toolsToggle.addEventListener('click', toggleTools);
+  pageAction.addEventListener('click', () => {
+    if (pageEventId) {
+      const name = directory.querySelector('h1').textContent;
+      void openShare({ id: pageEventId, name }, storeEventPath(pageEventId));
+    } else {
+      aboutDialog.showModal();
+    }
+  });
+  toolsToggle?.addEventListener('click', toggleTools);
   filterToggle.addEventListener('click', () => {
     const expanded = filterToggle.getAttribute('aria-expanded') === 'true';
     filterToggle.setAttribute('aria-expanded', String(!expanded));
@@ -1127,6 +1303,23 @@ export async function mountStores(root) {
   category.addEventListener('change', () => {
     if (eventFilter.selected) filterStores();
     else void changeCategory(category.value);
+  });
+  directory.querySelector('.store-event-itinerary')?.addEventListener('click', event => {
+    const placeButton = event.target.closest?.('button[aria-controls]');
+    if (placeButton) {
+      const dialog = document.getElementById(placeButton.getAttribute('aria-controls'));
+      dialog.addEventListener('close', () => placeButton.focus({ preventScroll: true }), { once: true });
+      dialog.showModal();
+      return;
+    }
+    const link = event.target.closest?.('a[data-itinerary-store]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+        event.shiftKey || event.altKey) return;
+    const shop = stores.find(store => store.id === link.dataset.itineraryStore);
+    if (!shop) return;
+    event.preventDefault();
+    cancelAutomaticLocation();
+    storeSheet.open(shop, undefined, undefined, link);
   });
   directory.addEventListener('click', event => {
     const link = event.target.closest?.('.store-category-directory a');
@@ -1202,8 +1395,8 @@ export async function mountStores(root) {
   retry.addEventListener('click', async () => {
     await loadStores();
     if (!retry.hidden) retry.focus();
-    else if (toolsToggle.getAttribute('aria-expanded') === 'true') search.focus();
-    else toolsToggle.focus();
+    else if (toolsToggle?.getAttribute('aria-expanded') === 'true') search.focus();
+    else (toolsToggle ?? pageAction).focus();
   });
 
   setToolsExpanded(false);

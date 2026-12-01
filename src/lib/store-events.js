@@ -9,8 +9,30 @@
  * @property {boolean} [connectMarkers]
  * @property {number} [disableClusteringAtZoom] Use 0 to show individual markers at every zoom.
  * @property {string} [introduction]
+ * @property {StoreEventItineraryItem[]} [itinerary]
  * @property {string} [shareImageAlt]
+ * @property {[number, number][]} [mapRoute] Road coordinates in latitude, longitude order.
+ * @property {StoreEventMapArea[]} [mapAreas]
  * @property {{ name: string, storeIds: string[], closedLoop?: boolean }[]} groups
+ */
+
+/**
+ * @typedef {Object} StoreEventItineraryItem
+ * @property {string} item
+ * @property {string} time
+ * @property {string} description
+ * @property {string} [storeId]
+ * @property {{ name: string, address: string, description: string, sourceUrl: string, phone?: string }[]} [places]
+ */
+
+/**
+ * @typedef {Object} StoreEventMapArea
+ * @property {string} name
+ * @property {[number, number][]} coordinates Polygon vertices in latitude, longitude order.
+ * @property {string} [color]
+ * @property {string} [fillColor]
+ * @property {'top' | 'bottom' | 'left' | 'right'} [labelDirection]
+ * @property {[number, number]} [labelPosition]
  */
 const files = import.meta.glob('../../public/data/store-events/*.json', { eager: true, import: 'default' });
 
