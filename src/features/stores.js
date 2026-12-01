@@ -883,9 +883,10 @@ export async function mountStores(root) {
   toolbar.classList.toggle('is-event-toolbar', Boolean(pageEventId));
   toolbar.setAttribute('role', 'group');
   toolbar.setAttribute('aria-label', pageEventId ? '活動功能' : '店家功能');
-  const homeLink = element('a', '', '首頁');
-  homeLink.href = '/';
-  toolbar.append(homeLink);
+  const returnToStores = root.hasAttribute('data-return-to-stores');
+  const backLink = element('a', '', returnToStores ? '上一頁' : '首頁');
+  backLink.href = returnToStores ? '/stores/' : '/';
+  toolbar.append(backLink);
   const tripsDialog = directory.querySelector('#store-trips-dialog');
   if (tripsDialog) {
     const tripsButton = element('button', 'store-toolbar-trip', '文創之旅');
@@ -1304,7 +1305,19 @@ export async function mountStores(root) {
     if (eventFilter.selected) filterStores();
     else void changeCategory(category.value);
   });
-  directory.querySelector('.store-event-intro')?.addEventListener('click', event => {
+  const introduction = directory.querySelector('.store-event-intro');
+  const introductionToggle = directory.querySelector('.store-event-intro-toggle');
+  if (introduction && introductionToggle) {
+    function syncIntroductionToggle() {
+      introductionToggle.textContent = introduction.open ? '收合活動資訊' : '展開活動資訊';
+      introductionToggle.setAttribute('aria-expanded', String(introduction.open));
+    }
+    introductionToggle.addEventListener('click', () => { introduction.open = !introduction.open; });
+    introduction.addEventListener('toggle', syncIntroductionToggle);
+    syncIntroductionToggle();
+    introductionToggle.hidden = false;
+  }
+  introduction?.addEventListener('click', event => {
     const placeButton = event.target.closest?.('.store-event-itinerary button[aria-controls]');
     if (placeButton) {
       const dialog = document.getElementById(placeButton.getAttribute('aria-controls'));

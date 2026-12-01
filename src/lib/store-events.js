@@ -10,6 +10,7 @@
  * @property {string} [sourceUrl]
  * @property {boolean} [connectMarkers]
  * @property {number} [disableClusteringAtZoom] Use 0 to show individual markers at every zoom.
+ * @property {boolean} [compactControls] Put the introduction toggle by the groups and the return link in the bottom toolbar.
  * @property {string | (string | { text: string, storeId: string })[]} [introduction]
  * @property {boolean} [introductionOpen]
  * @property {StoreEventItineraryItem[]} [itinerary]

@@ -10,6 +10,10 @@ interface Props { category?: string; event?: StoreEvent }
 const { category, event } = Astro.props;
 const title = event?.name || category || '發光的店家';
 const description = '發光的店家整理台灣各地的小店與生活服務，可搜尋店家並查看到訪資訊與地圖位置。';
+const compactControls = event?.compactControls === true;
+const hasIntroduction = event && (event.organizerUrl || event.introduction || event.sourceUrl || event.itinerary?.length);
+const hasGroups = event && event.groups.length > 1;
+const showIntroductionToggle = compactControls && !!hasIntroduction;
 const eventStores = event && new Set(event.groups.flatMap(group => group.storeIds));
 const compareText = new Intl.Collator('zh-Hant-TW').compare;
 const categoryStores = stores.filter(store => (!category || store.category === category) && (!eventStores || eventStores.has(store.id)))
@@ -27,9 +31,9 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
 <section class="stores-directory directory page-width" aria-labelledby="stores-title">
   <div class="directory-header">
     <h1 id="stores-title" tabindex="-1">{title}</h1>
-    {event && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
-    {(event?.organizerUrl || event?.introduction || event?.sourceUrl || event?.itinerary?.length) && (
-      <details class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
+    {event && !compactControls && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
+    {hasIntroduction && (
+      <details id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
         <summary>活動資訊</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
         {event.introduction && (
@@ -73,17 +77,24 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
         {event.sourceUrl && <p><a href={event.sourceUrl}>活動原文</a></p>}
       </details>
     )}
-    {event && event.groups.length > 1 && (
-      <label class="store-event-group">
-        活動分組
-        <select class="store-input">
-          <option value="">全部分組</option>
-          {event.groups.map(group => <option value={group.name}>{group.name}</option>)}
-        </select>
-      </label>
+    {(hasGroups || showIntroductionToggle) && (
+      <div class:list={['store-event-controls', { 'has-introduction-toggle': showIntroductionToggle }]}>
+        {hasGroups && (
+          <label class="store-event-group">
+            活動分組
+            <select class="store-input">
+              <option value="">全部分組</option>
+              {event.groups.map(group => <option value={group.name}>{group.name}</option>)}
+            </select>
+          </label>
+        )}
+        {showIntroductionToggle && (
+          <button class="store-action store-event-intro-toggle" type="button" aria-controls="store-event-intro" hidden></button>
+        )}
+      </div>
     )}
   </div>
-  <div id="stores-content" aria-label="店家目錄" data-category={category} data-event-id={event?.id}>
+  <div id="stores-content" aria-label="店家目錄" data-category={category} data-event-id={event?.id} data-return-to-stores={compactControls ? '' : undefined}>
     <p role="status">正在載入店家資料…</p>
   </div>
   {!event && (
@@ -146,6 +157,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     <button class="store-photo-control store-photo-next" type="button" aria-label="下一張照片" data-photo-next>›</button>
   </dialog>
   {!category && <noscript>
+    {compactControls && <p><a href="/stores/">上一頁</a></p>}
     <p>搜尋、篩選與地圖需要 JavaScript。</p>
     <nav aria-label="店家目錄" class="stores-by-city-groups">
       {storesByCity.map(([city, cityStores]) => (
@@ -202,6 +214,21 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
   .store-event-intro a { color: var(--accent); }
   .store-event-description { white-space: pre-line; }
   .store-event-description a { text-decoration: underline; text-underline-offset: .18em; }
+  .store-event-controls { display: contents; }
+  .store-event-controls.has-introduction-toggle {
+    display: flex;
+    flex: 0 0 100%;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .35rem .55rem;
+  }
+  .has-introduction-toggle .store-event-group { flex-basis: auto; }
+  .store-event-intro-toggle {
+    min-height: 44px;
+    padding-inline: .7rem;
+    font-size: .875rem;
+    white-space: nowrap;
+  }
 
   .store-event-intro.has-itinerary { max-height: min(42dvh, 24rem); }
   .store-event-itinerary {
