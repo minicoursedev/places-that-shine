@@ -11133,6 +11133,36 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 muwu__studio 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "haoglutenfree",
+      "name": "好肌麩 無麩食品行",
+      "address": "高雄市三民區漢口街121號2樓（登記地址）",
+      "category": "烘焙",
+      "latlng": {
+        "lat": 22.6434786,
+        "lng": 120.2971158
+      },
+      "coordinateSource": "https://data.gov.tw/dataset/177859",
+      "coordinateNote": "高雄市政府民政局 115 年 6 月門牌資料列有三民區十美里漢口街121號，TWD97 坐標（177756.614, 2504975.957）換算為本筆經緯度。",
+      "addressSource": "https://www.haoglutenfree.com.tw/",
+      "visitNote": "好肌麩用臺灣米製作無麩質蒸米包與米吐司，也販售無糖杏仁飲。官網接受預訂，提供宅配及超商取貨。店家未公告漢口街登記地址開放門市或自取。統一編號 94709689。",
+      "social": {
+        "instagram": "https://www.instagram.com/haoglutenfree/",
+        "threads": "https://www.threads.com/@haoglutenfree",
+        "website": "https://www.haoglutenfree.com.tw/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/haoglutenfree/logo.webp?v=abb0a07019a9a282",
+        "source": "https://www.threads.com/@haoglutenfree",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "取自官方 Threads 帳號 haoglutenfree 的 hd_profile_pic_versions，頭像為好肌麩字標。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
