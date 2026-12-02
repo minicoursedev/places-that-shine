@@ -11832,6 +11832,35 @@
         "note": "官方帳號 chemaowei 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "jiejie-unclecat-kitchen",
+      "name": "爵爵&貓叔商行",
+      "address": "高雄市苓雅區興中一路243巷41號",
+      "category": "正餐",
+      "phone": "07-334-4630",
+      "social": {
+        "instagram": "https://www.instagram.com/jiejie_unclecat.kitchen/",
+        "threads": "https://www.threads.com/@jiejie_unclecat.kitchen"
+      },
+      "visitNote": "專門賣港式茶餐廳的麵食和小食！歡迎路過來吃看看❤️",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/jiejie-unclecat-kitchen/logo.webp?v=79944ac12debf915",
+        "source": "https://www.threads.com/@jiejie_unclecat.kitchen",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 jiejie_unclecat.kitchen 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 22.616970631597,
+        "lng": 120.31121757247
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E8%88%88%E4%B8%AD%E4%B8%80%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：高雄市苓雅區普照里3鄰興中一路243巷41號"
     }
   ]
 }
