@@ -12469,6 +12469,37 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Woolloomooloo&query_place_id=ChIJlxI4ismrQjQRnmAHnozDIug",
       "coordinateNote": "Google 地圖商家圖釘：Woolloomooloo，110臺北市信義區中興里信義路四段379號"
+    },
+    {
+      "id": "coffee-intro-taichung",
+      "name": "著手咖啡 Coffee Intro（臺中店）",
+      "address": "台中市西區昇平街78號",
+      "category": "咖啡廳",
+      "phone": "04-2301-1733",
+      "email": "coffeeintro2016@gmail.com",
+      "social": {
+        "website": "https://www.coffeeintro.com",
+        "facebook": "https://www.facebook.com/coffeeintro2016",
+        "instagram": "https://www.instagram.com/coffeeintro_tw/"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "visitNote": "我們與不同烘焙師合作，透過杯測挑選每個季節最想呈現給你的咖啡風味。希望大家走進著手，能放鬆自在地享受我們挑選的咖啡，讓每一杯都成為踏入精緻咖啡世界的美好啟程。",
+      "shopPhoto": {
+        "url": "./media/library/coffee-intro-taichung/logo.webp?v=894149b16241c5e6",
+        "source": "https://www.facebook.com/coffeeintro2016",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；著手咖啡 Coffee Intro | Taichung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 430 × 430。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.145632202276,
+        "lng": 120.66143074363
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/66-%E6%98%87%E5%B9%B3%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺中市西區昇平里21鄰昇平街78號"
     }
   ]
 }
