@@ -12171,6 +12171,30 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%A4%AA%E5%8E%9F%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建泰里2鄰太原路131號"
+    },
+    {
+      "id": "bosun-cafe",
+      "name": "珈琲寶山",
+      "address": "臺北市中山區長安西路36號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.049996850137,
+        "lng": 121.52050505992
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中山區民安里4鄰長安西路36號",
+      "social": {},
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/BOSUNCAFE/",
+        "platform": "facebook",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "WalkerLand 店家報導將此頁列為珈琲寶山的粉絲專頁：https://www.walkerland.com.tw/article/view/382733；尚無可驗證的個人檔案頭像網址。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
