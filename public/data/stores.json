@@ -11684,6 +11684,35 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "maliyang-taitung",
+      "name": "嶼浪 Maliyang",
+      "address": "臺東縣臺東市民族里新生路295號1樓",
+      "category": "正餐",
+      "phone": "0912-920-295",
+      "latlng": {
+        "lat": 22.7575001,
+        "lng": 121.1424804
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B6%BC%E6%B5%AA+Maliyang&query_place_id=ChIJNwJeTK-5bzQRgwMbj-ObPA4",
+      "coordinateNote": "Google 地圖商家圖釘：嶼浪 Maliyang，95053臺東縣臺東市民族里新生路295號一樓",
+      "social": {
+        "threads": "https://www.threads.com/@maliyang.pangcah",
+        "website": "https://janice.life/maliyang/#rtoc-1"
+      },
+      "visitNote": "義大利麵｜燉飯｜特色料理｜咖哩｜手作甜點",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/maliyang-taitung/logo.webp?v=ed889919ea9511a4",
+        "source": "https://www.threads.com/@maliyang.pangcah",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 maliyang.pangcah 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
