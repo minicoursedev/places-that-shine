@@ -11629,6 +11629,35 @@
         "note": "官方帳號 claire691210 的 hd_profile_pic_versions",
         "url": "./media/library/claire691210/logo.webp?v=2b0c1a774d9b0542"
       }
+    },
+    {
+      "id": "sianghi-juicebar",
+      "name": "双喜冰果室 Siang-hí",
+      "address": "宜蘭縣宜蘭市泰山路144號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 24.752344789846,
+        "lng": 121.739692471
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10002-%E6%B3%B0%E5%B1%B1%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：宜蘭縣宜蘭市泰山里6鄰泰山路144號",
+      "phone": "03-936-0899",
+      "social": {
+        "instagram": "https://www.instagram.com/sianghi.juicebar/",
+        "threads": "https://www.threads.com/@sianghi.juicebar"
+      },
+      "visitNote": "用好水果，打一杯真心實意的純果汁。僅提供外帶服務，每日果汁品項以現場供應為主。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/sianghi-juicebar/logo.webp?v=3c880cc758021a57",
+        "source": "https://www.threads.com/@sianghi.juicebar",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 sianghi.juicebar 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-02"
+      }
     }
   ]
 }
