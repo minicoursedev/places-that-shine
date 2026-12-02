@@ -11303,6 +11303,32 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 fongsiangcafe521 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "john-handmade-vegetarian-changhua",
+      "name": "John手作蔬食",
+      "address": "彰化縣彰化市華山路78號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.0747927,
+        "lng": 120.5410578
+      },
+      "coordinateSource": "Google Maps",
+      "coordinateNote": "取同名店家地點頁的 !3d 與 !4d 座標，門牌與彰化縣政府名單相符：https://www.google.com/maps/place/JoHn%2B%E6%89%8B%E4%BD%9C%E8%94%AC%E9%A3%9F/@24.0747927,120.5384829,17z/data=!3m1!4b1!4m6!3m5!1s0x3469388fbef1cf25:0xbfdae9ee1f02ff9b!8m2!3d24.0747927!4d120.5410578!16s%2Fg%2F11cl_l_7xc?entry=ttu&g_ep=EgoyMDI1MDIxOS4xIKXMDSoASAFQAw%3D%3D",
+      "social": {
+        "threads": "https://www.threads.com/@johnlin0411"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/john-handmade-vegetarian-changhua/logo.webp?v=dea89de4a34c063e",
+        "source": "https://www.threads.com/@johnlin0411",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 johnlin0411 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
