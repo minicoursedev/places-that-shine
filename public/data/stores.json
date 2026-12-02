@@ -12279,6 +12279,30 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "haha-cafe-taipei",
+      "name": "ハハ珈琲店",
+      "address": "臺北市中山區雙城街47-1號",
+      "category": "咖啡廳",
+      "phone": "02-2595-3122",
+      "latlng": {
+        "lat": 25.067796622124,
+        "lng": 121.52440952229
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%9B%99%E5%9F%8E%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中山區圓山里11鄰雙城街47之1號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/hahacafe_tw/",
+        "platform": "instagram",
+        "status": "pending",
+        "note": "WalkerLand 店家介紹（https://www.walkerland.com.tw/article/view/395242）將此帳號列為該店的 Instagram；本次來源未提供可驗證的個人檔案頭像圖片網址。"
+      }
     }
   ]
 }
