@@ -12439,6 +12439,36 @@
         "status": "unverified",
         "note": "DIGIPHOTO 的店家資訊將此連結列為貳月咖啡的 Facebook 粉絲團（https://digiphoto.techbang.com/posts/5830-two-month-dog-bean-curd-from-coffee-shop-regular-greeting）；已取得的來源未提供可驗證的個人檔案頭像圖片網址。"
       }
+    },
+    {
+      "id": "woolloomooloo-xinyi",
+      "name": "Woolloomooloo（信義店）",
+      "address": "臺北市信義區信義路四段379號",
+      "category": "正餐",
+      "phone": "02-8789-0128",
+      "source": "https://nzwinegastro.com.tw/article/42",
+      "social": {
+        "website": "https://woolloomooloo.tw/",
+        "facebook": "https://www.facebook.com/woolloomoolooTaipei/"
+      },
+      "visitNote": "我們不是澳洲餐廳，我們百分百台灣在地，但我們想要在這座城市傳遞、分享從澳洲吸取來的養份與感受到的精神。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/woolloomooloo-xinyi/logo.webp?v=ac52e1e4a64a1962",
+        "source": "https://www.facebook.com/woolloomoolooTaipei/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Woolloomooloo | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.0333036,
+        "lng": 121.5581173
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Woolloomooloo&query_place_id=ChIJlxI4ismrQjQRnmAHnozDIug",
+      "coordinateNote": "Google 地圖商家圖釘：Woolloomooloo，110臺北市信義區中興里信義路四段379號"
     }
   ]
 }
