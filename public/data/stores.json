@@ -11539,6 +11539,37 @@
         "url": "./media/library/happiness-cafe-keelung/logo.webp?v=ba627a7d76457da6"
       },
       "phone": "0972-864-858"
+    },
+    {
+      "id": "beaver-roastery",
+      "name": "烘豆河狸 Beaver Roastery",
+      "address": "臺北市大安區和平東路一段104巷6號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0287183,
+        "lng": 121.5238683
+      },
+      "coordinateSource": "https://beaverroastery.com/",
+      "coordinateNote": "同名店家的公開結構化地點資料",
+      "source": "https://wisely.tw/read-32231.html",
+      "social": {
+        "website": "https://beaverroastery.com/",
+        "instagram": "https://www.instagram.com/twbver/",
+        "threads": "https://www.threads.com/@twbver"
+      },
+      "visitNote": "小批次烘焙，留下產地真正的個性。依每支豆子的特性安排烘焙方向，保留香氣、甜感與舒服的餘韻。門市提供手沖咖啡，也可線上選購精品咖啡豆。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/beaver-roastery/logo.webp?v=f1ad6ea2002a8487",
+        "source": "https://www.threads.com/@twbver?xmt=AQG07iy3-LHJ0jxLxTLAmVQIUyHQI_m0J3Z5gCgz2yPrqOM",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 twbver 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-02"
+      },
+      "phone": "02 2364 2742"
     }
   ]
 }
