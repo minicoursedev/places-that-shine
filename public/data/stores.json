@@ -12195,6 +12195,35 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "olo-coffee-roasters",
+      "name": "黑露咖啡館 OLO Coffee Roasters",
+      "address": "臺北市大同區南京西路18巷26之2號",
+      "category": "咖啡廳",
+      "phone": "02-2559-9010",
+      "source": "https://banbi.tw/olo-coffee-roasters/",
+      "social": {
+        "facebook": "https://www.facebook.com/olocoffeeroasters",
+        "instagram": "https://www.instagram.com/olocoffeeroasters/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/olo-coffee-roasters/logo.webp?v=548fc8840d307217",
+        "source": "https://www.facebook.com/olocoffeeroasters/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；黑露咖啡館 OLO Coffee Roasters | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.050905864973,
+        "lng": 121.52000372035
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建泰里1鄰南京西路18巷26之2號"
     }
   ]
 }
