@@ -10298,7 +10298,15 @@
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": false
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/luguo-cafe-artyard/logo.webp?v=5ca278e7162e928c",
+        "status": "verified",
+        "source": "https://www.facebook.com/luguocafeartyard/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；爐鍋咖啡＠小藝埕 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 487 × 487。"
+      }
     },
     {
       "id": "home-to-bookstore",
@@ -11181,6 +11189,44 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "luguo-cafe-kuandu",
+      "name": "爐鍋咖啡烘焙事業有限公司",
+      "address": "112-59 臺北市北投區大度路三段296巷39號",
+      "addressSource": "https://www.luguocafe.com/",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.124283,
+        "lng": 121.466735
+      },
+      "coordinateSource": "https://www.google.com.tw/maps/place/%E7%88%90%E9%8D%8B%E5%92%96%E5%95%A1%2BLuguo%2BCafe/data=!4m7!3m6!1s0x3442af72975812c1:0xcc12bd4af94db72!8m2!3d25.124283!4d121.466735!16s%2Fg%2F1tdz72_b!19sChIJwRJYl3KvQjQRctuUr9QrwQw?hl=zh-TW&rclk=1",
+      "coordinateNote": "OpenStreetMap 查詢未取得可核對的門牌點。採用 Google 地圖同店地點網址的 !3d25.124283 與 !4d121.466735，並以相同地點識別碼核對北投區大度路三段296巷39號；公開 TGOS 門牌資料副本也列有同一門牌的定位。未採用地圖視窗中心。",
+      "visitNote": "爐鍋咖啡於2004年從關渡起步，以自家烘焙分享單品咖啡。關渡總店位於捷運關渡站1號出口旁的巷內，供應單品、義式與冰滴咖啡及手作甜點，另售咖啡豆與掛耳包。不接受訂位；電話：02-2891-5990。",
+      "social": {
+        "facebook": "https://www.facebook.com/luguocafetaiwan?locale=zh_TW",
+        "instagram": "https://www.instagram.com/luguocafe/",
+        "threads": "https://www.threads.com/@luguocafe",
+        "website": "https://www.luguocafe.com/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/luguo-cafe-kuandu/logo.webp?v=9e89a7a031d3d8e9",
+        "source": "https://www.threads.com/@luguocafe",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 luguocafe 的 hd_profile_pic_versions"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "sources": [
+        "https://www.luguocafe.com/pages/about",
+        "https://luguo-cafe.myshopify.com/pages/kuandu-cafe",
+        "https://www.google.com/searchviewer/10?output=search&svid=CCYSKComOiQweDM0NDJhZjcyOTc1ODEyYzE6MHhjYzEyYmQ0YWY5NGRiNzIYCg",
+        "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/63-%E5%A4%A7%E5%BA%A6%E8%B7%AF.csv"
+      ],
+      "verificationNote": "名稱與地址依使用者提供。品牌官網將此址列為對外營業的關渡總店，Google 商家卡上的門牌與電話亦一致。比對名冊（含下架紀錄）後，確認與既有大稻埕小藝埕同品牌但不同門市；共用 Instagram 不作為合併依據。Facebook 與 Instagram 個人頁直接擷取受限，關渡總店官方頁的 Facebook 外連及品牌選單的 Instagram 外連均與使用者提供的帳號相符；Threads 依伺服器回傳查證。未確認小物發放或庫存。"
     }
   ]
 }
