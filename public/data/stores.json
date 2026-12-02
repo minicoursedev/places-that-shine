@@ -11920,6 +11920,34 @@
         "note": "官方帳號 bffcoffee2022 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "guli-niu-mengjia",
+      "name": "骨力牛食堂（艋舺店）",
+      "address": "臺北市萬華區西園路二段140巷18號",
+      "phone": "02-2308-5226",
+      "category": "正餐",
+      "giftStatus": "可能有小物",
+      "social": {},
+      "verification": true,
+      "disabled": false,
+      "sources": [
+        "https://www.chillwanhua.com.tw/StoryDetail/ebb471eb726a4a6e93e61e1cbc086813",
+        "https://www.youtube.com/shorts/tV-a_iL4uBU"
+      ],
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/share/1DU2hCyi44/",
+        "platform": "facebook",
+        "status": "unverified",
+        "note": "YouTube 影片（https://www.youtube.com/shorts/tV-a_iL4uBU）簡介將此連結列為艋舺店 Facebook 粉絲團；尚未確認個人檔案頭像。"
+      },
+      "latlng": {
+        "lat": 25.0306637,
+        "lng": 121.4957704
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%AA%A8%E5%8A%9B%E7%89%9B%E9%A3%9F%E5%A0%82+%E8%89%8B%E8%88%BA%E5%BA%97&query_place_id=ChIJfQRJxkCpQjQRecqPksmtYT0",
+      "coordinateNote": "Google 地圖商家圖釘：骨力牛食堂 艋舺店，108臺北市萬華區和平里西園路二段140巷18號一樓"
     }
   ]
 }
