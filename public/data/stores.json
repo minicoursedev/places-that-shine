@@ -12530,6 +12530,34 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10007-%E9%99%B3%E7%A8%9C%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：彰化縣彰化市長樂里15鄰陳稜路216號"
+    },
+    {
+      "id": "sungo-coffee-yuanlin",
+      "name": "松果咖啡",
+      "address": "彰化縣員林市成功東路162-1號",
+      "category": "咖啡廳",
+      "phone": "04-8369960",
+      "latlng": {
+        "lat": 23.961413,
+        "lng": 120.581754
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E6%9E%9C%E5%92%96%E5%95%A1%EF%BC%88%E6%B2%92%E6%9C%89%E9%A0%90%E7%B4%84%E5%88%B6%EF%BC%89&query_place_id=ChIJbTDNbvo2aTQRv395KtPII5o",
+      "coordinateNote": "Google 地圖商家圖釘：松果咖啡（沒有預約制），51043彰化縣員林市三和里成功東路162-1號",
+      "social": {
+        "threads": "https://www.threads.com/@sungocoffee?invite=0"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "我們用心烘焙每一顆咖啡豆，讓每一口都充滿溫暖與回憶。",
+      "shopPhoto": {
+        "url": "./media/library/sungo-coffee-yuanlin/logo.webp?v=c5bfb3dd0ee536f6",
+        "source": "https://www.threads.com/@sungocoffee?invite=0",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 sungocoffee 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
