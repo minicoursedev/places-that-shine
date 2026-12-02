@@ -11547,11 +11547,11 @@
       "address": "臺北市大安區和平東路一段104巷6號1樓",
       "category": "咖啡廳",
       "latlng": {
-        "lat": 25.0287183,
-        "lng": 121.5238683
+        "lat": 25.0265032,
+        "lng": 121.524812
       },
-      "coordinateSource": "https://minicourse.dev/stores/beaver-roastery/",
-      "coordinateNote": "同名店家的公開結構化地點資料",
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Beaver+Coffee+Roastery+%E7%83%98%E8%B1%86%E6%B2%B3%E7%8B%B8&query_place_id=ChIJvUUL5UWpQjQRuzdxqWxGQDc",
+      "coordinateNote": "Google 地圖商家圖釘：Beaver Coffee Roastery 烘豆河狸，106臺北市大安區古莊里和平東路一段104巷6號1樓",
       "source": "https://wisely.tw/read-32231.html",
       "social": {
         "website": "https://beaverroastery.com/",
