@@ -12088,6 +12088,34 @@
         "note": "官方帳號 under160_by_holic 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "wumeowcafe",
+      "name": "武喵咖啡 Wu Meow cafe",
+      "address": "臺北市大同區永樂里迪化街一段14巷38號",
+      "phone": "02-2555-1967",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0541296,
+        "lng": 121.5093384
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%AD%A6%E5%96%B5%E5%92%96%E5%95%A1+Wu+Meow+cafe&query_place_id=ChIJAZxBQVKpQjQRsRda82Y0PCo",
+      "coordinateNote": "Google 地圖商家圖釘：武喵咖啡 Wu Meow cafe，103臺北市大同區永樂里迪化街一段14巷38號",
+      "social": {
+        "instagram": "https://www.instagram.com/wumeowcafe",
+        "threads": "https://www.threads.com/@wumeowcafe"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/wumeowcafe/logo.webp?v=198a4326f7015a15",
+        "source": "https://www.threads.com/@wumeowcafe?xmt=AQG0xiJbha0eB-o2KgQeZOpb6deYQduOw_DF2ZlqKpKxVbs",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 wumeowcafe 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
