@@ -12358,6 +12358,33 @@
       "social": {
         "website": "https://www.walkerland.com.tw/poi/view/145051"
       }
+    },
+    {
+      "id": "adaycafe-taipei-daan",
+      "name": "日常生活 a day",
+      "address": "臺北市大安區忠孝東路三段217巷8弄20-1號",
+      "category": "咖啡廳",
+      "phone": "02-2766-7776",
+      "latlng": {
+        "lat": 25.0436884,
+        "lng": 121.5406691
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E5%B8%B8%E7%94%9F%E6%B4%BB&query_place_id=ChIJO8aURL-rQjQRkI7Nu-82q00",
+      "coordinateNote": "Google 地圖商家圖釘：日常生活，106臺北市大安區昌隆里忠孝東路三段217巷8弄20-1號",
+      "social": {
+        "facebook": "https://www.facebook.com/adaycafe"
+      },
+      "shopPhoto": {
+        "url": "./media/library/adaycafe-taipei-daan/logo.webp?v=37faf7f9c7a3f2bf",
+        "source": "https://www.facebook.com/adaycafe/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；日常生活 a day | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
