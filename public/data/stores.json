@@ -12143,6 +12143,34 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%A4%AA%E5%8E%9F%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建泰里18鄰太原路97巷8號"
+    },
+    {
+      "id": "triangle-garden-cafe",
+      "name": "角公園咖啡 Triangle Garden Cafe",
+      "address": "臺北市大同區太原路131號2樓",
+      "phone": "02-2556-1773",
+      "category": "咖啡廳",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "source": "https://shinblog.com.tw/post-107255131/",
+      "social": {
+        "facebook": "https://www.facebook.com/trianglegardencafe"
+      },
+      "shopPhoto": {
+        "url": "./media/library/triangle-garden-cafe/logo.webp?v=81cc3e545239c020",
+        "source": "https://www.facebook.com/trianglegardencafe/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；角公園咖啡Triangle garden cafe | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.053094327076,
+        "lng": 121.51606353803
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%A4%AA%E5%8E%9F%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建泰里2鄰太原路131號"
     }
   ]
 }
