@@ -12500,6 +12500,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/66-%E6%98%87%E5%B9%B3%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺中市西區昇平里21鄰昇平街78號"
+    },
+    {
+      "id": "chunji-ice-changhua",
+      "name": "春吉冰店",
+      "address": "彰化縣彰化市陳稜路216號",
+      "phone": "0921-791-968",
+      "category": "甜點飲料",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "source": "https://ants.tw/rich-pineapple/",
+      "social": {
+        "instagram": "https://www.instagram.com/yujenyang628/",
+        "threads": "https://www.threads.com/@yujenyang628",
+        "facebook": "https://www.facebook.com/profile.php?id=100064783963369"
+      },
+      "shopPhoto": {
+        "url": "./media/library/chunji-ice-changhua/logo.webp?v=ee8a1d670ab138e8",
+        "source": "https://www.facebook.com/profile.php?id=100064783963369",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；春吉冰店 | Changhua ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.079549318832,
+        "lng": 120.53906285407
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10007-%E9%99%B3%E7%A8%9C%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：彰化縣彰化市長樂里15鄰陳稜路216號"
     }
   ]
 }
