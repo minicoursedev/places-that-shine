@@ -11509,6 +11509,41 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；UNI CAFE；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 299 × 300。"
       }
+    },
+    {
+      "id": "happiness-cafe-keelung",
+      "name": "幸福滿｜咖啡｜蛋糕｜鬆餅",
+      "address": "基隆市仁愛區愛一路51號1樓",
+      "category": "咖啡廳",
+      "social": {
+        "instagram": "https://www.instagram.com/_happiness.cafe_/",
+        "threads": "https://www.threads.com/@happiness.cafe_yang",
+        "facebook": "https://www.facebook.com/HappinessCafeCafe/"
+      },
+      "openingHours": {
+        "status": "verified",
+        "text": "11:00–19:00，每週不固定公休一天。",
+        "source": "https://www.instagram.com/_happiness.cafe_/"
+      },
+      "visitNote": "我們有賣 咖啡、舒芙蕾、鬆餅、蛋糕 歡迎光臨哦🫰🏾🫰🏾🫰🏾",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 25.1300939,
+        "lng": 121.7416463
+      },
+      "coordinateSource": "https://maps.app.goo.gl/r7qNqxREq2ByhM6W7",
+      "coordinateNote": "基隆市政府文化觀光局列出的 Google 地圖商家標記，店名與愛一路51號門牌相符。",
+      "shopPhoto": {
+        "source": "https://www.threads.com/@happiness.cafe_yang",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 happiness.cafe_yang 的 hd_profile_pic_versions",
+        "url": "./media/library/happiness-cafe-keelung/logo.webp?v=ba627a7d76457da6"
+      },
+      "phone": "0972-864-858"
     }
   ]
 }
