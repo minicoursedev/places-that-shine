@@ -11480,6 +11480,35 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%B8%AB%E5%A4%A7%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大安區古莊里18鄰師大路126巷1之1號"
+    },
+    {
+      "id": "uni-cafe-taipei",
+      "name": "UNI CAFE",
+      "address": "臺北市中正區金門街15號",
+      "category": "咖啡廳",
+      "phone": "02-2364-0577",
+      "latlng": {
+        "lat": 25.021536585826,
+        "lng": 121.52322510137
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%87%91%E9%96%80%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中正區河堤里7鄰金門街15號",
+      "social": {
+        "facebook": "https://www.facebook.com/UNI.Coffee/?locale=zh_TW",
+        "website": "https://s.openrice.com/cHKSmW2rQS800"
+      },
+      "visitNote": "#不限時 #咖啡 #手沖 #虹吸 #冰滴 #自家烘焙 #單品 #愛樂壓 #摩卡壷 #貓 #狗 #寵物友善 #提供插座 #書 #台語 #安靜 #親子 #繪本",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/uni-cafe-taipei/logo.webp?v=0a734401ec2e8891",
+        "source": "https://www.facebook.com/UNI.Coffee/?locale=zh_TW",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；UNI CAFE；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 299 × 300。"
+      }
     }
   ]
 }
