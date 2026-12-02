@@ -11389,6 +11389,37 @@
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E6%B0%91%E7%94%9F%E5%8C%97%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：嘉義市西區番社里5鄰民生北路268號",
       "visitNote": "家常餐盒，飽到剛剛好・幸福剛剛好。每天認真煮飯，等你來吃飽。"
+    },
+    {
+      "id": "shirayuki-coffee",
+      "name": "白雪珈琲店 Shira yuki",
+      "category": "咖啡廳",
+      "phone": "0912-998-870",
+      "social": {
+        "threads": "https://www.threads.com/@shirayuki_coffee",
+        "instagram": "https://www.instagram.com/shirayuki_coffee/",
+        "facebook": "https://www.facebook.com/shirayukicoffee",
+        "website": "https://tripper.tw/shira-yuki/#rtoc-1"
+      },
+      "visitNote": "✨關注台南在地生活\n✨場地租借及活動合作\n✨咖啡☕️甜點🍮咖哩飯🍛\n⭕️預約訂位 ⭕️寵物友善",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/shirayuki-coffee/logo.webp?v=0e367f11fd0fc69e",
+        "source": "https://www.threads.com/@shirayuki_coffee",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 shirayuki_coffee 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-02"
+      },
+      "address": "台南市南區塩埕路125號",
+      "latlng": {
+        "lat": 22.967713232403,
+        "lng": 120.18834853932
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E5%A1%A9%E5%9F%95%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺南市南區白雪里8鄰塩埕路125號"
     }
   ]
 }
