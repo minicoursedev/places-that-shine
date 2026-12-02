@@ -12412,6 +12412,33 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E8%B2%93%E6%88%B2%E7%B5%B2%E5%A0%82%EF%BD%9C%E6%B3%B0%E5%9C%8B%E7%B3%96%E7%B5%B2%E6%8D%B2%E9%A4%85&query_place_id=ChIJ44dI5M-rQjQRC0-5ZQLkC-Y",
       "coordinateNote": "Google 地圖商家圖釘：雙貓戲絲堂｜泰國糖絲捲餅，106臺北市大安區光武里大安路一段41號"
+    },
+    {
+      "id": "february-coffee-taipei",
+      "name": "貳月咖啡",
+      "address": "臺北市大安區青田街13-1號1樓",
+      "category": "咖啡廳",
+      "phone": "02-2391-3376",
+      "latlng": {
+        "lat": 25.026873027237,
+        "lng": 121.53211422424
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%9D%92%E7%94%B0%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大安區龍安里8鄰青田街13之1號",
+      "social": {
+        "facebook": "https://www.facebook.com/pages/%E8%B2%B3%E6%9C%88%E5%92%96%E5%95%A1/184725231606566?ref=bookmarks",
+        "website": "https://nostatrip.com/%e8%b2%b3%e6%9c%88%e5%92%96%e5%95%a1-eryue-coffee-taipei/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/pages/%E8%B2%B3%E6%9C%88%E5%92%96%E5%95%A1/184725231606566",
+        "platform": "facebook",
+        "status": "unverified",
+        "note": "DIGIPHOTO 的店家資訊將此連結列為貳月咖啡的 Facebook 粉絲團（https://digiphoto.techbang.com/posts/5830-two-month-dog-bean-curd-from-coffee-shop-regular-greeting）；已取得的來源未提供可驗證的個人檔案頭像圖片網址。"
+      }
     }
   ]
 }
