@@ -11359,6 +11359,35 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 yodoramen2024 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "33subao",
+      "name": "Super飽",
+      "address": "嘉義市民生北路268號",
+      "phone": "0909-753-269",
+      "category": "正餐",
+      "source": "https://www.threads.com/@33subao",
+      "social": {
+        "threads": "https://www.threads.com/@33subao",
+        "instagram": "https://www.instagram.com/33subao/"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/33subao/logo.webp?v=97eb2bdd209da003",
+        "source": "https://www.threads.com/@33subao",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 33subao 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-02"
+      },
+      "latlng": {
+        "lat": 23.480980005628,
+        "lng": 120.44617000252
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E6%B0%91%E7%94%9F%E5%8C%97%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：嘉義市西區番社里5鄰民生北路268號"
     }
   ]
 }
