@@ -11601,6 +11601,34 @@
       "verification": true,
       "disabled": false,
       "visitNote": "西區5年老味道・南區重新出發\n☕️ 嗜啡對厝 ✕ 內用咖啡茶飲\n🍞 所塩吉室 ✕ 手作麵包預訂制"
+    },
+    {
+      "id": "claire691210",
+      "name": "小菁美容美體個人工作室",
+      "address": "花蓮縣花蓮市主安里福建街135巷3號2樓",
+      "category": "日常生活",
+      "social": {
+        "instagram": "https://www.instagram.com/claire691210/",
+        "threads": "https://www.threads.com/@claire691210"
+      },
+      "visitNote": "臉部保養、身體按摩舒壓、頭部舒刮與溫罐艾灸、臉部溫灸撥筋與眼部霧化 SPA 等療程",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 23.9695745,
+        "lng": 121.600478
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%8F%81%E7%BE%8E%E5%AE%B9%E7%BE%8E%E9%AB%94%E5%80%8B%E4%BA%BA%E5%B7%A5%E4%BD%9C%E5%AE%A4&query_place_id=ChIJbVuB7TifaDQRgwEQvNG_dXg",
+      "coordinateNote": "Google 地圖商家圖釘：小菁美容美體個人工作室，970花蓮縣花蓮市主安里福建街135巷3號",
+      "shopPhoto": {
+        "source": "https://www.threads.com/@claire691210",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 claire691210 的 hd_profile_pic_versions",
+        "url": "./media/library/claire691210/logo.webp?v=2b0c1a774d9b0542"
+      }
     }
   ]
 }
