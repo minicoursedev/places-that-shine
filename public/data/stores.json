@@ -12585,6 +12585,33 @@
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；小戶冊咖啡 | Douliu ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 596 × 596。",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "fengsheng-tonkatsu-lingya",
+      "name": "鋒勝豚王豬排亭",
+      "address": "高雄市苓雅區永平路40號",
+      "category": "正餐",
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "social": {
+        "facebook": "https://www.facebook.com/FengFoodCurry/?locale=zh_TW",
+        "website": "https://minba.tw/%e9%8b%92%e5%8b%9d%e8%b1%9a%e7%8e%8b%e8%b1%ac%e6%8e%92%e4%ba%ad-%e9%ab%98%e9%9b%84%e8%8b%93%e9%9b%85/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/fengsheng-tonkatsu-lingya/logo.webp?v=28a8ae963b8cf3e4",
+        "source": "https://www.facebook.com/FengFoodCurry",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；鋒勝   豚王豬排亭 | Kaohsiung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 719 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 22.614870586881,
+        "lng": 120.29344671039
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E6%B0%B8%E5%B9%B3%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：高雄市苓雅區苓中里10鄰永平路40號"
     }
   ]
 }
