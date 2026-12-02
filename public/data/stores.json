@@ -11331,6 +11331,34 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 johnlin0411 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "yodo-ramen-keelung",
+      "name": "羽都麵屋-ラーメン",
+      "address": "基隆市仁愛區愛一路59號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.1298516,
+        "lng": 121.7414513
+      },
+      "coordinateSource": "https://es.restaurantguru.com/%E7%BE%BD%E9%83%BD%E9%BA%B5%E5%B1%8B-%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%EF%BC%88%E9%99%90%E5%AE%9A%E5%95%86%E5%93%81%E8%AB%8B%E6%9F%A5%E7%9C%8BIGFB%EF%BC%89-Taiwan",
+      "coordinateNote": "Restaurant Guru 的 Restaurant 結構化資料列出愛一路59號及店家座標；中文地址與 https://nanocakl.com/hatonoodle/ 所列一致。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61553703172727",
+        "instagram": "https://www.instagram.com/yodoramen2024/",
+        "threads": "https://www.threads.com/@yodoramen2024"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/yodo-ramen-keelung/logo.webp?v=5c689246f8260e5c",
+        "source": "https://www.threads.com/@yodoramen2024",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 yodoramen2024 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
