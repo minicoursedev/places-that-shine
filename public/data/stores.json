@@ -12004,6 +12004,32 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%B6%BC%E7%B2%89%E4%BC%AF&query_place_id=ChIJx0P0N6ipQjQReBGPnELBkxY",
       "coordinateNote": "Google 地圖商家圖釘：涼粉伯，108臺北市萬華區富民里貴陽街二段202號"
+    },
+    {
+      "id": "may-show-cafe",
+      "name": "梅笑糧行 MAY SHOW CAFE",
+      "address": "臺北市萬華區菜園里西園路一段37號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0408629623404,
+        "lng": 121.499953679667
+      },
+      "coordinateSource": "https://kakapengpeng.com/cafe/33023210-61ac-4b2c-ae09-9e5f117439b9",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "facebook": "https://www.facebook.com/plumrice/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/may-show-cafe/logo.webp?v=baefdd0547fc887d",
+        "source": "https://www.facebook.com/plumrice/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；梅笑糧行 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 719。",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
