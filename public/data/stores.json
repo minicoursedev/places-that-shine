@@ -11948,6 +11948,35 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%AA%A8%E5%8A%9B%E7%89%9B%E9%A3%9F%E5%A0%82+%E8%89%8B%E8%88%BA%E5%BA%97&query_place_id=ChIJfQRJxkCpQjQRecqPksmtYT0",
       "coordinateNote": "Google 地圖商家圖釘：骨力牛食堂 艋舺店，108臺北市萬華區和平里西園路二段140巷18號一樓"
+    },
+    {
+      "id": "jia-xiang-wei-wanhua",
+      "name": "家香味食堂",
+      "address": "臺北市萬華區長泰街7號",
+      "phone": "02-2309-9285",
+      "category": "小吃",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "source": "https://omega.taipei/home-wanhua/",
+      "social": {
+        "instagram": "https://www.instagram.com/omegalove0211/",
+        "facebook": "https://www.facebook.com/profile.php?id=100063733728985"
+      },
+      "shopPhoto": {
+        "url": "./media/library/jia-xiang-wei-wanhua/logo.webp?v=3abc0ea1c8958084",
+        "source": "https://www.facebook.com/profile.php?id=100063733728985",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；家香味食堂 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.023027449682,
+        "lng": 121.50124541458
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%95%B7%E6%B3%B0%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市萬華區壽德里5鄰長泰街7號"
     }
   ]
 }
