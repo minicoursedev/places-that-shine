@@ -11571,6 +11571,32 @@
         "checkedAt": "2026-12-02"
       },
       "phone": "02 2364 2742"
+    },
+    {
+      "id": "saltmate-cafe",
+      "name": "塩之友物_SaltMate Café",
+      "address": "臺中市南區南門路59巷87弄10號",
+      "category": "咖啡廳",
+      "phone": "04-2323-0322",
+      "latlng": {
+        "lat": 24.119706,
+        "lng": 120.6815653
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%A1%A9%E4%B9%8B%E5%8F%8B%E7%89%A9_SaltMate+Caf%C3%A9&query_place_id=ChIJz4BsPWs9aTQRbY3K0CEe8GM",
+      "coordinateNote": "Google 地圖商家圖釘：塩之友物_SaltMate Café，臺中市南區南門路59巷87弄10號",
+      "social": {
+        "instagram": "https://www.instagram.com/saltmate_bakerycafe/"
+      },
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/saltmate_bakerycafe/",
+        "platform": "instagram",
+        "status": "unverified",
+        "note": "Google 地圖店家頁連至此帳號，WalkerLand 亦列為店家官方 Instagram：https://www.walkerland.com.tw/article/view/397419。尚未驗證個人檔案頭像。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
