@@ -7123,10 +7123,15 @@
         "lng": 120.685114
       },
       "coordinateSource": "https://maps.app.goo.gl/hPG5s88raeSiiCB97",
-      "social": {},
+      "social": {
+        "threads": "https://www.threads.com/@zoe.chiang",
+        "instagram": "https://www.instagram.com/zoe.chiang/",
+        "facebook": "https://www.facebook.com/profile.php?id=61595005562884&locale=zh_TW"
+      },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
-      "visitNote": "推薦品項：洋酒。"
+      "visitNote": "推薦品項：洋酒。",
+      "phone": "0937929500"
     },
     {
       "id": "achun-2321",
