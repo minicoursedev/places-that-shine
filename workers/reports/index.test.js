@@ -3,10 +3,12 @@ import { createHash, timingSafeEqual } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { DatabaseSync } from 'node:sqlite';
 import { afterEach, beforeEach, test } from 'node:test';
+import { setTimeout as delay } from 'node:timers/promises';
 import worker from './index.js';
 
 const origin = 'https://minicourse.dev';
 const migration = readFileSync(new URL('./migrations/0001_reports.sql', import.meta.url), 'utf8');
+const metadataMigration = readFileSync(new URL('./migrations/0002_report_metadata.sql', import.meta.url), 'utf8');
 const adminToken = 'fixture-reports-admin-token';
 crypto.subtle.timingSafeEqual ??= (a, b) => timingSafeEqual(Buffer.from(a), Buffer.from(b));
 const image = new Uint8Array([255, 216, 255, 224, 0, 0, 255, 217]);
@@ -19,6 +21,7 @@ let deleteFailures;
 beforeEach(() => {
   db = new DatabaseSync(':memory:');
   db.exec(migration);
+  db.exec(metadataMigration);
   photos = new Map();
   photoWrites = 0;
   deleteFailures = 0;
@@ -66,11 +69,11 @@ function call(path, options = {}, token) {
   return worker.fetch(new Request(origin + path, { ...options, headers }), env);
 }
 
-function submit(fields, location = origin) {
+function submit(fields, headers = {}) {
   const form = new FormData();
   form.set('cf-turnstile-response', 'fixture-token');
   for (const [key, value] of Object.entries(fields)) form.set(key, value);
-  return call('/api/reports', { method: 'POST', headers: { Origin: location }, body: form });
+  return call('/api/reports', { method: 'POST', headers: { Origin: origin, ...headers }, body: form });
 }
 
 function photoSubmission() {
@@ -93,7 +96,7 @@ test('accepts links and addresses while enforcing the verified origin', async t 
   turnstile(t);
   const google = await submit({ kind: 'url', sourceUrl: 'https://maps.app.goo.gl/fixture' });
   const address = await submit({ kind: 'address', name: '測試', address: '測試地址' });
-  const otherOrigin = await submit({ kind: 'address', name: '測試', address: '測試地址' }, 'https://example.test');
+  const otherOrigin = await submit({ kind: 'address', name: '測試', address: '測試地址' }, { Origin: 'https://example.test' });
   const otherUrl = await submit({ kind: 'url', sourceUrl: 'https://example.test/' });
   assert.equal(google.status, 201);
   assert.deepEqual(await google.json(), { ok: true });
@@ -103,6 +106,46 @@ test('accepts links and addresses while enforcing the verified origin', async t 
   assert.equal(otherUrl.status, 400);
   assert.equal(db.prepare('SELECT count(*) AS total FROM reports').get().total, 2);
   assert.equal(photoWrites, 0);
+});
+
+test('backfills legacy timestamps from recorded events and leaves the IP unknown', t => {
+  const oldDb = new DatabaseSync(':memory:');
+  t.after(() => oldDb.close());
+  oldDb.exec(migration);
+  const created = '2026-11-20T10:00:00.000Z';
+  const reviewed = '2026-11-21T10:00:00.000Z';
+  const removalRequested = '2026-11-22T10:00:00.000Z';
+  const insert = oldDb.prepare(`
+    INSERT INTO reports (id, kind, status, created_at, reviewed_at, photo_delete_requested_at)
+    VALUES (?, ?, ?, ?, ?, ?)
+  `);
+  insert.run('a', 'url', 'pending', created, null, null);
+  insert.run('b', 'address', 'accepted', created, reviewed, null);
+  insert.run('c', 'photo', 'dismissed', created, reviewed, removalRequested);
+  oldDb.exec(metadataMigration);
+  const rows = oldDb.prepare('SELECT ip, created, created_at, updated FROM reports ORDER BY id').all();
+  assert.deepEqual(rows.map(row => [row.ip, row.created, row.created_at, row.updated]), [
+    [null, created, created, created],
+    [null, created, created, reviewed],
+    [null, created, created, removalRequested],
+  ]);
+});
+
+test('records edge IPv4 and IPv6 addresses and ignores IPs supplied by the form or proxy headers', async t => {
+  turnstile(t);
+  for (const ip of ['192.0.2.10', '2001:db8::123', null]) {
+    const headers = { 'X-Forwarded-For': '192.0.2.20' };
+    if (ip) headers['CF-Connecting-IP'] = ip;
+    const name = ip ?? 'unknown';
+    const response = await submit({ kind: 'address', name, address: '測試地址', ip: '192.0.2.30' }, headers);
+    assert.equal(response.status, 201);
+    assert.deepEqual(await response.json(), { ok: true });
+    const row = db.prepare('SELECT ip, created, created_at, updated FROM reports WHERE name = ?').get(name);
+    assert.equal(row.ip, ip);
+    assert.equal(new Date(row.created).toISOString(), row.created);
+    assert.equal(row.created, row.created_at);
+    assert.equal(row.updated, row.created);
+  }
 });
 
 test('keeps admin reports available while public submissions are unconfigured', async t => {
@@ -197,17 +240,41 @@ test('exposes the status path with direct Bearer authentication', async t => {
 
 test('updates with a Bearer token and retries independent photo deletion', async t => {
   turnstile(t);
+  const timestamps = db.prepare('SELECT created, updated FROM reports WHERE id = ?');
+  let uploading;
+  const put = env.PHOTOS.put;
+  t.mock.method(env.PHOTOS, 'put', async (key, file) => {
+    uploading = db.prepare("SELECT created, updated FROM reports WHERE status = 'uploading'").get();
+    // Separate operations that use millisecond timestamps so a missed write is observable.
+    await delay(5);
+    return put(key, file);
+  });
   assert.equal((await photoSubmission()).status, 201);
   const { reports } = await (await call('/api/reports/pending', {}, adminToken)).json();
-  assert.equal((await review(reports[0].id, 'dismissed')).status, 200);
+  const id = reports[0].id;
+  const initial = timestamps.get(id);
+  assert.equal(initial.created, reports[0].created_at);
+  assert.equal(uploading.created, uploading.updated);
+  assert.ok(initial.updated > uploading.updated);
+  await delay(5);
+  assert.equal((await review(id, 'dismissed')).status, 200);
+  const reviewed = timestamps.get(id);
+  assert.ok(reviewed.updated > initial.updated);
   await worker.scheduled({}, env);
   assert.equal(photos.size, 1);
   deleteFailures = 1;
-  const result = await deletePhoto(reports[0].id);
+  await delay(5);
+  const result = await deletePhoto(id);
   assert.equal(result.status, 202);
   assert.equal((await result.json()).photoCleanupPending, true);
   assert.equal(photos.size, 1);
+  const requested = timestamps.get(id);
+  assert.ok(requested.updated > reviewed.updated);
+  await delay(5);
   await worker.scheduled({}, env);
+  const cleaned = timestamps.get(id);
+  assert.ok(cleaned.updated > requested.updated);
+  assert.equal(cleaned.created, initial.created);
   assert.equal(photos.size, 0);
   const stored = db.prepare('SELECT status, photo_key, reviewed_by FROM reports').get();
   assert.equal(stored.status, 'dismissed');

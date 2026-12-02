@@ -166,11 +166,11 @@ async function receiveReport(request, env, host) {
   const key = photo ? 'reports/' + id + '.jpg' : null;
   try {
     await env.REPORTS.prepare(`
-      INSERT INTO reports (id, kind, name, address, source_url, photo_key, photo_bytes, upload_day, status, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      INSERT INTO reports (id, kind, name, address, source_url, photo_key, photo_bytes, upload_day, status, created_at, ip)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     `).bind(id, kind, name ?? null, address ?? null, sourceUrl ?? null, key,
       photo?.size ?? 0, photo ? TAIPEI_DATE.format(now) : null,
-      photo ? 'uploading' : 'pending', now.toISOString()).run();
+      photo ? 'uploading' : 'pending', now.toISOString(), request.headers.get('CF-Connecting-IP')).run();
   } catch (error) {
     if (String(error).includes('PHOTO_QUOTA')) {
       throw new InputError(429, 'photo_quota', '照片目前已達額度，請改用連結或地址。');
