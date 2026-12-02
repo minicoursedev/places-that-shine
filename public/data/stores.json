@@ -11747,6 +11747,33 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E4%BB%81%E6%84%9B%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：嘉義市西區培元里5鄰仁愛路340號"
+    },
+    {
+      "id": "acatcafe",
+      "name": "有隻貓咖啡",
+      "address": "臺北市中正區汀州路三段69號",
+      "category": "咖啡廳",
+      "social": {
+        "facebook": "https://www.facebook.com/acatcafe/?locale=zh_TW"
+      },
+      "visitNote": "提供優質的咖啡、茶、甜點以及簡餐",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/acatcafe/logo.webp?v=8ec868d7e8698ee0",
+        "source": "https://www.facebook.com/acatcafe/?locale=zh_TW",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；有隻貓 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.0179122,
+        "lng": 121.5284112
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E9%9A%BB%E8%B2%93%E5%92%96%E5%95%A1&query_place_id=ChIJrXLxZd6pQjQRCGqYAj-ZWU0",
+      "coordinateNote": "Google 地圖商家圖釘：有隻貓咖啡，100050臺北市中正區文盛里汀州路三段69號"
     }
   ]
 }
