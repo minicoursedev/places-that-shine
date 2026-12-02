@@ -11718,6 +11718,35 @@
         "note": "官方帳號 maliyang.pangcah 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "linbingbing-chiayi",
+      "name": "玲冰冰-冰菓室",
+      "address": "嘉義市西區仁愛路340號",
+      "phone": "05-2167999",
+      "category": "甜點飲料",
+      "giftStatus": "可能有小物",
+      "visitNote": "🍜蘇記食堂25年老店轉型冰品店\n✨重新裝潢改造新品牌✨\n// 手炒黑糖糖漿、粳粽冰、嫩仙草、古早味紅茶",
+      "social": {
+        "threads": "https://www.threads.com/@linbingbing2025",
+        "instagram": "https://www.instagram.com/linbingbing2025/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/linbingbing-chiayi/logo.webp?v=ad0f14e497103e17",
+        "source": "https://www.threads.com/@linbingbing2025",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 linbingbing2025 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 23.472110007922,
+        "lng": 120.44266999557
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E4%BB%81%E6%84%9B%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：嘉義市西區培元里5鄰仁愛路340號"
     }
   ]
 }
