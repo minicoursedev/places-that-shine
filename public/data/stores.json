@@ -12303,6 +12303,35 @@
         "status": "pending",
         "note": "WalkerLand 店家介紹（https://www.walkerland.com.tw/article/view/395242）將此帳號列為該店的 Instagram；本次來源未提供可驗證的個人檔案頭像圖片網址。"
       }
+    },
+    {
+      "id": "left-turn-books-taipei",
+      "name": "左轉有書",
+      "address": "臺北市中正區鎮江街3-1號1樓",
+      "addressSource": "https://twcp.moc.gov.tw/prec-u/culturePoints/content/7424561",
+      "phone": "02-3322-1096",
+      "category": "書店",
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "visitNote": "閱讀・思辨・行動。我們是一間以社會運動為主題的獨立書店，舉辦各式各樣的書展和讀書會，也提供 NGO 舉辦講座的空間。",
+      "social": {
+        "facebook": "https://www.facebook.com/touatcafephilo2016"
+      },
+      "shopPhoto": {
+        "url": "./media/library/left-turn-books-taipei/logo.webp?v=32824dd53a87a766",
+        "source": "https://www.facebook.com/touatcafephilo2016",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；左轉有書 TouatBooks | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.044382204127,
+        "lng": 121.52148046911
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%8E%AE%E6%B1%9F%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中正區幸福里1鄰鎮江街3之1號"
     }
   ]
 }
