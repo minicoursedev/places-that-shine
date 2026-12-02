@@ -11227,6 +11227,32 @@
         "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/63-%E5%A4%A7%E5%BA%A6%E8%B7%AF.csv"
       ],
       "verificationNote": "名稱與地址依使用者提供。品牌官網將此址列為對外營業的關渡總店，Google 商家卡上的門牌與電話亦一致。比對名冊（含下架紀錄）後，確認與既有大稻埕小藝埕同品牌但不同門市；共用 Instagram 不作為合併依據。Facebook 與 Instagram 個人頁直接擷取受限，關渡總店官方頁的 Facebook 外連及品牌選單的 Instagram 外連均與使用者提供的帳號相符；Threads 依伺服器回傳查證。未確認小物發放或庫存。"
+    },
+    {
+      "id": "iroiro-yakitori",
+      "name": "人間關係串燒酒場",
+      "address": "臺北市大安區敦化南路一段160巷9號1樓",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0435798,
+        "lng": 121.5480816
+      },
+      "coordinateSource": "https://qpjj.tw/%E3%80%90%E5%BF%A0%E5%AD%9D%E6%95%A6%E5%8C%96%E7%AB%99%E3%80%91%E8%80%81%E7%82%AD%E4%BC%99%E5%B1%85%E9%85%92%E5%B1%8B-%E4%B8%8D%E8%A8%82%E4%BD%8D%E5%BE%88%E9%9B%A3%E5%90%83%E5%88%B0%E7%9A%84/",
+      "coordinateNote": "取自來源所附 Google 地圖連結的 q=loc 標記，對應同門牌的舊店址；現店門牌已與人間關係商號的招募資料核對。",
+      "social": {
+        "threads": "https://www.threads.com/@iroiro_yakitori"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/iroiro-yakitori/logo.webp?v=3a8ccd38e69141e7",
+        "source": "https://www.threads.com/@iroiro_yakitori",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 iroiro_yakitori 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
