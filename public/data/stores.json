@@ -11774,6 +11774,34 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E9%9A%BB%E8%B2%93%E5%92%96%E5%95%A1&query_place_id=ChIJrXLxZd6pQjQRCGqYAj-ZWU0",
       "coordinateNote": "Google 地圖商家圖釘：有隻貓咖啡，100050臺北市中正區文盛里汀州路三段69號"
+    },
+    {
+      "id": "lumilumi-store",
+      "name": "lumi lumi 拾光室",
+      "address": "台南市中西區民權路四段112巷6號",
+      "category": "咖啡廳",
+      "phone": "0976442916",
+      "social": {
+        "threads": "https://www.threads.com/@lumilumi.store"
+      },
+      "visitNote": "攝影棚/活動空間",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/lumilumi-store/logo.webp?v=ba2ab67793c71ab6",
+        "source": "https://www.threads.com/@lumilumi.store",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 lumilumi.store 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 23.0000737,
+        "lng": 120.1833379
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=lumi+lumi+%E6%8B%BE%E5%85%89%E5%AE%A4&query_place_id=ChIJSZOuWAB3bjQRtANyzxYmEi4",
+      "coordinateNote": "Google 地圖商家圖釘：lumi lumi 拾光室，700臺南市中西區西湖里民權路四段112巷6號"
     }
   ]
 }
