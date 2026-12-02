@@ -12332,6 +12332,32 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%8E%AE%E6%B1%9F%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市中正區幸福里1鄰鎮江街3之1號"
+    },
+    {
+      "id": "kissa-ginga",
+      "name": "喫茶銀河 Kissa Ginga",
+      "address": "臺北市衡陽路84巷3號",
+      "category": "咖啡廳",
+      "phone": "02-2331-2261",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "note": "Neru.foodie 的食記（https://nerufoodie602.pixnet.net/blog/posts/15342260841）列出 @kissaginga，但未附店家個人頁網址或可核對的頭像。"
+      },
+      "latlng": {
+        "lat": 25.041862966381,
+        "lng": 121.51096816331
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E8%A1%A1%E9%99%BD%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中正區建國里5鄰衡陽路84巷3號",
+      "social": {
+        "website": "https://www.walkerland.com.tw/poi/view/145051"
+      }
     }
   ]
 }
