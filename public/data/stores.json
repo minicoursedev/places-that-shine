@@ -11861,6 +11861,35 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E8%88%88%E4%B8%AD%E4%B8%80%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：高雄市苓雅區普照里3鄰興中一路243巷41號"
+    },
+    {
+      "id": "niu-xia-lai-ningxia",
+      "name": "牛下來 牛滷飯專賣店（寧夏二號店）",
+      "address": "臺北市大同區民生西路171巷1號",
+      "phone": "02-25571042",
+      "category": "正餐",
+      "social": {
+        "threads": "https://www.threads.com/@stay_tw",
+        "instagram": "https://www.instagram.com/stay_tw/"
+      },
+      "visitNote": "牛滷飯專賣，外帶自取可電話點餐。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/niu-xia-lai-ningxia/logo.webp?v=17560682886b43b0",
+        "source": "https://www.threads.com/@stay_tw",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 stay_tw 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.057419915877,
+        "lng": 121.51723873825
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區雙連里16鄰民生西路171巷1號"
     }
   ]
 }
