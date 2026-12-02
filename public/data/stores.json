@@ -11253,6 +11253,30 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 iroiro_yakitori 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "skinny-cafe-changhua",
+      "name": "Skinny Cafe 瘦子咖啡｜彰化店",
+      "address": "彰化縣彰化市光復路143巷4號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 24.08041,
+        "lng": 120.5398505
+      },
+      "coordinateSource": "Google Maps",
+      "coordinateNote": "取自使用者提供的短網址展開紀錄中，彰化店地點頁的 !3d、!4d 標記座標，非地圖視窗中心。https://www.google.com/maps/place/Skinny+Cafe+%E7%98%A6%E5%AD%90%E5%92%96%E5%95%A1%EF%BD%9C%E5%BD%B0%E5%8C%96%E5%BA%97/@24.08041,120.5398505,17z/data=!3m1!4b1!4m6!3m5!1s0x34693894040648ab:0x2c2b7d0c6851bea!8m2!3d24.08041!4d120.5398505!16s%2Fg%2F11bw44m0qb",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/skinny-cafe-changhua/logo.webp?v=059e707788f5e87f",
+        "source": "https://www.threads.com/@skinnycafe_changhua2015?xmt=AQG00y_FiQpsPq_KiAA-80a1TjM75WheasNrj6Nvzfb2i0c",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 skinnycafe_changhua2015 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
     }
   ]
 }
