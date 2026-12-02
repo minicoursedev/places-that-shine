@@ -11420,6 +11420,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E5%A1%A9%E5%9F%95%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺南市南區白雪里8鄰塩埕路125號"
+    },
+    {
+      "id": "rockonelong-rw",
+      "name": "石一籠仁武店",
+      "address": "高雄市仁武區仁雄路134號（武聖廟廟埕內黑色鐵皮屋）",
+      "category": "小吃",
+      "phone": "0911828005",
+      "social": {
+        "website": "https://shiyicage.com.tw/",
+        "instagram": "https://www.instagram.com/rockonelong_rw/",
+        "threads": "https://www.threads.com/@rockonelong_rw"
+      },
+      "visitNote": "仁武的小小台派店家，由闆娘一人作業。供應小籠湯包、九層塔湯包、蒸餃與排骨酥湯。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/rockonelong-rw/logo.webp?v=54469914aea323f0",
+        "source": "https://www.threads.com/@rockonelong_rw",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 rockonelong_rw 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-02"
+      },
+      "latlng": {
+        "lat": 22.6767926,
+        "lng": 120.3399285
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E4%B8%80%E7%B1%A0%E6%B9%AF%E5%8C%85&query_place_id=ChIJIRBkd8wFbjQR0GBWZoEeNiU",
+      "coordinateNote": "Google 地圖「石一籠湯包 仁武大灣店」商家圖釘。商家卡的仁雄路134號、大灣武聖廟廟口廣場內鐵皮屋與電話 0911-828-005 均與店家資料吻合。"
     }
   ]
 }
