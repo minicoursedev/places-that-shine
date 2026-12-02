@@ -4,6 +4,7 @@ import { copyFile, cp, mkdir, mkdtemp, readFile, rm } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { generateDesignerOg } from './scripts/designer-og.mjs';
+import { storePrerender } from './scripts/store-prerender.mjs';
 
 let generatedOg;
 let legacyDesignerIds;
@@ -56,13 +57,18 @@ const designerOg = {
   },
 };
 
+const storePlan = process.env.STORE_BUILD_PLAN_FILE;
+if (storePlan && !process.env.STORE_BUILD_OUT_DIR) {
+  throw new Error('A store build plan requires a separate STORE_BUILD_OUT_DIR');
+}
+
 export default defineConfig({
   site: 'https://minicourse.dev',
   output: 'static',
-  outDir: './build',
+  outDir: storePlan ? process.env.STORE_BUILD_OUT_DIR : './build',
   build: { format: 'directory' },
   trailingSlash: 'always',
-  integrations: [designerOg],
+  integrations: storePlan ? [storePrerender(storePlan, process.env.STORE_BUILD_BASE_DIR)] : [designerOg],
   redirects: {
     '/designers/wendy-tsai': '/designers/yuan-art-space/',
     '/designers/profiles/wendy-tsai': '/designers/yuan-art-space/',
