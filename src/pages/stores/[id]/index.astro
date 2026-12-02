@@ -192,13 +192,14 @@ const structuredData = {
       <section class="store-section" aria-labelledby="store-records">
         <h2 id="store-records">探店紀錄</h2>
         {visits.map(visit => (
-          <div class="store-record">
+          <div class:list={['store-record', { 'store-record-photo-first': visit.photoFirst }]}>
+            {visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
             <div>
               <p class="store-byline">{[visit.author, visit.source].filter(Boolean).join('・')}</p>
               <blockquote class="store-prose">{visit.excerpt}</blockquote>
               {visit.url && <a href={visit.url.href} target="_blank" rel="noopener noreferrer">閱讀原文</a>}
             </div>
-            {visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
+            {!visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
           </div>
         ))}
       </section>
@@ -256,6 +257,7 @@ const structuredData = {
   .store-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; background: #fffaf0; }
   figcaption { margin-top: .4rem; color: var(--muted); }
   .store-record { display: flex; flex-wrap: wrap; align-items: start; gap: 1rem; margin-top: 1.25rem; }
+  .store-record-photo-first { display: grid; grid-template-columns: minmax(0, 1fr); }
   .store-record > div { flex: 1 1 min(20rem, 100%); }
   .store-byline { margin: 0 0 .4rem; color: var(--muted); font-size: .875rem; font-weight: 700; }
   blockquote { padding-inline-start: .95rem; border-inline-start: 2px solid var(--line); }

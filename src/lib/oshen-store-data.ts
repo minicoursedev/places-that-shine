@@ -103,6 +103,7 @@ function readStore(value: unknown, base: URL) {
         source: readText(record.source),
         url: readHttpsUrl(record.url),
         photo: readPhoto(record.photo, base),
+        photoFirst: record.photoFirst === true,
       }];
     }),
   };
