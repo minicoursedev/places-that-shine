@@ -4,7 +4,7 @@
   "series": "台派兇派",
   "seo": {
     "title": "伴手禮篇",
-    "description": "文創之旅的台派兇派伴手禮地圖，收錄 8 個縣市的 21 個據點。依縣市查找糕餅、茶禮、農產和手作選物。"
+    "description": "文創之旅的台派兇派伴手禮地圖，收錄 8 個縣市的 22 個據點。依縣市查找糕餅、茶禮、農產和手作選物。"
   },
   "shareImageAlt": "伴手禮篇。發光的店家｜文創之旅・台派兇派系列。水彩台灣地圖上有檸檬塔、磅蛋糕、茶罐和可麗露。",
   "compactControls": true,
@@ -73,7 +73,7 @@
     },
     {
       "name": "高雄市",
-      "storeIds": ["miss-mimi-coffee"]
+      "storeIds": ["miss-mimi-coffee", "haoglutenfree"]
     }
   ]
 }
