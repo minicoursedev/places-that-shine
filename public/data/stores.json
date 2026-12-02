@@ -11450,6 +11450,36 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E4%B8%80%E7%B1%A0%E6%B9%AF%E5%8C%85&query_place_id=ChIJIRBkd8wFbjQR0GBWZoEeNiU",
       "coordinateNote": "Google 地圖「石一籠湯包 仁武大灣店」商家圖釘。商家卡的仁雄路134號、大灣武聖廟廟口廣場內鐵皮屋與電話 0911-828-005 均與店家資料吻合。"
+    },
+    {
+      "id": "siongho-shida",
+      "name": "Siong Ho 熊鶴麻糬村",
+      "address": "臺北市大安區師大路126巷1-1號",
+      "category": "甜點飲料",
+      "phone": "02-6604-0520",
+      "source": "https://www.openrice.com/en/taipei/r-%E7%86%8A%E9%B6%B4%E9%BA%BB%E7%B3%AC%E6%9D%91-daan-district-dessert-cake-r610267",
+      "social": {
+        "facebook": "https://www.facebook.com/siongho.taiwan/",
+        "website": "https://linktr.ee/sionghe"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/siongho-shida/logo.webp?v=8ecd3ca84d2fade1",
+        "source": "https://www.facebook.com/siongho.taiwan/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Siong Ho 熊鶴麻糬村 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 591 × 591。",
+        "checkedAt": "2026-12-02"
+      },
+      "visitNote": "Siong Ho 熊鶴麻糬村， 台北市。 631 位粉絲 · 7 人正在談論這個 · 213 個打卡次。妳的眼睛甜蜜蜜",
+      "latlng": {
+        "lat": 25.021652888093,
+        "lng": 121.52786745515
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%B8%AB%E5%A4%A7%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大安區古莊里18鄰師大路126巷1之1號"
     }
   ]
 }
