@@ -12116,6 +12116,33 @@
         "note": "官方帳號 wumeowcafe 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "sconeholic-taipei",
+      "name": "司康中毒 Sconeholic",
+      "address": "臺北市大同區太原路97巷8號",
+      "category": "甜點飲料",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "social": {
+        "instagram": "https://www.instagram.com/sconeholic.tw/",
+        "facebook": "https://www.facebook.com/sconeholic/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/sconeholic-taipei/logo.webp?v=cba78e761b33b20a",
+        "source": "https://www.facebook.com/sconeholic/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Sconeholic 司康中毒 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 371 × 371。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.052124387504,
+        "lng": 121.51614106256
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%A4%AA%E5%8E%9F%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建泰里18鄰太原路97巷8號"
     }
   ]
 }
