@@ -12558,6 +12558,33 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "cozyflatcafe-douliu",
+      "name": "小戶冊咖啡",
+      "address": "雲林縣斗六市大同路216號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 23.709498572742,
+        "lng": 120.54816071859
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10009-%E5%A4%A7%E5%90%8C%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：雲林縣斗六市忠孝里3鄰大同路216號",
+      "social": {
+        "instagram": "https://www.instagram.com/olo.p_m",
+        "facebook": "https://www.facebook.com/cozyflatcafe/?locale=hi_IN"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/cozyflatcafe-douliu/logo.webp?v=5b556ce0f56a18fe",
+        "source": "https://www.facebook.com/cozyflatcafe/?locale=hi_IN",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；小戶冊咖啡 | Douliu ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 596 × 596。",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
