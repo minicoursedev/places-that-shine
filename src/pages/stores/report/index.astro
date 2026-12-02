@@ -12,6 +12,14 @@ const siteKey = import.meta.env.PUBLIC_STORE_REPORT_TURNSTILE_SITE_KEY
       <a class="back-link" href="/stores/">← 回發光的店家</a>
       <h1 id="report-title">推薦店家</h1>
     </div>
+    <div class="report-intro">
+      <p>我是為了付出生計的「表態店家」，製作這個地圖<br />並且在我一個人的能力裡，想策畫活動，希望大家都有更好的未來</p>
+      <p>不是從「生意好不好」的角度來製作地圖<br />而是「我們能為表態的店家做什麼」。</p>
+      <p>寫到店家推荐的，我都會看，不過我有幾個難處</p>
+      <p>至少要讓我能查到回家投票？或有飄帶？<br />我們的地圖，意在增加「表態店家」的人流</p>
+      <p>所以沒有真的表態，就不要爭位了吧...</p>
+      <p>謝謝各位，也辛苦所有發光的店家們</p>
+    </div>
     {siteKey ? (
       <form id="store-report" data-sitekey={siteKey} method="post" action="/api/reports" enctype="multipart/form-data">
         <fieldset class="choices">
@@ -42,6 +50,7 @@ const siteKey = import.meta.env.PUBLIC_STORE_REPORT_TURNSTILE_SITE_KEY
 </SiteLayout>
 
 <style>
+  .report-intro { max-width: 37rem; margin-bottom: 2rem; }
   form { display: grid; gap: 1rem; max-width: 37rem; }
   .choices { border: 1px solid var(--line); border-radius: .5rem; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin: 0; padding: .85rem; }
   legend { font-weight: 700; padding: 0 .25rem; }
