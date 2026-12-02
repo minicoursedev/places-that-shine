@@ -11277,6 +11277,32 @@
         "checkedAt": "2026-12-02",
         "note": "官方帳號 skinnycafe_changhua2015 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       }
+    },
+    {
+      "id": "fongsiang-cafe-beidou",
+      "name": "偑巷咖啡",
+      "address": "彰化縣北斗鎮光復路128號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 23.8725761,
+        "lng": 120.52429
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E5%81%91%E5%B7%B7%E5%92%96%E5%95%A1/@23.872581,120.5217151,17z/data=!4m6!3m5!1s0x34694aa11131902b:0x6f02a510cedb2a8!8m2!3d23.8725761!4d120.52429!16s%2Fg%2F11c2qklwy5",
+      "coordinateNote": "以彰化縣旅遊資訊網及指定店家個人頁核對光復路128號。採 Google Maps 同名商家地點網址的 !3d、!4d 標記座標，不採地圖視窗中心或縣府頁面的內嵌定位。",
+      "social": {
+        "threads": "https://www.threads.com/@fongsiangcafe521"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/fongsiang-cafe-beidou/logo.webp?v=43c163590b160b5c",
+        "source": "https://www.threads.com/@fongsiangcafe521",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-02",
+        "note": "官方帳號 fongsiangcafe521 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
