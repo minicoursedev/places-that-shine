@@ -11658,6 +11658,32 @@
         "note": "官方帳號 sianghi.juicebar 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-02"
       }
+    },
+    {
+      "id": "jia-li-qi-laundry",
+      "name": "嘉麗奇乾洗 洗濯屋︱Jia-Li-Qi Laundry Shop。クリーニング店。세탁소。",
+      "address": "臺北市信義區正和里光復南路419巷64號",
+      "category": "日常生活",
+      "serviceType": "洗衣與乾洗",
+      "latlng": {
+        "lat": 25.0364479,
+        "lng": 121.558536
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E9%BA%97%E5%A5%87%E4%B9%BE%E6%B4%97+%E6%B4%97%E6%BF%AF%E5%B1%8B%EF%B8%B1Jia-Li-Qi+Laundry+Shop%E3%80%82%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E5%BA%97%E3%80%82%EC%84%B8%ED%83%81%EC%86%8C%E3%80%82&query_place_id=ChIJOxo4OMirQjQRIjLpuB5ns-M",
+      "coordinateNote": "Google 地圖商家圖釘：嘉麗奇乾洗 洗濯屋︱Jia-Li-Qi Laundry Shop。クリーニング店。세탁소。，臺北市信義區正和里光復南路419巷64號",
+      "social": {
+        "website": "https://lin.ee/Y40KU7B"
+      },
+      "shopPhoto": {
+        "url": "",
+        "source": "https://lin.ee/Y40KU7B",
+        "platform": "line",
+        "status": "unverified",
+        "note": "Google 地圖商家頁將此 LINE 連結標為官方網站；目前未取得可驗證的店家頭像。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
