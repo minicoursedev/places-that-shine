@@ -12385,6 +12385,33 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "rotisaimai-cat",
+      "name": "雙貓戲絲堂",
+      "address": "台北市大安區大安路一段41號",
+      "addressSource": "https://swdorder.com/vendor_page.php?vendor_id=24",
+      "phone": "0986833522",
+      "category": "甜點飲料",
+      "social": {
+        "website": "https://swdorder.com/vendor_page.php?vendor_id=24"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "note": "搜尋摘要提及 Instagram 與 Threads 帳號 @rotisaimai_cat，但未附官方個人頁網址或可驗證的頭像圖片。"
+      },
+      "latlng": {
+        "lat": 25.0436492,
+        "lng": 121.5462802
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%9B%99%E8%B2%93%E6%88%B2%E7%B5%B2%E5%A0%82%EF%BD%9C%E6%B3%B0%E5%9C%8B%E7%B3%96%E7%B5%B2%E6%8D%B2%E9%A4%85&query_place_id=ChIJ44dI5M-rQjQRC0-5ZQLkC-Y",
+      "coordinateNote": "Google 地圖商家圖釘：雙貓戲絲堂｜泰國糖絲捲餅，106臺北市大安區光武里大安路一段41號"
     }
   ]
 }
