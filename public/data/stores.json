@@ -11890,6 +11890,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%B0%91%E7%94%9F%E8%A5%BF%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大同區雙連里16鄰民生西路171巷1號"
+    },
+    {
+      "id": "bffcoffee2022",
+      "name": "吾人知曉自家烘焙咖啡",
+      "address": "桃園市桃園區民富十七街12號",
+      "category": "咖啡廳",
+      "phone": "03-3566106",
+      "latlng": {
+        "lat": 25.0175231719,
+        "lng": 121.310613636
+      },
+      "coordinateSource": "https://kakapengpeng.com/cafe/41186c82-bb4f-404c-aac4-f5c3bf061cc9",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "threads": "https://www.threads.com/@bffcoffee2022",
+        "instagram": "https://www.instagram.com/bffcoffee2022/",
+        "facebook": "https://www.facebook.com/bff.com.tw"
+      },
+      "visitNote": "自家烘焙咖啡、甜點、鹹點、咖啡豆＆掛耳。基本消費飲料一杯。since 2013（外牆沒有招牌喔！）",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/bffcoffee2022/logo.webp?v=499e9059142d2525",
+        "source": "https://www.threads.com/@bffcoffee2022",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 bffcoffee2022 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
