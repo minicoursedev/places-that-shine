@@ -14374,6 +14374,36 @@
       "verification": true,
       "disabled": false,
       "visitNote": "平日8:00～16:00\n咖啡店勞闆自閉且社恐"
+    },
+    {
+      "id": "chingguocafe",
+      "name": "青果果自家烘焙珈琲店",
+      "address": "宜蘭縣礁溪鄉奇峰街4號",
+      "category": "咖啡廳",
+      "phone": "03-987-1015",
+      "social": {
+        "threads": "https://www.threads.com/@chingguocafe",
+        "instagram": "https://www.instagram.com/chingguocafe/",
+        "facebook": "https://www.facebook.com/ChingguoCafe"
+      },
+      "visitNote": "自家烘焙珈琲 since 2012\n自家製甜點｜自家製麵包\n水晶｜礦石｜塔羅",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/chingguocafe/logo.webp?v=ee4fba717ce76553",
+        "source": "https://www.threads.com/@chingguocafe",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；青果果自家烘焙珈琲店 (@chingguocafe) • Threads, Say more",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.822245464775,
+        "lng": 121.76591819163
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10002-%E5%A5%87%E5%B3%B0%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：宜蘭縣礁溪鄉大忠村14鄰奇峰街4號"
     }
   ]
 }
