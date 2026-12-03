@@ -12761,6 +12761,31 @@
         "checkedAt": "2026-12-03",
         "note": "官方帳號 cafe.mametaro 的 hd_profile_pic_versions"
       }
+    },
+    {
+      "id": "xiaoniu-bijiaolan-beef-noodles",
+      "name": "小牛比較懶牛肉麵",
+      "address": "新竹市東區高峰里高翠路267號",
+      "phone": "03-5799799",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.779198,
+        "lng": 120.9861197
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E7%89%9B%E6%AF%94%E8%BC%83%E6%87%B6%E7%89%9B%E8%82%89%E9%BA%B5&query_place_id=ChIJW71nMwA1aDQRSOswKt0ecxc",
+      "coordinateNote": "Google 地圖商家圖釘：小牛比較懶牛肉麵，新竹市東區高峰里高翠路267號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/share/P5F5qMWBuC2ZVxH1/?mibextid=qi2Omg",
+        "platform": "facebook",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "Google 地圖商家頁將此 Facebook 連結列為店家官方網站；尚未取得可驗證的個人檔案頭像。"
+      }
     }
   ]
 }
