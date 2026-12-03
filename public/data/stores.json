@@ -5847,10 +5847,15 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/63-%E6%89%BF%E5%BE%B7%E8%B7%AF.csv",
       "social": {
-        "threads": "https://www.threads.com/@xiaomao_curry"
+        "threads": "https://www.threads.com/@xiaomao_curry",
+        "website": "https://xiaomao.com.tw/",
+        "facebook": "https://www.facebook.com/xiaomaoCurry",
+        "instagram": "https://www.instagram.com/xiaomao_curry/"
       },
       "verification": false,
-      "disabled": false
+      "disabled": false,
+      "phone": "02-2559-8081",
+      "visitNote": "香料咖哩專門店，提供企業外送。"
     },
     {
       "id": "tuntun-booksnbooze",
