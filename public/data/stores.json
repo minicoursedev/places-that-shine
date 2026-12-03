@@ -14143,6 +14143,35 @@
         "checkedAt": "2026-12-03",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；味珍香肉鬆專賣店 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
       }
+    },
+    {
+      "id": "johnnys-american-tattoo",
+      "name": "Johnny's Tattoo 強尼的美式刺青",
+      "address": "高雄市三民區綏遠一街167巷49號",
+      "category": "其它",
+      "serviceType": "刺青",
+      "visitNote": "高雄刺青｜美式傳統・黑灰・細線\nOriginal Flash｜客製｜認領圖\nEnglish Service Available",
+      "giftStatus": "可能有小物",
+      "social": {
+        "threads": "https://www.threads.com/@johnnysamericantattoo",
+        "instagram": "https://www.instagram.com/johnnysamericantattoo/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/johnnys-american-tattoo/logo.webp?v=fc1aece49b9b01f3",
+        "source": "https://www.threads.com/@johnnysamericantattoo",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 johnnysamericantattoo 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 22.647796174129,
+        "lng": 120.30398416382
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E7%B6%8F%E9%81%A0%E4%B8%80%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：高雄市三民區安和里20鄰綏遠一街167巷49號"
     }
   ]
 }
