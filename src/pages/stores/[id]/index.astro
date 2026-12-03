@@ -84,7 +84,7 @@ const structuredData = {
       address: {
         '@type': 'PostalAddress',
         streetAddress,
-        addressCountry: 'TW',
+        addressCountry: store.addressCountry,
         ...(postalCode ? { postalCode } : {}),
         ...(region ? { addressRegion: region } : {}),
         ...(locality ? { addressLocality: locality } : {}),

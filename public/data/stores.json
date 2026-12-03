@@ -14708,6 +14708,7 @@
       "id": "iam-hotel-osaka",
       "name": "IAM HOTEL",
       "address": "日本〒542-0074 大阪府大阪市中央区千日前1丁目5−13",
+      "addressCountry": "JP",
       "category": "其它",
       "serviceType": "飯店",
       "latlng": {
@@ -14740,6 +14741,7 @@
       "id": "maruko-cafe-osaka",
       "name": "MARUKO CAFE",
       "address": "日本〒542-0081 大阪府大阪市中央区南船場2丁目7−6 セレニテ心斎橋グランデ 1F",
+      "addressCountry": "JP",
       "category": "咖啡廳",
       "latlng": {
         "lat": 34.6768578,

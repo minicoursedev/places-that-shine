@@ -27,6 +27,11 @@ test('an hours edit rebuilds only the profile and the time-dependent sitemap', (
   check(plan([first, second], [updated, second]), ['/stores/one/']);
 });
 
+test('a country change rebuilds the profile and existing stores default to TW', () => {
+  check(plan([first, second], [{ ...first, addressCountry: 'JP' }, second]), ['/stores/one/']);
+  check(plan([first, second], [{ ...first, addressCountry: 'TW' }, second]), []);
+});
+
 test('a rename reaches directories, only the affected event, and its store share image', () => {
   check(plan([first, second], [{ ...first, name: '新書店名' }, second]), [
     '/stores/', '/stores/one/', '/stores/one/og.webp', books, dayTrip,

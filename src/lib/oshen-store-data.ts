@@ -78,6 +78,8 @@ function readStore(value: unknown, base: URL) {
 
   return {
     id, name, address, category,
+    addressCountry: typeof store.addressCountry === 'string' && /^[A-Z]{2}$/.test(store.addressCountry)
+      ? store.addressCountry : 'TW',
     serviceType: readText(store.serviceType),
     latlng: readCoordinates(store.latlng),
     mapMarker: store.mapMarker,
