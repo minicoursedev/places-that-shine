@@ -14172,6 +14172,37 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E7%B6%8F%E9%81%A0%E4%B8%80%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：高雄市三民區安和里20鄰綏遠一街167巷49號"
+    },
+    {
+      "id": "intervalbooks-huashan",
+      "name": "小時光書店 Interval Books",
+      "address": "3館, 華山文創園區 紅磚 六合院 西7, 中正區臺北市100",
+      "category": "書店",
+      "latlng": {
+        "lat": 25.0449786,
+        "lng": 121.5281742
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%99%82%E5%85%89%E6%9B%B8%E5%BA%97&query_place_id=ChIJgy3_y2ipQjQRpxeNQoOFg-0",
+      "coordinateNote": "Google 地圖商家圖釘：小時光書店，3館, 華山文創園區 紅磚 六合院 西7, 中正區臺北市100",
+      "phone": "02-2341-6800",
+      "social": {
+        "website": "https://www.intervalbooks.tw/",
+        "facebook": "https://www.facebook.com/intervalbookstw",
+        "instagram": "https://www.instagram.com/intervalbookstw/",
+        "threads": "https://www.threads.com/@intervalbookstw"
+      },
+      "visitNote": "從一份地方刊物，讀懂一片土地。小時光書店位在台北華山文創園區紅磚六合院，是一間以風土誌選書的書店，典藏台灣各地的地方刊物，舉辦讀書會、講座與工作坊，也帶你走進各地的文化策旅。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/intervalbooks-huashan/logo.webp?v=4b3ff7ac813d1bcb",
+        "source": "https://www.threads.com/@intervalbookstw?xmt=AQG0mY2noJGYsMTntX2cMLwtDa4t60BwNgoYsMSkg64hZOs",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 intervalbookstw 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
     }
   ]
 }
