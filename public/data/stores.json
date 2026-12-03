@@ -12810,6 +12810,36 @@
         "checkedAt": "",
         "note": "本次來源未提供可確認為該店官方個人檔案頭像的圖片。"
       }
+    },
+    {
+      "id": "moonmooncoffee-yonghe",
+      "name": "木木商號",
+      "address": "新北市永和區民治街59巷9號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 24.997439328017,
+        "lng": 121.51862343675
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E6%B0%91%E6%B2%BB%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新北市永和區民族里16鄰民治街59巷9號",
+      "phone": "02-2959-6969",
+      "social": {
+        "facebook": "https://www.facebook.com/mu2coffee",
+        "instagram": "https://www.instagram.com/moonmooncoffee/",
+        "threads": "https://www.threads.com/@moonmooncoffee"
+      },
+      "visitNote": "單一產區咖啡\n義式咖啡\n咖啡豆配方客製\n咖啡館(純)\n貓",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/moonmooncoffee-yonghe/logo.webp?v=39f7ea5ef512a498",
+        "source": "https://www.threads.com/@moonmooncoffee",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 moonmooncoffee 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
