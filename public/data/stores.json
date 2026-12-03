@@ -12700,6 +12700,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%90%88%E6%B1%9F%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市中山區江寧里5鄰合江街180巷21號"
+    },
+    {
+      "id": "jewellanecoffee2020",
+      "name": "九騄莊園",
+      "address": "551南投縣名間鄉大岩巷28-2號A棟",
+      "category": "咖啡豆",
+      "phone": "0912 258 599",
+      "latlng": {
+        "lat": 23.8759341,
+        "lng": 120.6369894
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E9%A8%84%E8%8E%8A%E5%9C%92&query_place_id=ChIJTyL9RUczaTQR5gvPf7NOwak",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "website": "https://www.hunhundoua.com/",
+        "instagram": "https://www.instagram.com/jewellanecoffee2020/",
+        "threads": "https://www.threads.com/@jewellanecoffee2020"
+      },
+      "visitNote": "茶園+咖啡園\n茶行+咖啡工作室\n南投名間",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/jewellanecoffee2020/logo.webp?v=d7b1eb6b34af1804",
+        "source": "https://www.threads.com/@jewellanecoffee2020",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 jewellanecoffee2020 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
