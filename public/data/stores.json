@@ -12943,6 +12943,31 @@
         "checkedAt": "",
         "note": "本次來源未提供可確認歸屬的官方個人檔案頭像。"
       }
+    },
+    {
+      "id": "lins-duck-zhunan",
+      "name": "Lin’s Duck 林記鴨肉",
+      "address": "苗栗縣竹南鎮正南里和平街62號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 24.684791,
+        "lng": 120.877675
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Lin%E2%80%99s+Duck+%E6%9E%97%E8%A8%98%E9%B4%A8%E8%82%89&query_place_id=ChIJ5_iBP6qzaTQRMH60ruAiMMI",
+      "coordinateNote": "Google 地圖商家圖釘：Lin’s Duck 林記鴨肉，苗栗縣竹南鎮正南里和平街62號",
+      "phone": "037-634931",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "本批來源未提供可確認為竹南店家官方個人檔案頭像的圖片。"
+      }
     }
   ]
 }
