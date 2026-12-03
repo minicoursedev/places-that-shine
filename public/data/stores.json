@@ -14282,6 +14282,36 @@
         "note": "官方帳號 georgiatsao 的 hd_profile_pic_versions",
         "url": "./media/library/georgiatsao-yuanlin/logo.webp?v=cab508a6f82ed9ec"
       }
+    },
+    {
+      "id": "ile-dor-zhonglan",
+      "name": "île d'or 一朵民宿 - 中蘭",
+      "address": "No. 一號, 中蘭, 金沙鎮金門縣890007",
+      "category": "其它",
+      "serviceType": "民宿",
+      "latlng": {
+        "lat": 24.4630308,
+        "lng": 118.3864786
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%C3%AEle+d%27or+%E4%B8%80%E6%9C%B5%E6%B0%91%E5%AE%BF+-+%E4%B8%AD%E8%98%AD&query_place_id=ChIJFw45TJejFDQRsuP7ST_Y1sE",
+      "coordinateNote": "Google 地圖商家圖釘：île d'or 一朵民宿 - 中蘭，No. 一號, 中蘭, 金沙鎮金門縣890007",
+      "phone": "0928 407 424",
+      "social": {
+        "website": "https://iledor.wixsite.com/iledor",
+        "facebook": "https://www.facebook.com/iledorkinmen/"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "我們在金門中蘭的傳統閩南古厝裡準備了三間客房：兩間有閣樓，一間附私人露臺。每間客房都有獨立衛浴，也歡迎在共用客廳或中庭放鬆，另有簡易廚房供房客使用。",
+      "shopPhoto": {
+        "url": "./media/library/ile-dor-zhonglan/logo.webp?v=d071578d5dfc9020",
+        "source": "https://www.facebook.com/iledorkinmen/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；金門 - île d'or 一朵民宿 - 中蘭 | Kinmen ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 667 × 720。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
