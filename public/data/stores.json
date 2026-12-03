@@ -14434,6 +14434,34 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10018-%E4%B8%96%E7%95%8C%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：新竹市北區大同里7鄰世界街148號"
+    },
+    {
+      "id": "fightinggg380",
+      "name": "戰鬥雞 新竹食品店｜油雞醉雞輕食餐盒鮮燙蔬菜",
+      "address": "新竹市東區食品路380號",
+      "category": "正餐",
+      "social": {
+        "instagram": "https://www.instagram.com/fightinggg380/",
+        "threads": "https://www.threads.com/@fightinggg380"
+      },
+      "visitNote": "主打油雞、醉雞、輕食餐盒與鮮燙蔬菜。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/fightinggg380/logo.webp?v=15b6e46b85084e99",
+        "source": "https://www.threads.com/@fightinggg380",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 fightinggg380 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.793922071718,
+        "lng": 120.96902778226
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10018-%E9%A3%9F%E5%93%81%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新竹市東區新興里14鄰食品路380號"
     }
   ]
 }
