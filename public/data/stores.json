@@ -2365,7 +2365,10 @@
         "url": "./media/library/hele-sports-yidong/logo.webp",
         "status": "verified"
       },
-      "social": {},
+      "social": {
+        "threads": "https://www.threads.com/@rain.1204",
+        "instagram": "https://www.instagram.com/rain.1204/"
+      },
       "verification": true,
       "verificationNote": "使用者指定收錄。VOLAR、JNICE 與 HEAD 品牌通路名單均列出禾樂體育怡東路79號，確認為運動用品店；HEAD 區分怡東店與市立店，本筆為使用者指定的怡東路店。"
     },
