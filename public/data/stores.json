@@ -12786,6 +12786,30 @@
         "checkedAt": "",
         "note": "Google 地圖商家頁將此 Facebook 連結列為店家官方網站；尚未取得可驗證的個人檔案頭像。"
       }
+    },
+    {
+      "id": "zhenzan-luwei-keelung",
+      "name": "珍讚滷味",
+      "address": "基隆市仁愛區孝三路58號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.1302093,
+        "lng": 121.7395363
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E7%8F%8D%E8%AE%9A%E6%BB%B7%E5%91%B3/@25.1302093,121.7395363,17z/data=!3m1!4b1!4m6!3m5!1s0x345d4e144d0e815d:0x3203a5b3c54ba685!8m2!3d25.1302093!4d121.7395363!16s%2Fg%2F11f1w6lfd9?entry=tts&g_ep=EgoyMDI2MTEzMC4wIOC7DCoASAFQAw%3D%3D&skid=1d5c6778-5696-442c-a4ef-5cfcd3118c59",
+      "coordinateNote": "指定的 Google 地點頁所列店家座標",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "本次來源未提供可確認為該店官方個人檔案頭像的圖片。"
+      }
     }
   ]
 }
