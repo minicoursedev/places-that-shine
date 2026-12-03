@@ -14203,6 +14203,76 @@
         "checkedAt": "2026-12-03",
         "note": "官方帳號 intervalbookstw 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       }
+    },
+    {
+      "id": "georgiatsao-zhongshan",
+      "name": "GEORGIA TSAO（中山店）",
+      "address": "臺北市大同區赤峰街3巷5號1樓",
+      "category": "服飾鞋店",
+      "phone": "02-25525808",
+      "email": "service@georgiatsao.com",
+      "social": {
+        "website": "https://www.georgiatsao.com/",
+        "facebook": "https://www.facebook.com/georgiatsao/",
+        "instagram": "https://www.instagram.com/georgiatsao/",
+        "threads": "https://www.threads.com/@georgiatsao"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "addressSource": "https://www.georgiatsao.com/about?id=537f885d-7875-4c31-b977-564426ecf1cb",
+      "openingHours": {
+        "status": "verified",
+        "text": "13:30–21:00"
+      },
+      "latlng": {
+        "lat": 25.0534115,
+        "lng": 121.5195148
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=3087810415967790151",
+      "coordinateNote": "品牌官網門市頁嵌入的 Google Maps 商家「GEORGIA TSAO 中山花布洋裝服飾品牌」，以商家卡的門牌及圖釘座標核對。",
+      "shopPhoto": {
+        "source": "https://www.threads.com/@georgiatsao",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 georgiatsao 的 hd_profile_pic_versions",
+        "url": "./media/library/georgiatsao-zhongshan/logo.webp?v=cab508a6f82ed9ec"
+      }
+    },
+    {
+      "id": "georgiatsao-yuanlin",
+      "name": "GEORGIA TSAO（員林店）",
+      "address": "彰化縣員林市大同路一段406號1樓",
+      "category": "服飾鞋店",
+      "social": {
+        "website": "https://www.georgiatsao.com/",
+        "facebook": "https://www.facebook.com/georgiatsao/",
+        "instagram": "https://www.instagram.com/georgiatsao/",
+        "threads": "https://www.threads.com/@georgiatsao"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "addressSource": "https://www.georgiatsao.com/about?id=537f885d-7875-4c31-b977-564426ecf1cb",
+      "openingHours": {
+        "status": "verified",
+        "text": "每週三至週六 12:30–18:30"
+      },
+      "latlng": {
+        "lat": 23.9647378,
+        "lng": 120.579458
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=17109343408460855110",
+      "coordinateNote": "品牌官網門市頁嵌入的 Google Maps 商家「GEORGIA TSAO 員林預約工作室」，以商家卡的門牌及圖釘座標核對。",
+      "shopPhoto": {
+        "source": "https://www.threads.com/@georgiatsao",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 georgiatsao 的 hd_profile_pic_versions",
+        "url": "./media/library/georgiatsao-yuanlin/logo.webp?v=cab508a6f82ed9ec"
+      }
     }
   ]
 }
