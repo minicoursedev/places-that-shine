@@ -6252,7 +6252,21 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%B0%B8%E4%BA%A8%E8%B7%AF.csv",
       "verification": false,
-      "disabled": false
+      "disabled": false,
+      "phone": "0955-222-855",
+      "visitNote": "提供車體鍍膜、底盤美容與車室內裝保養。施工採預約制。\n聯絡電話 0955-222-855",
+      "openingHours": {
+        "status": "appointment",
+        "text": "施工採預約制，請先來電洽詢。"
+      },
+      "social": {
+        "facebook": "https://www.facebook.com/Sss%E5%85%AD%E6%98%9F%E9%9B%86%E8%BB%8A%E9%AB%94%E7%BE%8E%E7%A0%94-570105999822047/"
+      },
+      "sources": [
+        "https://www.autoyas.com/TW/Taipei/570105999822047/Sss六星集車體美研",
+        "https://www.facebook.com/Sss%E5%85%AD%E6%98%9F%E9%9B%86%E8%BB%8A%E9%AB%94%E7%BE%8E%E7%A0%94-570105999822047/",
+        "https://www.google.com/maps/search/?api=1&query=SSS%E5%85%AD%E6%98%9F%E9%9B%86%E8%BB%8A%E9%AB%94%E7%BE%8E%E7%A0%94&query_place_id=ChIJWbVINO-pQjQRMPcd-2OvnBI"
+      ]
     },
     {
       "id": "chi-nan-church",
@@ -12838,7 +12852,15 @@
         "checkedAt": "2026-12-03"
       },
       "verification": true,
-      "disabled": false
+      "disabled": false,
+      "openingHours": {
+        "text": "週一至週二 公休\n週三至週日 10:30–18:00",
+        "status": "reference",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      },
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=%E6%9C%A8%E6%9C%A8%E5%95%86%E8%99%9F%E3%80%90Moon+Moon+Coffee%E3%80%91%E5%92%96%E5%95%A1%E5%B0%88%E8%B3%A3%E3%80%82%E5%B0%88%E8%B3%A3%E5%92%96%E5%95%A1&query_place_id=ChIJ0_4vYzqoQjQRJSLjenL-B74"
+      ]
     },
     {
       "id": "hawei-spicy-sour-kitchen",
@@ -13153,6 +13175,972 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E7%84%B0-%E6%89%8B%E6%90%96%E9%A3%B2%E5%B0%88%E8%B3%A3%E5%BA%97%EF%BC%88%E5%8F%B0%E5%8C%97%E5%85%AB%E5%BE%B7%E5%BA%97%EF%BC%89&query_place_id=ChIJ0RuHS3-rQjQRJLuLfQ_Y3-w",
       "coordinateNote": "Google 地圖商家圖釘：茶焰-手搖飲專賣店（台北八德店），105臺北市松山區八德路三段158巷20弄1號"
+    },
+    {
+      "id": "want-taiwanese-burger",
+      "name": "旺德刈包 Want Taiwanese Burger",
+      "address": "新北市永和區永和路一段68號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0061225,
+        "lng": 121.5130384
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%97%BA%E5%BE%B7%E5%88%88%E5%8C%85Want+Taiwanese+Burger&query_place_id=ChIJrX1f2UOpQjQRs9iy9d-X3po",
+      "coordinateNote": "Google 地圖商家圖釘：旺德刈包Want Taiwanese Burger，已核對新北市永和區永和路一段68號。",
+      "social": {
+        "instagram": "https://www.instagram.com/wanttaiwaneseburger/",
+        "threads": "https://www.threads.com/@wanttaiwaneseburger",
+        "facebook": "https://www.facebook.com/profile.php?id=100083002698791"
+      },
+      "sources": [
+        "https://woman.tvbs.com.tw/lifestyle/65057",
+        "https://www.gomaji.com/store/217957",
+        "https://anita.tw/want-taiwanese-burger/",
+        "https://www.instagram.com/wanttaiwaneseburger/",
+        "https://www.threads.com/@wanttaiwaneseburger",
+        "https://www.facebook.com/profile.php?id=100083002698791",
+        "https://www.google.com/maps/search/?api=1&query=%E6%97%BA%E5%BE%B7%E5%88%88%E5%8C%85Want+Taiwanese+Burger&query_place_id=ChIJrX1f2UOpQjQRs9iy9d-X3po"
+      ],
+      "visitNote": "販售傳統控肉刈包、手工菠菜皮刈包與四神湯。\n聯絡電話 0919-398-553",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0919-398-553",
+      "openingHours": {
+        "status": "verified",
+        "text": "11:30–14:00、17:30–20:00，週一公休。臨時異動依店家社群公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/want-taiwanese-burger/logo.webp?v=6fde374c75761b45",
+        "status": "verified",
+        "source": "https://www.threads.com/@wanttaiwaneseburger",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 wanttaiwaneseburger 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "catmint-cafe-bar",
+      "name": "Catmint Cafe & Bar 貓草餐酒館",
+      "address": "新北市中和區安平路190號1樓",
+      "category": "酒吧",
+      "latlng": {
+        "lat": 24.9990126,
+        "lng": 121.5131815
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Catmint+Cafe+%26+Bar+%E8%B2%93%E8%8D%89%E9%A4%90%E9%85%92%E9%A4%A8&query_place_id=ChIJwWuP-JupQjQRRA9jI46ZImA",
+      "coordinateNote": "Google 地圖商家圖釘：Catmint Cafe & Bar 貓草餐酒館，已核對新北市中和區安平路190號1樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/catmintcafebar/"
+      },
+      "sources": [
+        "https://omega.taipei/catmint-cafe-bar/",
+        "https://www.nightclubs1.com/TW/Xinbei/152100105715146/Catmint-Cafe-%26-Bar-%E8%B2%93%E8%8D%89%E9%A4%90%E9%85%92%E9%A4%A8",
+        "https://ifoodie.tw/restaurant/5ea1a4d62756dd061b009c14",
+        "https://www.facebook.com/catmintcafebar/",
+        "https://www.google.com/maps/search/?api=1&query=Catmint+Cafe+%26+Bar+%E8%B2%93%E8%8D%89%E9%A4%90%E9%85%92%E9%A4%A8&query_place_id=ChIJwWuP-JupQjQRRA9jI46ZImA"
+      ],
+      "visitNote": "位於中和安平路的餐酒館，供應調酒和餐點。\n聯絡電話 0902-372-093",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0902-372-093",
+      "openingHours": {
+        "status": "verified",
+        "text": "週一、週三、週四 18:00–次日 01:00，週五 18:00–次日 02:00，週六 14:00–次日 02:00，週日 14:00–次日 01:00，週二公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/catmint-cafe-bar/logo.webp?v=97d6f599a5613a4c",
+        "status": "verified",
+        "source": "https://www.facebook.com/catmintcafebar/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Catmint Cafe & Bar 貓草餐酒館 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "smallbooks-yonghe",
+      "name": "小小書房",
+      "address": "新北市永和區文化路192巷4弄2之1號",
+      "category": "書店",
+      "latlng": {
+        "lat": 25.0162947,
+        "lng": 121.511061
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B0%8F%E6%9B%B8%E6%88%BF%EF%BC%8F%E5%B0%8F%E5%AF%AB%E5%87%BA%E7%89%88%EF%BC%88%E5%B0%8F%E5%B0%8F%E5%89%B5%E6%84%8F%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%EF%BC%89&query_place_id=ChIJ2RCAT-qpQjQR-B6IhcNZt-U",
+      "coordinateNote": "Google 地圖商家圖釘：小小書房／小寫出版（小小創意有限公司），已核對新北市永和區文化路192巷4弄2之1號。",
+      "social": {
+        "website": "https://smallbooks.com.tw/",
+        "facebook": "https://www.facebook.com/smallbookpub/"
+      },
+      "sources": [
+        "https://smallbooks.com.tw/聯絡/",
+        "https://twcp.moc.gov.tw/prec-u/project/content/280c92cd442c4073a75104e60c893788",
+        "https://smallbooks.com.tw/",
+        "https://www.facebook.com/smallbookpub/",
+        "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E5%B0%8F%E6%9B%B8%E6%88%BF%EF%BC%8F%E5%B0%8F%E5%AF%AB%E5%87%BA%E7%89%88%EF%BC%88%E5%B0%8F%E5%B0%8F%E5%89%B5%E6%84%8F%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%EF%BC%89&query_place_id=ChIJ2RCAT-qpQjQR-B6IhcNZt-U"
+      ],
+      "visitNote": "永和的獨立書店，以文學、人文、社會科學與藝術書籍為主，舉辦讀書會與寫作課。\n聯絡電話 02-2923-1925",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2923-1925",
+      "openingHours": {
+        "status": "verified",
+        "text": "書區每日 13:00–21:00，咖啡區每日 13:00–20:00。咖啡區週末僅對會員開放，遇活動提前一小時結束對外服務。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/smallbooks-yonghe/logo.webp?v=a58dcf2e90b5f2c4",
+        "status": "verified",
+        "source": "https://www.facebook.com/smallbookpub/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；小小書房／小寫出版  | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 960 × 720。"
+      }
+    },
+    {
+      "id": "luna-dessert-atelier",
+      "name": "Luna Dessert Atelier",
+      "address": "新北市永和區中和路519巷10號1樓",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.0031379,
+        "lng": 121.5109738
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Luna+Dessert+Atelier&query_place_id=ChIJPxnNnsupQjQRBvmMhtZRRKY",
+      "coordinateNote": "Google 地圖商家圖釘：Luna Dessert Atelier，已核對新北市永和區中和路519巷10號1樓。",
+      "social": {
+        "website": "https://myship.7-11.com.tw/general/detail/GM2512260866614",
+        "instagram": "https://www.instagram.com/luna_dessert_atelier/",
+        "threads": "https://www.threads.com/@luna_dessert_atelier"
+      },
+      "sources": [
+        "https://myship.7-11.com.tw/general/detail/GM2512260866614",
+        "https://rlaidiary.com/luna-dessert-atelier/",
+        "https://www.instagram.com/luna_dessert_atelier/",
+        "https://www.threads.com/@luna_dessert_atelier",
+        "https://www.google.com/maps/search/?api=1&query=Luna+Dessert+Atelier&query_place_id=ChIJPxnNnsupQjQRBvmMhtZRRKY"
+      ],
+      "visitNote": "使用動物福利產品製作甜點，供應布朗尼、布丁與米戚風。\n聯絡電話 02-6627-2868",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-6627-2868",
+      "openingHours": {
+        "status": "verified",
+        "text": "12:00–21:00"
+      },
+      "shopPhoto": {
+        "url": "./media/library/luna-dessert-atelier/logo.webp?v=8012af7f6952a4e4",
+        "status": "verified",
+        "source": "https://www.threads.com/@luna_dessert_atelier",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 luna_dessert_atelier 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "pizza-doppio-yonghe",
+      "name": "Pizza Doppio 披薩多彼歐",
+      "address": "新北市永和區中和路381號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.9999928,
+        "lng": 121.5084732
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Pizza+Doppio%E6%8A%AB%E8%96%A9%E5%A4%9A%E5%BD%BC%E6%AD%90&query_place_id=ChIJ6zkA0t6pQjQRwapi-SDrLeM",
+      "coordinateNote": "Google 地圖商家圖釘：Pizza Doppio披薩多彼歐，已核對新北市永和區中和路381號。",
+      "social": {
+        "facebook": "https://www.facebook.com/PizzaDoppio/",
+        "website": "https://pizzadoppio.oddle.me/"
+      },
+      "sources": [
+        "https://www.104.com.tw/company/1a2x6bjy4p",
+        "https://www.lovefood.cc/2021/05/pizza-doppio.html",
+        "https://pizzadoppio.oddle.me/zh_TW/stores",
+        "https://www.facebook.com/PizzaDoppio/",
+        "https://pizzadoppio.oddle.me/",
+        "https://www.google.com/maps/search/?api=1&query=Pizza+Doppio%E6%8A%AB%E8%96%A9%E5%A4%9A%E5%BD%BC%E6%AD%90&query_place_id=ChIJ6zkA0t6pQjQRwapi-SDrLeM"
+      ],
+      "visitNote": "供應手工薄脆披薩，口味包含手撕豬肉、費城牛肉與美式臘腸。\n聯絡電話 02-8660-6095",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-8660-6095",
+      "openingHours": {
+        "status": "reference",
+        "text": "週一 11:30–21:30\n週二 公休\n週三至週日 11:30–21:30",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/pizza-doppio-yonghe/logo.webp?v=8ab97824c6ee0b5a",
+        "status": "verified",
+        "source": "https://www.facebook.com/PizzaDoppio/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Pizza Doppio披薩多彼歐 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 467 × 467。"
+      }
+    },
+    {
+      "id": "k-coffee-yonghe",
+      "name": "K珈琲小売所",
+      "address": "新北市永和區中正路368巷5號1樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0008787,
+        "lng": 121.5180485
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=K%E7%8F%88%E7%90%B2%E5%B0%8F%E5%A3%B2%E6%89%80&query_place_id=ChIJ3ZVjz5ypQjQR1Aar6O3WxfU",
+      "coordinateNote": "Google 地圖商家圖釘：K珈琲小売所，已核對新北市永和區中正路368巷5號1樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100067358894599"
+      },
+      "sources": [
+        "https://shinblog.com.tw/k-cafe/",
+        "https://gothe.tw/?p=114504",
+        "https://www.facebook.com/profile.php?id=100067358894599",
+        "https://www.google.com/maps/search/?api=1&query=K%E7%8F%88%E7%90%B2%E5%B0%8F%E5%A3%B2%E6%89%80&query_place_id=ChIJ3ZVjz5ypQjQR1Aar6O3WxfU"
+      ],
+      "visitNote": "供應手沖單品、義式咖啡和手工甜點，也販售咖啡熟豆與耳掛包。\n聯絡電話 0926-697-229",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0926-697-229",
+      "openingHours": {
+        "status": "verified",
+        "text": "11:00–19:30，最後出杯 19:15。每月公休日由店家另行公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/k-coffee-yonghe/logo.webp?v=0df4a94d6eac7bb8",
+        "status": "verified",
+        "source": "https://www.facebook.com/profile.php?id=100067358894599",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；K珈琲小売所 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 713 × 720。"
+      }
+    },
+    {
+      "id": "doumo-yonghe",
+      "name": "謝謝 DOUMO",
+      "address": "新北市永和區水源街25號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0044518,
+        "lng": 121.5112049
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%AC%9D%E8%AC%9D+DOUMO&query_place_id=ChIJU1Wl_9ypQjQRUJw6umgSs04",
+      "coordinateNote": "Google 地圖商家圖釘：謝謝 DOUMO，已核對新北市永和區水源街25號。",
+      "social": {
+        "facebook": "https://www.facebook.com/DOUMO.TW/"
+      },
+      "sources": [
+        "https://supertaste.tvbs.com.tw/infocard/16879",
+        "https://www.nshstu.org.tw/commodity/product/309",
+        "https://www.facebook.com/DOUMO.TW/",
+        "https://www.google.com/maps/search/?api=1&query=%E8%AC%9D%E8%AC%9D+DOUMO&query_place_id=ChIJU1Wl_9ypQjQRUJw6umgSs04"
+      ],
+      "visitNote": "永安市場站附近的早午餐店，供應雲朵蛋吐司與輕食。\n聯絡電話 02-2926-5505",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2926-5505",
+      "openingHours": {
+        "status": "verified",
+        "text": "10:00–18:00，週四公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/doumo-yonghe/logo.webp?v=aa1e32f41e96bd9f",
+        "status": "verified",
+        "source": "https://www.facebook.com/DOUMO.TW/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；謝謝 DOUMO | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "green-bookstore-yonghe",
+      "name": "綠書店",
+      "address": "新北市永和區中正路151巷8弄18號1樓",
+      "category": "書店",
+      "latlng": {
+        "lat": 24.9991785,
+        "lng": 121.5165307
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E6%9B%B8%E5%BA%97&query_place_id=ChIJ40bd5-CpQjQRxMNO7-yQKUw",
+      "coordinateNote": "Google 地圖商家圖釘：綠書店，已核對新北市永和區中正路151巷8弄18號1樓。",
+      "social": {
+        "instagram": "https://www.instagram.com/green_bookstore/",
+        "facebook": "https://www.facebook.com/greenbookstore/",
+        "threads": "https://www.threads.com/@green_bookstore"
+      },
+      "sources": [
+        "https://newtaipei.travel/zh-tw/shop/detail/212795",
+        "https://twcp.moc.gov.tw/prec-u/project/content/17d0b5cfe2e7479287820d5d849fdb96",
+        "https://futurenowbookstoreproject.wordpress.com/2026/03/21/ming-yi-20plus2bookstores/",
+        "https://page.line.me/qcq3087m",
+        "https://www.instagram.com/green_bookstore/",
+        "https://www.facebook.com/greenbookstore/",
+        "https://www.threads.com/@green_bookstore",
+        "https://www.google.com/maps/search/?api=1&query=%E7%B6%A0%E6%9B%B8%E5%BA%97&query_place_id=ChIJ40bd5-CpQjQRxMNO7-yQKUw"
+      ],
+      "visitNote": "以繪本、科普、文學和二手書為選書，結合環境教育與在地河川走讀。\n聯絡電話 02-8942-2896",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-8942-2896",
+      "openingHours": {
+        "status": "verified",
+        "text": "週三至週日 13:00–20:00，週一、週二公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/green-bookstore-yonghe/logo.webp?v=77cc86ccb22ecb3f",
+        "status": "verified",
+        "source": "https://www.threads.com/@green_bookstore",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 green_bookstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "kojima-shokudo-yonghe",
+      "name": "小島食堂",
+      "address": "新北市永和區豫溪街54號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0097114,
+        "lng": 121.5166433
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Kojima+Shokudo&query_place_id=ChIJt2F7MMCpQjQR21HEqdwP93k",
+      "coordinateNote": "Google 地圖商家圖釘：Kojima Shokudo，已核對新北市永和區豫溪街54號。",
+      "social": {
+        "instagram": "https://www.instagram.com/kojima.one/",
+        "facebook": "https://www.facebook.com/kojimaTW/"
+      },
+      "sources": [
+        "https://kuni.tw/2022/10/28/KUNI%E6%97%A5%E8%AA%8C-%E5%B0%8F%E5%B3%B6%E9%A3%9F%E5%A0%82-%E5%B9%B3%E5%83%B9%E6%97%A5%E5%BC%8F%E6%96%99%E4%BA%AD%E7%A7%81%E6%88%BF%E6%84%9B%E5%BA%97-9567087440/",
+        "https://uptogo.com.tw/美食/日式料理/小島食堂/",
+        "https://www.facebook.com/kojimaTW/",
+        "https://www.instagram.com/kojima.one/",
+        "https://www.google.com/maps/search/?api=1&query=Kojima+Shokudo&query_place_id=ChIJt2F7MMCpQjQR21HEqdwP93k"
+      ],
+      "visitNote": "供應生魚片與日式海鮮料理。\n聯絡電話 0958-524-819",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0958-524-819",
+      "openingHours": {
+        "status": "reference",
+        "text": "週一至週五 17:00–21:00\n週六 公休\n週日 11:30–14:00、17:00–21:00",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      }
+    },
+    {
+      "id": "hai-yun-tea-yonghe",
+      "name": "海運茶坊",
+      "address": "新北市永和區中興街93號1樓",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.0120535,
+        "lng": 121.5177056
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%81%8B%E8%8C%B6%E5%9D%8A%28HAI+YUN+TEA+TENDER%29%EF%BD%9C%E6%B0%B8%E5%92%8C%E6%9C%80%E6%8E%A8%E8%96%A6%E6%89%8B%E6%90%96%E9%A3%B2%EF%BD%9C%E9%A3%B2%E6%96%99%EF%BD%9C%E9%A3%B2%E6%96%99%E5%BA%97%EF%BD%9C%E6%B3%A1%E6%B2%AB%E7%B4%85%E8%8C%B6%E5%BA%97%EF%BD%9C%E6%89%8B%E5%B7%A5%E7%82%92%E7%B3%96%EF%BD%9C%E5%8F%B0%E7%81%A3%E8%8C%B6%E8%91%89%EF%BD%9C%E6%84%9B%E6%83%A0%E6%B5%A6%E9%81%8E%E6%BF%BE%E6%B0%B4+%EF%BD%9C%E7%8F%8D%E7%8F%A0%E5%A5%B6%E8%8C%B6+%EF%BD%9C%E8%83%9A%E8%8A%BD%E5%A5%B6%E8%8C%B6+%EF%BD%9C+%E7%84%A1%E7%B3%96%E8%8C%B6%EF%BD%9C%E6%B0%B8%E5%92%8C%E5%8D%80+%EF%BD%9C%E9%A0%82%E6%BA%AA%E7%AB%99+%EF%BD%9C%E9%A3%B2%E6%96%99%E5%A4%96%E9%80%81%EF%BD%9C%E5%86%B0%E5%A1%8A%E6%9D%AF%EF%BD%9C%E5%86%B0%E5%A1%8A%E8%A3%9C%E7%B5%A6&query_place_id=ChIJlV6DIEOpQjQR1oGTyerAiIw",
+      "coordinateNote": "Google 地圖商家圖釘：海運茶坊(HAI YUN TEA TENDER)｜永和最推薦手搖飲｜飲料｜飲料店｜泡沫紅茶店｜手工炒糖｜台灣茶葉｜愛惠浦過濾水 ｜珍珠奶茶 ｜胚芽奶茶 ｜ 無糖茶｜永和區 ｜頂溪站 ｜飲料外送｜冰塊杯｜冰塊補給，已核對新北市永和區中興街93號1樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/101575608179543/",
+        "instagram": "https://www.instagram.com/haiyun_teatender/"
+      },
+      "sources": [
+        "https://kirbyhsiao.pixnet.net/blog/posts/15331021099",
+        "https://food.timetables.tw/restaurant/ChIJlV6DIEOpQjQR1oGTyerAiIw/",
+        "https://www.instagram.com/haiyun_teatender/",
+        "https://www.facebook.com/101575608179543/",
+        "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%81%8B%E8%8C%B6%E5%9D%8A%28HAI+YUN+TEA+TENDER%29%EF%BD%9C%E6%B0%B8%E5%92%8C%E6%9C%80%E6%8E%A8%E8%96%A6%E6%89%8B%E6%90%96%E9%A3%B2%EF%BD%9C%E9%A3%B2%E6%96%99%EF%BD%9C%E9%A3%B2%E6%96%99%E5%BA%97%EF%BD%9C%E6%B3%A1%E6%B2%AB%E7%B4%85%E8%8C%B6%E5%BA%97%EF%BD%9C%E6%89%8B%E5%B7%A5%E7%82%92%E7%B3%96%EF%BD%9C%E5%8F%B0%E7%81%A3%E8%8C%B6%E8%91%89%EF%BD%9C%E6%84%9B%E6%83%A0%E6%B5%A6%E9%81%8E%E6%BF%BE%E6%B0%B4+%EF%BD%9C%E7%8F%8D%E7%8F%A0%E5%A5%B6%E8%8C%B6+%EF%BD%9C%E8%83%9A%E8%8A%BD%E5%A5%B6%E8%8C%B6+%EF%BD%9C+%E7%84%A1%E7%B3%96%E8%8C%B6%EF%BD%9C%E6%B0%B8%E5%92%8C%E5%8D%80+%EF%BD%9C%E9%A0%82%E6%BA%AA%E7%AB%99+%EF%BD%9C%E9%A3%B2%E6%96%99%E5%A4%96%E9%80%81%EF%BD%9C%E5%86%B0%E5%A1%8A%E6%9D%AF%EF%BD%9C%E5%86%B0%E5%A1%8A%E8%A3%9C%E7%B5%A6&query_place_id=ChIJlV6DIEOpQjQR1oGTyerAiIw"
+      ],
+      "visitNote": "選用台灣茶葉，店內自行炒糖與烘炒胚芽，供應茶飲、胚芽奶茶。\n聯絡電話 02-2231-8889",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2231-8889",
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 09:00–21:00，週日 09:00–17:00。"
+      }
+    },
+    {
+      "id": "laisang-mianxian-zhonghe",
+      "name": "賴桑透抽蚵仔麵線中和店",
+      "address": "新北市中和區中山路二段306號1樓",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0025119,
+        "lng": 121.495826
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%B3%B4%E6%A1%91%E9%80%8F%E6%8A%BD%E8%9A%B5%E4%BB%94%E9%BA%B5%E7%B7%9A+%E4%B8%AD%E5%92%8C%E5%BA%97&query_place_id=ChIJrSK8H7apQjQRxJsvk8vUbhI",
+      "coordinateNote": "Google 地圖商家圖釘：賴桑透抽蚵仔麵線 中和店，已核對新北市中和區中山路二段306號1樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/laisang2.zh/",
+        "instagram": "https://www.instagram.com/laisangtzan93/",
+        "threads": "https://www.threads.com/@laisangtzan93"
+      },
+      "sources": [
+        "https://tenjo.tw/laisang-zhonghe/",
+        "https://paulyear.com/laisangtzan93/",
+        "https://www.threads.com/@laisangtzan93",
+        "https://www.facebook.com/laisang2.zh/",
+        "https://www.instagram.com/laisangtzan93/",
+        "https://www.google.com/maps/search/?api=1&query=%E8%B3%B4%E6%A1%91%E9%80%8F%E6%8A%BD%E8%9A%B5%E4%BB%94%E9%BA%B5%E7%B7%9A+%E4%B8%AD%E5%92%8C%E5%BA%97&query_place_id=ChIJrSK8H7apQjQRxJsvk8vUbhI"
+      ],
+      "visitNote": "中和站旁的麵線店，供應透抽蚵仔麵線、涼麵與炸物。\n聯絡電話 0987-979-630",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0987-979-630",
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 11:00–20:00，週日公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/laisang-mianxian-zhonghe/logo.webp?v=34ace1e8a5402ccd",
+        "status": "verified",
+        "source": "https://www.threads.com/@laisangtzan93",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 laisangtzan93 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "yu-jyan-interior",
+      "name": "聿建室內裝修",
+      "address": "新北市中和區景德街58號",
+      "category": "其它",
+      "latlng": {
+        "lat": 24.9915868,
+        "lng": 121.5173417
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%81%BF%E5%BB%BA%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE&query_place_id=ChIJdQZzpgsCaDQRrRW5sq6kTkw",
+      "coordinateNote": "Google 地圖商家圖釘：聿建室內裝修，已核對新北市中和區景德街58號。",
+      "social": {
+        "website": "http://www.yu-jyan.com/",
+        "facebook": "https://www.facebook.com/ujid123/"
+      },
+      "sources": [
+        "http://www.yu-jyan.com/",
+        "http://www.yu-jyan.com/paper/inquiry_index.php?title_id=7115",
+        "https://www.facebook.com/ujid123/",
+        "https://www.google.com/maps/search/?api=1&query=%E8%81%BF%E5%BB%BA%E5%AE%A4%E5%85%A7%E8%A3%9D%E4%BF%AE&query_place_id=ChIJdQZzpgsCaDQRrRW5sq6kTkw"
+      ],
+      "visitNote": "提供室內設計、裝修與系統家具規劃，可線上估價或來電洽詢。 官網位址為 www.yu-jyan.com。\n聯絡電話 02-8941-8193",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-8941-8193",
+      "openingHours": {
+        "status": "reference",
+        "text": "週一至週六 08:00–18:00\n週日 公休",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      }
+    },
+    {
+      "id": "aops-studio-zhonghe",
+      "name": "AOPS STUDIO",
+      "address": "新北市中和區連城路327號",
+      "category": "其它",
+      "latlng": {
+        "lat": 24.9960556,
+        "lng": 121.4887629
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=AOPS+STUDIO+%E3%80%90%E4%B8%AD%E5%92%8CK+pop%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E7%8F%AD%E5%88%B6%E8%88%9E%E8%B9%88%E6%95%99%E5%AD%B8%EF%BD%9C%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%E7%A7%9F%E5%80%9F%EF%BD%9C%E5%B0%88%E6%A5%AD%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%EF%BD%9C%E9%9B%B6%E5%9F%BA%E7%A4%8E%E8%88%9E%E8%B9%88%E6%95%99%E5%AD%B8%EF%BD%9C%E5%84%AA%E8%B3%AA%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4&query_place_id=ChIJERZ_L58DaDQRGhVKNYyF3XY",
+      "coordinateNote": "Google 地圖商家圖釘：AOPS STUDIO 【中和K pop舞蹈教室】小班制舞蹈教學｜舞蹈教室租借｜專業舞蹈教室｜零基礎舞蹈教學｜優質舞蹈教室，已核對新北市中和區連城路327號。",
+      "social": {
+        "website": "https://linktr.ee/aopsstudio",
+        "facebook": "https://www.facebook.com/aops.studio/",
+        "threads": "https://www.threads.com/@aops_studio",
+        "instagram": "https://www.instagram.com/aops_studio/"
+      },
+      "sources": [
+        "https://linktr.ee/aopsstudio",
+        "https://dont-be-late.com/merchant/c32ce93b-653a-44b2-85db-7f0a5e05c23c?tab=venues",
+        "https://www.facebook.com/aops.studio/",
+        "https://www.threads.com/@aops_studio",
+        "https://www.instagram.com/aops_studio/",
+        "https://www.google.com/maps/search/?api=1&query=AOPS+STUDIO+%E3%80%90%E4%B8%AD%E5%92%8CK+pop%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%E3%80%91%E5%B0%8F%E7%8F%AD%E5%88%B6%E8%88%9E%E8%B9%88%E6%95%99%E5%AD%B8%EF%BD%9C%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%E7%A7%9F%E5%80%9F%EF%BD%9C%E5%B0%88%E6%A5%AD%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4%EF%BD%9C%E9%9B%B6%E5%9F%BA%E7%A4%8E%E8%88%9E%E8%B9%88%E6%95%99%E5%AD%B8%EF%BD%9C%E5%84%AA%E8%B3%AA%E8%88%9E%E8%B9%88%E6%95%99%E5%AE%A4&query_place_id=ChIJERZ_L58DaDQRGhVKNYyF3XY"
+      ],
+      "visitNote": "舞蹈教室，提供舞蹈、空中瑜伽等課程與場地租借，可線上預約。\n聯絡電話 0909-311-959",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0909-311-959",
+      "openingHours": {
+        "status": "appointment",
+        "text": "課程與場地租借可透過教室的官方頁面預約。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/aops-studio-zhonghe/logo.webp?v=d89482f150901146",
+        "status": "verified",
+        "source": "https://www.threads.com/@aops_studio",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 aops_studio 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "elrey-star-baseball",
+      "name": "星野球棒壘用品",
+      "address": "新北市中和區安和路85號",
+      "category": "運動用品",
+      "latlng": {
+        "lat": 24.9951894,
+        "lng": 121.5077112
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E9%87%8E%E7%90%83%E6%A3%92%E5%A3%98%E7%94%A8%E5%93%81&query_place_id=ChIJ4YFgZXYCaDQRDDlt1Yer5Sc",
+      "coordinateNote": "Google 地圖商家圖釘：星野球棒壘用品，已核對新北市中和區安和路85號。",
+      "social": {
+        "facebook": "https://www.facebook.com/elreystar/"
+      },
+      "sources": [
+        "https://www.starlike.com.tw/blog/portfolio/wilson-baseball/",
+        "https://0229446559.tw66.com.tw/web/ContactUs",
+        "https://www.facebook.com/elreystar/",
+        "https://www.google.com/maps/search/?api=1&query=%E6%98%9F%E9%87%8E%E7%90%83%E6%A3%92%E5%A3%98%E7%94%A8%E5%93%81&query_place_id=ChIJ4YFgZXYCaDQRDDlt1Yer5Sc"
+      ],
+      "visitNote": "棒球與壘球用品店，供應球棒、手套與球衣等裝備。\n聯絡電話 02-2944-6559",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2944-6559",
+      "openingHours": {
+        "status": "reference",
+        "text": "週一至週六 13:00–22:00\n週日 公休",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/elrey-star-baseball/logo.webp?v=17cc09d5d8d57ccc",
+        "status": "verified",
+        "source": "https://www.facebook.com/elreystar/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；星野球棒壘用品 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 800 × 600。"
+      }
+    },
+    {
+      "id": "buji-mianxian-yonghe",
+      "name": "卜記麵線",
+      "address": "新北市永和區永貞路389巷1號",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.008551,
+        "lng": 121.507882
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9C%E8%A8%98%E9%BA%B5%E7%B7%9A&query_place_id=ChIJXU1ypcSpQjQRpb9LfQEbufI",
+      "coordinateNote": "Google 地圖商家圖釘：卜記麵線，已核對新北市永和區永貞路389巷1號。",
+      "social": {
+        "facebook": "https://www.facebook.com/people/卜記麵線/100063964753668/",
+        "website": "https://cuicuida.1shop-app.com/no1"
+      },
+      "sources": [
+        "https://mibaoma.tw/bu-ji-mian-xian/",
+        "https://cuicuida.1shop-app.com/no1",
+        "https://www.facebook.com/people/卜記麵線/100063964753668/",
+        "https://www.foodbevg.com/TW/Yonghe/406101782744328/卜記麵線",
+        "https://www.google.com/maps/search/?api=1&query=%E5%8D%9C%E8%A8%98%E9%BA%B5%E7%B7%9A&query_place_id=ChIJXU1ypcSpQjQRpb9LfQEbufI"
+      ],
+      "visitNote": "比漾廣場後方的巷內小吃店，供應蚵仔、大腸、綜合麵線。\n聯絡電話 02-8923-7227",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-8923-7227",
+      "openingHours": {
+        "status": "verified",
+        "text": "週二至週日 10:00–19:00，週一公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/buji-mianxian-yonghe/logo.webp?v=d32d0b6e19e74231",
+        "status": "verified",
+        "source": "https://www.facebook.com/people/卜記麵線/100063964753668/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；卜記麵線 | Yonghe ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 293 × 303。"
+      }
+    },
+    {
+      "id": "two-tigers-coffee-yonghe",
+      "name": "虎菇婆｜虎虎咖啡 自家烘焙",
+      "address": "新北市永和區竹林路39巷3-1號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0144124,
+        "lng": 121.5180933
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%99%8E%E8%8F%87%E5%A9%86%EF%BD%9C%E8%99%8E%E8%99%8E%E5%92%96%E5%95%A1+%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99&query_place_id=ChIJ2enfMN2pQjQRObJ0KkBV048",
+      "coordinateNote": "Google 地圖商家圖釘：虎菇婆｜虎虎咖啡 自家烘焙，已核對新北市永和區竹林路39巷3-1號。",
+      "social": {
+        "website": "https://2tigerscoffeeshop.cyberbiz.co/",
+        "facebook": "https://www.facebook.com/2tigers.coffee/",
+        "instagram": "https://www.instagram.com/2tigerscoffee/",
+        "threads": "https://www.threads.com/@2tigerscoffee"
+      },
+      "sources": [
+        "https://2tigerscoffeeshop.cyberbiz.co/",
+        "https://supertaste.tvbs.com.tw/infocard/25654",
+        "https://ifoodie.tw/post/68b99229927f806da320b044",
+        "https://www.threads.com/@2tigerscoffee",
+        "https://www.facebook.com/2tigers.coffee/",
+        "https://www.instagram.com/2tigerscoffee/",
+        "https://www.google.com/maps/search/?api=1&query=%E8%99%8E%E8%8F%87%E5%A9%86%EF%BD%9C%E8%99%8E%E8%99%8E%E5%92%96%E5%95%A1+%E8%87%AA%E5%AE%B6%E7%83%98%E7%84%99&query_place_id=ChIJ2enfMN2pQjQRObJ0KkBV048"
+      ],
+      "visitNote": "永和巷內的自家烘焙咖啡店，供應咖啡豆、手沖咖啡、餐點與甜點。\n聯絡電話 02-8925-1885",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-8925-1885",
+      "openingHours": {
+        "status": "verified",
+        "text": "每日 11:00–21:00，無固定公休日。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/two-tigers-coffee-yonghe/logo.webp?v=83ab8e6273e8d4cb",
+        "status": "verified",
+        "source": "https://www.threads.com/@2tigerscoffee",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 2tigerscoffee 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "menya-haru-yonghe",
+      "name": "麵屋晴る",
+      "address": "新北市永和區大新街33號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0085512,
+        "lng": 121.5153165
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B1%8B%E6%99%B4%E3%82%8B&query_place_id=ChIJSxhP6lMDaDQRODXRwSNdwDw",
+      "coordinateNote": "Google 地圖商家圖釘：麵屋晴る，已核對新北市永和區大新街33號。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100057538565448"
+      },
+      "sources": [
+        "https://gzifood.com/kobayashi-ramen/",
+        "https://ifoodie.tw/restaurant/635f7fb0cb88157d47bff725",
+        "https://www.facebook.com/profile.php?id=100057538565448",
+        "https://www.google.com/maps/search/?api=1&query=%E9%BA%B5%E5%B1%8B%E6%99%B4%E3%82%8B&query_place_id=ChIJSxhP6lMDaDQRODXRwSNdwDw"
+      ],
+      "visitNote": "原小林拉麵，供應以豬骨及蔬菜熬湯的日式拉麵。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "openingHours": {
+        "status": "verified",
+        "text": "週一公休，其他店休日見店家 Facebook 公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/menya-haru-yonghe/logo.webp?v=ef87067c09ee2d32",
+        "status": "verified",
+        "source": "https://www.facebook.com/profile.php?id=100057538565448",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；小林拉麵 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "shaozi-mianxian-no4-park",
+      "name": "杓子麵線四號公園店",
+      "address": "新北市中和區中安街16號1樓",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0032137,
+        "lng": 121.5132959
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%9D%93%E5%AD%90%E9%BA%B5%E7%B7%9A-%E5%9B%9B%E8%99%9F%E5%85%AC%E5%9C%92%E5%BA%97&query_place_id=ChIJORySVOmpQjQRZ0MiwTHzgG4",
+      "coordinateNote": "Google 地圖商家圖釘：杓子麵線-四號公園店，已核對新北市中和區中安街16號1樓。",
+      "social": {
+        "instagram": "https://www.instagram.com/shauzi_mianxian/",
+        "threads": "https://www.threads.com/@shauzi_mianxian"
+      },
+      "sources": [
+        "https://page.line.me/kuu0879e",
+        "https://javelin.tw/store/ChIJORySVOmpQjQRZ0MiwTHzgG4",
+        "https://www.dcard.tw/@patrickfood2022/post/260386438",
+        "https://www.instagram.com/shauzi_mianxian/",
+        "https://www.threads.com/@shauzi_mianxian",
+        "https://www.google.com/maps/search/?api=1&query=%E6%9D%93%E5%AD%90%E9%BA%B5%E7%B7%9A%E5%9B%9B%E8%99%9F%E5%85%AC%E5%9C%92%E5%BA%97&query_place_id=ChIJORySVOmpQjQRZ0MiwTHzgG4",
+        "https://www.google.com/maps/search/?api=1&query=%E6%9D%93%E5%AD%90%E9%BA%B5%E7%B7%9A-%E5%9B%9B%E8%99%9F%E5%85%AC%E5%9C%92%E5%BA%97&query_place_id=ChIJORySVOmpQjQRZ0MiwTHzgG4"
+      ],
+      "visitNote": "以柴魚湯底麵線搭配大腸、海鮮或炸物。\n聯絡電話 02-2926-4569",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2926-4569",
+      "openingHours": {
+        "status": "verified",
+        "text": "15:30–翌日 00:30。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/shaozi-mianxian-no4-park/logo.webp?v=e6667ce49b775434",
+        "status": "verified",
+        "source": "https://www.threads.com/@shauzi_mianxian",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 shauzi_mianxian 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "vogue-2-coffee-bistro",
+      "name": "VOGUE 2 coffee & bistro",
+      "address": "新北市永和區中山路一段26號",
+      "category": "酒吧",
+      "latlng": {
+        "lat": 25.0105744,
+        "lng": 121.5136869
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=VOGUE+2+coffee+%26+bistro&query_place_id=ChIJRzVy-MGpQjQRUpZ1FCKg8to",
+      "coordinateNote": "Google 地圖商家圖釘：VOGUE 2 coffee & bistro，已核對新北市永和區中山路一段26號。",
+      "social": {
+        "website": "https://shop.ichefpos.com/store/CYLKT9Z4/reserve",
+        "facebook": "https://www.facebook.com/Vogue2Lounge/",
+        "instagram": "https://www.instagram.com/vogue2lounge/",
+        "threads": "https://www.threads.com/@vogue2lounge"
+      },
+      "sources": [
+        "https://www.oklaocoffee.com/store/NTA/detail",
+        "https://www.openrice.com/en/newtaipei-keelung/r-vogue-2-coffee-bistro-yonghe-district-international-light-food-r537919",
+        "https://shop.ichefpos.com/store/CYLKT9Z4/reserve",
+        "https://www.facebook.com/Vogue2Lounge/",
+        "https://www.instagram.com/vogue2lounge/",
+        "https://www.threads.com/@vogue2lounge",
+        "https://www.google.com/maps/search/?api=1&query=VOGUE%202%20coffee%20%26%20bistro&query_place_id=ChIJRzVy-MGpQjQRUpZ1FCKg8to",
+        "https://www.google.com/maps/search/?api=1&query=VOGUE+2+coffee+%26+bistro&query_place_id=ChIJRzVy-MGpQjQRUpZ1FCKg8to"
+      ],
+      "visitNote": "白天供應精品咖啡，晚上有現場駐唱、調酒、披薩與義大利麵。\n聯絡電話 02-2927-7779",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2927-7779",
+      "openingHours": {
+        "status": "verified",
+        "text": "12:00–翌日 02:00，週二公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/vogue-2-coffee-bistro/logo.webp?v=c39f3dd551f34ba4",
+        "status": "verified",
+        "source": "https://www.threads.com/@vogue2lounge",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 vogue2lounge 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "latelier-m-yonghe",
+      "name": "L'Atelier M 工作室",
+      "address": "新北市永和區仁愛路32號",
+      "category": "花店",
+      "latlng": {
+        "lat": 25.0135684,
+        "lng": 121.5145242
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=L%27Atelier+M+%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%88%E5%8F%B0%E4%B8%AD%E5%BB%BA%E5%8D%97%E8%A1%8C%E7%89%B9%E7%B4%84%E5%BA%97%EF%BC%89&query_place_id=ChIJO9FDubepQjQRY5kyl0xHkSY",
+      "coordinateNote": "Google 地圖商家圖釘：L'Atelier M 工作室（台中建南行特約店），已核對新北市永和區仁愛路32號。",
+      "social": {
+        "website": "https://www.pinkoi.com/store/latelier-m",
+        "instagram": "https://www.instagram.com/latelier._m/",
+        "threads": "https://www.threads.com/@latelier._m"
+      },
+      "sources": [
+        "https://jafa-net.com/school/taiwan.html",
+        "https://www.pinkoi.com/product/TKrtXruA",
+        "https://podaily.tw/latelier-m-工作室/",
+        "https://www.pinkoi.com/store/latelier-m",
+        "https://www.instagram.com/latelier._m/",
+        "https://www.threads.com/@latelier._m",
+        "https://www.google.com/maps/search/?api=1&query=L'Atelier%20M%20%E5%B7%A5%E4%BD%9C%E5%AE%A4&query_place_id=ChIJO9FDubepQjQRY5kyl0xHkSY",
+        "https://www.google.com/maps/search/?api=1&query=L%27Atelier+M+%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%88%E5%8F%B0%E4%B8%AD%E5%BB%BA%E5%8D%97%E8%A1%8C%E7%89%B9%E7%B4%84%E5%BA%97%EF%BC%89&query_place_id=ChIJO9FDubepQjQRY5kyl0xHkSY"
+      ],
+      "visitNote": "提供擬真花藝體驗、證照課程與花藝資材，另承接商業空間花藝佈置。\n聯絡電話 0919-992-800",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0919-992-800",
+      "openingHours": {
+        "status": "appointment",
+        "text": "採預約制，課程與資材諮詢請提前半天至一天聯絡。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/latelier-m-yonghe/logo.webp?v=31c3713667c504f3",
+        "status": "verified",
+        "source": "https://www.threads.com/@latelier._m",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 latelier._m 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "yuanxin-produce-yonghe",
+      "name": "元鑫蔬果行",
+      "address": "新北市永和區民族街180號1樓",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 24.9970191,
+        "lng": 121.5183159
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E9%91%AB%E8%94%AC%E6%9E%9C%E8%A1%8C&query_place_id=ChIJeau3LeypQjQRT4mhJl3IiRY",
+      "coordinateNote": "Google 地圖商家圖釘：元鑫蔬果行，已核對新北市永和區民族街180號1樓。",
+      "social": {},
+      "sources": [
+        "https://www.1111.com.tw/corp/72564116/",
+        "https://ariastreats.pixnet.net/blog/posts/15324066862",
+        "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E9%91%AB%E8%94%AC%E6%9E%9C%E8%A1%8C&query_place_id=ChIJeau3LeypQjQRT4mhJl3IiRY"
+      ],
+      "visitNote": "位於永和民治市場，批發與零售新鮮蔬果。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "xiang-yi-shi-zhonghe",
+      "name": "享義食",
+      "address": "新北市中和區保健路41號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.9975261,
+        "lng": 121.5090719
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AB%E7%BE%A9%E9%A3%9F&query_place_id=ChIJHRhRSPupQjQRVyeariiXcsI",
+      "coordinateNote": "Google 地圖商家圖釘：享義食，已核對新北市中和區保健路41號。",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100057824372802"
+      },
+      "sources": [
+        "https://www.iampaws.com/place/GPwqSDxy4VYK",
+        "https://minitrip.tw/p/xiang-yi-shi/",
+        "https://helloiammiao.com/【新北親子餐廳】享義食｜老宅改建遊戲區｜中和/",
+        "https://www.facebook.com/profile.php?id=100057824372802",
+        "https://www.google.com/maps/search/?api=1&query=%E4%BA%AB%E7%BE%A9%E9%A3%9F&query_place_id=ChIJHRhRSPupQjQRVyeariiXcsI"
+      ],
+      "visitNote": "親子與寵物友善的義式餐廳，供應義大利麵、燉飯，設有兒童遊戲區。\n聯絡電話 02-2926-8820",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2926-8820",
+      "openingHours": {
+        "status": "verified",
+        "text": "週二至週日 11:00–21:00，週一公休。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/xiang-yi-shi-zhonghe/logo.webp?v=5670b63ce9677152",
+        "status": "verified",
+        "source": "https://www.facebook.com/profile.php?id=100057824372802",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；享義食 親子.寵物友善餐廳 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "barry-snack-store",
+      "name": "貝瑞點心商店",
+      "address": "新北市中和區中和路262巷22號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 24.9992363,
+        "lng": 121.5096538
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%B2%9D%E7%91%9E%E9%BB%9E%E5%BF%83%E5%95%86%E5%BA%97&query_place_id=ChIJ_dTnhPypQjQRa1Gcuhgzq9Y",
+      "coordinateNote": "Google 地圖商家圖釘：貝瑞點心商店，已核對新北市中和區中和路262巷22號。",
+      "social": {
+        "instagram": "https://www.instagram.com/barrysnackstore/",
+        "threads": "https://www.threads.com/@barrysnackstore",
+        "facebook": "https://www.facebook.com/people/BARRY-SNACK-STORE/61561850753210/"
+      },
+      "sources": [
+        "https://www.naeftaiwan.com/zh-hant/blog/posts/building-block-player-interview-bss",
+        "https://www.foodbevg.com/TW/Zhonghe-District/312611541944543/BARRY-SNACK-STORE",
+        "https://www.instagram.com/barrysnackstore/",
+        "https://www.threads.com/@barrysnackstore",
+        "https://www.facebook.com/people/BARRY-SNACK-STORE/61561850753210/",
+        "https://www.google.com/maps/search/?api=1&query=%E8%B2%9D%E7%91%9E%E9%BB%9E%E5%BF%83%E5%95%86%E5%BA%97&query_place_id=ChIJ_dTnhPypQjQRa1Gcuhgzq9Y"
+      ],
+      "visitNote": "在永安市場站附近的巷弄裡，供應咖啡與自製甜點。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "openingHours": {
+        "status": "verified",
+        "text": "週六至週三 12:00–19:00，店休日依店家當月公告。"
+      },
+      "shopPhoto": {
+        "url": "./media/library/barry-snack-store/logo.webp?v=06ee8665cf1b5498",
+        "status": "verified",
+        "source": "https://www.threads.com/@barrysnackstore",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 barrysnackstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "qizhu-winter-melon-tea",
+      "name": "七築冬瓜茶飲專賣店",
+      "address": "新北市永和區中興街21號1樓",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 25.0119544,
+        "lng": 121.5160194
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E7%AF%89%E5%86%AC%E7%93%9C%E8%8C%B6%E9%A3%B2%E5%B0%88%E8%B3%A3%E5%BA%97&query_place_id=ChIJT3URUC-pQjQRIJpmffMwkjg",
+      "coordinateNote": "Google 地圖商家圖釘：七築冬瓜茶飲專賣店，已核對新北市永和區中興街21號1樓。",
+      "social": {
+        "website": "https://lin.ee/Yv8PI3h"
+      },
+      "sources": [
+        "https://findbiz.nat.gov.tw/fts/business/91418194/53100000000021017474",
+        "https://www.niusnews.com/milktea2022/brand/311",
+        "https://lin.ee/Yv8PI3h",
+        "https://www.google.com/maps/search/?api=1&query=%E4%B8%83%E7%AF%89%E5%86%AC%E7%93%9C%E8%8C%B6%E9%A3%B2%E5%B0%88%E8%B3%A3%E5%BA%97&query_place_id=ChIJT3URUC-pQjQRIJpmffMwkjg"
+      ],
+      "visitNote": "以手工熬煮的冬瓜茶為主，另有搭配洛神與仙楂的茶飲。\n聯絡電話 02-2929-0160",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2929-0160",
+      "openingHours": {
+        "status": "reference",
+        "text": "週一至週日 11:00–21:30",
+        "note": "依店家地圖資訊，臨時異動請見店家公告。"
+      }
+    },
+    {
+      "id": "weizhenxiang-pork-floss",
+      "name": "味珍香肉鬆專賣店",
+      "address": "新北市中和區保健路10巷1弄1號1樓",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 24.9979202,
+        "lng": 121.5080221
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E7%8F%8D%E9%A6%99%E8%82%89%E9%AC%86%E5%B0%88%E8%B3%A3%E5%BA%97&query_place_id=ChIJ6_3xsdipQjQRUdLHF_XNib8",
+      "coordinateNote": "Google 地圖商家圖釘：味珍香肉鬆專賣店，已核對新北市中和區保健路10巷1弄1號1樓。",
+      "social": {
+        "website": "https://myship.7-11.com.tw/general/detail/GM2201081767033",
+        "facebook": "https://www.facebook.com/yummyporkfloss/"
+      },
+      "sources": [
+        "https://myship.7-11.com.tw/general/detail/GM2201081767033",
+        "https://www.findcompany.com.tw/%E5%91%B3%E7%8F%8D%E9%A6%99%E8%82%89%E8%84%AF%E8%A1%8C",
+        "https://www.facebook.com/yummyporkfloss/",
+        "https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E7%8F%8D%E9%A6%99%E8%82%89%E9%AC%86%E5%B0%88%E8%B3%A3%E5%BA%97&query_place_id=ChIJ6_3xsdipQjQRUdLHF_XNib8"
+      ],
+      "visitNote": "位於中和華泰市場，販售肉鬆、肉乾等肉製品，也接受禮盒訂購。\n聯絡電話 02-2946-0724",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "02-2946-0724",
+      "shopPhoto": {
+        "url": "./media/library/weizhenxiang-pork-floss/logo.webp?v=cd31370d589709ec",
+        "status": "verified",
+        "source": "https://www.facebook.com/yummyporkfloss/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；味珍香肉鬆專賣店 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
     }
   ]
 }
