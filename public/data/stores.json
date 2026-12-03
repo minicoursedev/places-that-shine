@@ -14608,6 +14608,34 @@
         "note": "官方帳號 hefengcafe 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-04"
       }
+    },
+    {
+      "id": "raynina-florist",
+      "name": "RayNina Florist 睿寧國際花苑",
+      "address": "台北市南港區富康街42號",
+      "phone": "02-2783-0218",
+      "category": "花店",
+      "social": {
+        "threads": "https://www.threads.com/@raynina.florist"
+      },
+      "visitNote": "預約制，可接急單。服務範圍：全台灣。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/raynina-florist/logo.webp?v=48fa9faf7525592d",
+        "source": "https://www.threads.com/@raynina.florist",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 raynina.florist 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "latlng": {
+        "lat": 25.053491233918,
+        "lng": 121.61713311004
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%AF%8C%E5%BA%B7%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市南港區新富里3鄰富康街42號"
     }
   ]
 }
