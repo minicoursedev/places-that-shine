@@ -14579,6 +14579,35 @@
         "note": "官方帳號 guo.homebake 的 hd_profile_pic_versions",
         "url": "./media/library/guo-homebake/logo.webp?v=115ab6ad9394b9b6"
       }
+    },
+    {
+      "id": "hefengcafe",
+      "name": "禾豐珈琲•本味熬製所",
+      "address": "新北市新莊區中正路347巷33號",
+      "category": "咖啡廳",
+      "phone": "02-2208-1163",
+      "latlng": {
+        "lat": 25.0339921,
+        "lng": 121.4472753
+      },
+      "coordinateSource": "https://ifoodie.tw/restaurant/5d5bd5aa2261392d7121d4b4-%E7%A6%BE%E8%B1%90%E7%8F%88%E7%90%B2-%E6%9C%AC%E5%91%B3%E7%86%AC%E8%A3%BD%E6%89%80",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "facebook": "https://www.facebook.com/413342119173382",
+        "instagram": "https://www.instagram.com/hefengcafe/",
+        "threads": "https://www.threads.com/@hefengcafe"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/hefengcafe/logo.webp?v=dacaf1b23b141fa6",
+        "source": "https://www.threads.com/@hefengcafe",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 hefengcafe 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      }
     }
   ]
 }
