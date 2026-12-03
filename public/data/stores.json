@@ -14404,6 +14404,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10002-%E5%A5%87%E5%B3%B0%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：宜蘭縣礁溪鄉大忠村14鄰奇峰街4號"
+    },
+    {
+      "id": "yuan-art-space",
+      "name": "Yuan Art & Space | 沅藝術空間",
+      "address": "新竹市北區世界街148號3樓",
+      "category": "其它",
+      "serviceType": "場地租借",
+      "email": "wendy31303@gmail.com",
+      "social": {
+        "website": "https://www.yuans-art-studio.com/",
+        "threads": "https://www.threads.com/@yuan_art_space"
+      },
+      "visitNote": "跌跌撞撞的初級大人🥲\n努力畫圖、場地租借",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/yuan-art-space/logo.webp?v=9cde611a766faf05",
+        "source": "https://www.threads.com/@yuan_art_space",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 yuan_art_space 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.807282631895,
+        "lng": 120.96693557591
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10018-%E4%B8%96%E7%95%8C%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新竹市北區大同里7鄰世界街148號"
     }
   ]
 }
