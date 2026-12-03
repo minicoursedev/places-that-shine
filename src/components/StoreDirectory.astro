@@ -10,6 +10,7 @@ interface Props { category?: string; event?: StoreEvent }
 const { category, event } = Astro.props;
 const title = event?.name || category || '發光的店家';
 const description = '發光的店家整理台灣各地的小店與生活服務，可搜尋店家並查看到訪資訊與地圖位置。';
+const isWalk = event?.itineraryFormat === 'walk-records';
 const compactControls = event?.compactControls === true;
 const hasIntroduction = event && (event.organizerUrl || event.introduction || event.sourceUrl || event.itinerary?.length);
 const hasGroups = event && event.groups.length > 1;
@@ -34,7 +35,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     {event && !compactControls && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
     {hasIntroduction && (
       <details id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
-        <summary>活動資訊</summary>
+        <summary>{isWalk ? '活動詳細' : '活動資訊'}</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
         {event.introduction && (
           <p class="store-event-description">{Array.isArray(event.introduction)
@@ -43,7 +44,17 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
               ))
             : event.introduction}</p>
         )}
-        {event.itinerary?.length && (
+        {isWalk && event.sourceUrl && <p><a href={event.sourceUrl} target="_blank" rel="noopener noreferrer">原文連結</a> · Threads</p>}
+        {isWalk && event.itinerary?.length ? (
+          <ol class="walk-stops" aria-label="原文散步紀錄">
+            {event.itinerary.map(({ item, description, storeId }) => (
+              <li>
+                {storeId ? <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId}>{item}</a> : item}
+                <p>{description}</p>
+              </li>
+            ))}
+          </ol>
+        ) : event.itinerary?.length && (
           <table class="store-event-itinerary" aria-label="行程">
             <thead>
               <tr>
@@ -74,7 +85,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
             </tbody>
           </table>
         )}
-        {event.sourceUrl && <p><a href={event.sourceUrl}>活動原文</a></p>}
+        {!isWalk && event.sourceUrl && <p><a href={event.sourceUrl}>活動原文</a></p>}
       </details>
     )}
     {(hasGroups || showIntroductionToggle) && (
@@ -231,6 +242,10 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
   }
 
   .store-event-intro.has-itinerary { max-height: min(42dvh, 24rem); }
+  .walk-stops { padding-inline-start: 2rem; margin: .5rem 0; }
+  .walk-stops li { padding: .55rem .25rem .55rem .1rem; border-top: 1px solid var(--line); }
+  .walk-stops li::marker, .walk-stops .store-itinerary-item { font-weight: 700; }
+  .walk-stops li p { line-height: 1.65; white-space: pre-line; }
   .store-event-itinerary {
     width: 100%;
     table-layout: fixed;

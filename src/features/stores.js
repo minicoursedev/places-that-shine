@@ -287,9 +287,9 @@ function loadAsset(tag, url) {
   });
 }
 
-function createStorePin(L, shop, largeServiceMarkers) {
+function createStorePin(L, shop, largeServiceMarkers, stopNumber) {
   const artwork = shop.mapMarker;
-  const photo = largeServiceMarkers ? localPhotoUrl(artwork?.image) : null;
+  const photo = largeServiceMarkers && !stopNumber ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
   const badgeClass = photo ? (isArtwork ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
@@ -314,7 +314,18 @@ function createStorePin(L, shop, largeServiceMarkers) {
       badge.append(role);
     }
   } else {
-    badge.append(storeCategoryIcon(shop.category, shop.verification));
+    const pin = storeCategoryIcon(shop.category, shop.verification);
+    if (stopNumber) {
+      const number = document.createElementNS(pin.namespaceURI, 'text');
+      number.setAttribute('x', '17');
+      number.setAttribute('y', '24');
+      number.setAttribute('text-anchor', 'middle');
+      number.setAttribute('font-size', '20');
+      number.setAttribute('font-weight', '700');
+      number.textContent = String(stopNumber);
+      pin.querySelector('.store-category-symbol').replaceWith(number);
+    }
+    badge.append(pin);
   }
   return {
     badge,
@@ -500,7 +511,7 @@ function createMapLandmarkPicker(directory, areas, onChoose) {
   return trigger;
 }
 
-async function createStoreMap(container, layout, message, sortCenterButton, sheet, mobile, onSelectMobileStore, event) {
+async function createStoreMap(container, layout, message, sortCenterButton, sheet, mobile, onSelectMobileStore, event, walkStops) {
   const [{ default: L }] = await Promise.all([
     import('leaflet'),
     loadAsset('link', '/vendor/leaflet/leaflet.css?v=20261123-webp'),
@@ -760,12 +771,14 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       for (const shop of stores) {
         const position = storeCoordinates(shop);
         if (!position) continue;
-        const { badge, icon } = createStorePin(L, shop, category === '洋流服務站');
-        const marker = L.marker(position, { title: shop.name, alt: shop.name, icon, storeId: shop.id });
+        const stopNumber = walkStops?.get(shop.id)?.number;
+        const label = stopNumber ? `第 ${stopNumber} 站・${shop.name}` : shop.name;
+        const { badge, icon } = createStorePin(L, shop, category === '洋流服務站', stopNumber);
+        const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id });
         if (shop.id === focusId) center = marker.getLatLng();
         marker.on('add', () => {
           const button = marker.getElement();
-          button.setAttribute('aria-label', shop.name);
+          button.setAttribute('aria-label', label);
           button.onkeydown = event => {
             if (event.key !== 'Enter' && event.key !== ' ') return;
             event.preventDefault();
@@ -839,8 +852,22 @@ export async function mountStores(root) {
   }
   let pendingStoreId = linkedStoreId();
 
+  function addWalkRecord(card, shop, open) {
+    const stop = walkStops?.get(shop.id);
+    if (stop) {
+      const record = element('details', 'store-details');
+      record.open = open;
+      record.append(
+        element('summary', '', `第 ${stop.number} 站・散步紀錄`),
+        element('blockquote', 'store-visit-excerpt', stop.description),
+      );
+      card.querySelector('.store-summary').after(record);
+    }
+    return card;
+  }
+
   function renderStoreDetails(shop) {
-    const card = renderStore(shop, openShare, openPhotos, 'article');
+    const card = addWalkRecord(renderStore(shop, openShare, openPhotos, 'article'), shop, true);
     void appendStoreWorkPreview(card);
     return card;
   }
@@ -974,6 +1001,11 @@ export async function mountStores(root) {
     cancelAutomaticLocation();
     if (!search.disabled) filterStores();
   });
+  const walk = eventFilter.selected;
+  const walkStops = walk?.itineraryFormat === 'walk-records' && walk.itinerary?.length
+    ? new Map(walk.itinerary.map(({ storeId, description }, index) => [storeId, { number: index + 1, description }]))
+    : null;
+  sortCenterButton.hidden = Boolean(walkStops);
 
   function syncFullscreenScroll() {
     // Store sheets and tools scroll inside the fullscreen layout.
@@ -1026,7 +1058,7 @@ export async function mountStores(root) {
       mapMessage.textContent = '正在載入地圖…';
       mapMessage.hidden = false;
       mapTask = createStoreMap(mapElement, mapLayout, mapMessage, sortCenterButton, storeSheet, mobile,
-        collapseOnFirstSelection, eventFilter.selected);
+        collapseOnFirstSelection, eventFilter.selected, walkStops);
     }
     try {
       if (!map) {
@@ -1192,14 +1224,16 @@ export async function mountStores(root) {
   }
 
   function showMore() {
-    const batch = listMatches.slice(shown, shown + PAGE_SIZE).map(shop =>
-      renderStore(shop, openShare, openPhotos, 'li', event => {
+    const batch = listMatches.slice(shown, shown + PAGE_SIZE).map(shop => {
+      const card = renderStore(shop, openShare, openPhotos, 'li', event => {
         if (mobile.matches || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         cancelAutomaticLocation();
         const trigger = event.currentTarget;
         if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
-      }));
+      });
+      return addWalkRecord(card, shop, false);
+    });
 
     list.append(...batch);
     shown += batch.length;
@@ -1208,7 +1242,12 @@ export async function mountStores(root) {
   }
 
   function renderList() {
-    listMatches = sortPosition ? map.sortByDistance(matches, sortPosition) : matches;
+    if (walkStops) {
+      const order = shop => walkStops.get(shop.id)?.number ?? Infinity;
+      listMatches = [...matches].sort((a, b) => order(a) - order(b));
+    } else {
+      listMatches = sortPosition ? map.sortByDistance(matches, sortPosition) : matches;
+    }
     list.replaceChildren();
     listPanel.scrollTop = 0;
     shown = 0;

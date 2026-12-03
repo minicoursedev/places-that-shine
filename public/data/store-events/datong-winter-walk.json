@@ -1,0 +1,72 @@
+{
+  "id": "datong-winter-walk",
+  "name": "冬日暖陽大同區台派散散步",
+  "seo": {
+    "title": "冬日暖陽大同區台派散散步",
+    "description": "從笑貓咖哩走到岩筆模，跟著原文走訪台北大同區八家店。點選地圖上的各站，閱讀當天的散步紀錄。"
+  },
+  "introduction": "散步紀錄作者：Sally Yang（@sally.yang.560272）",
+  "sourceUrl": "https://www.threads.com/share/JilLJ1Tw5",
+  "itineraryFormat": "walk-records",
+  "introductionOpen": true,
+  "compactControls": true,
+  "connectMarkers": true,
+  "disableClusteringAtZoom": 0,
+  "itinerary": [
+    {
+      "item": "笑貓咖哩（台北承德店）",
+      "storeId": "xiaomao-curry",
+      "description": "@xiaomao_curry，  笑貓咖哩，印度無水奶油雞肉咖哩飯+無糖紅茶，很有記憶點的印度香料，秒速清空忘記拍照。"
+    },
+    {
+      "item": "漠視文化",
+      "storeId": "mose-image-studio",
+      "description": "@photographer_mose ，到漠視文化給小英實實拍背去霉氣，謝謝老闆用心準備的立牌與道具，還拿到好大張的噗馬海報。"
+    },
+    {
+      "item": "珈飛小賣所",
+      "storeId": "coffeestand139",
+      "description": "@coffeestand139，珈飛小賣所店休沒開！"
+    },
+    {
+      "item": "爐鍋咖啡 小藝埕",
+      "storeId": "luguo-cafe-artyard",
+      "description": "@luguocafe ，大太陽下散步太熱，衝到爐鍋咖啡點了冰滴咖啡，有種柴燒焦香味，草莓蛋糕鮮甜綿軟好入口，冬天就是要享受各式草莓甜點的幸福啊。"
+    },
+    {
+      "item": "武喵咖啡",
+      "storeId": "wumeowcafe",
+      "description": "@wumeowcafe ，武喵咖啡，點一杯熱卡布奇諾，坐在厚實沉重的木椅上，跟老闆聊天知道店裡好多可愛的老物，大概1920-1930年代的進口日製刨冰機，整理修復後都還在實際服役中。店門口的腳踏車是載貨用的武車，店內是通勤載貨兩用的文武車。"
+    },
+    {
+      "item": "菸花《Op118.2》",
+      "storeId": "op-118-2",
+      "description": "@op_118_2 ， 菸花今日公休。"
+    },
+    {
+      "item": "Under160 by _holic",
+      "storeId": "under160-by-holic",
+      "description": "@under160_by_holic 今日公休。"
+    },
+    {
+      "item": "岩筆模",
+      "storeId": "mbmore",
+      "description": "@mbmore1024 ， 岩筆模，買台北順風號布袋，可以在店內免費印製圖案在背面，活動預計到月底。（問清楚活動月底前再來慢慢玩）"
+    }
+  ],
+  "groups": [
+    {
+      "name": "大同區散步路線",
+      "storeIds": [
+        "xiaomao-curry",
+        "mose-image-studio",
+        "coffeestand139",
+        "luguo-cafe-artyard",
+        "wumeowcafe",
+        "op-118-2",
+        "under160-by-holic",
+        "mbmore"
+      ]
+    }
+  ]
+}

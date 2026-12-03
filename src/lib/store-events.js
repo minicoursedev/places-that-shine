@@ -13,6 +13,7 @@
  * @property {boolean} [compactControls] Put the introduction toggle by the groups and the return link in the bottom toolbar.
  * @property {string | (string | { text: string, storeId: string })[]} [introduction]
  * @property {boolean} [introductionOpen]
+ * @property {'walk-records'} [itineraryFormat] Display ordered stops with their original walk notes.
  * @property {StoreEventItineraryItem[]} [itinerary]
  * @property {string} [shareImageAlt]
  * @property {[number, number][]} [mapRoute] Road coordinates in latitude, longitude order.
@@ -23,7 +24,7 @@
 /**
  * @typedef {Object} StoreEventItineraryItem
  * @property {string} item
- * @property {string} time
+ * @property {string} [time]
  * @property {string} description
  * @property {string} [storeId]
  * @property {{ name: string, address: string, description: string, sourceUrl: string, phone?: string }[]} [places]
