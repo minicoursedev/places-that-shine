@@ -14312,6 +14312,38 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "nanfangbookstore",
+      "name": "南方書店",
+      "address": "彰化縣彰化市三民路9-1號",
+      "category": "書店",
+      "phone": "04-7222672",
+      "email": "nanfangbookstore@gmail.com",
+      "social": {
+        "threads": "https://www.threads.com/@nanfangbookstore",
+        "instagram": "https://www.instagram.com/nanfangbookstore/",
+        "facebook": "https://www.facebook.com/nanfangbookstore",
+        "website": "https://vita.tw/%e5%8d%97%e6%96%b9%e6%9b%b8%e5%ba%97%e9%82%81%e5%85%a5%e4%b8%83%e5%8d%81%e8%bc%89-%e8%a6%8b%e8%ad%89%e6%99%82%e4%bb%a3%e6%9b%b4%e8%bf%ad/"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "visitNote": "72歲的老書店，希望不只是書店，而是承載不同想像的空間\n營業項目：新書、文創商品、咖啡與氣泡飲、活動空間租用",
+      "shopPhoto": {
+        "url": "./media/library/nanfangbookstore/logo.webp?v=f63f42d84f1d8483",
+        "source": "https://www.threads.com/@nanfangbookstore",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 nanfangbookstore 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.0823875,
+        "lng": 120.539309
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%96%B9%E6%9B%B8%E5%BA%97&query_place_id=ChIJ32Zl_5k4aTQRYXdjVg4bVjc",
+      "coordinateNote": "Google 地圖商家圖釘：南方書店，50043彰化縣彰化市長樂里三民路9-1號"
     }
   ]
 }
