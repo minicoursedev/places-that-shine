@@ -14639,6 +14639,38 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%AF%8C%E5%BA%B7%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市南港區新富里3鄰富康街42號"
+    },
+    {
+      "id": "mbmore",
+      "name": "岩筆模",
+      "address": "台北市大同區南京西路275號",
+      "category": "其它",
+      "serviceType": "版畫藝文空間",
+      "phone": "02-2558-3395",
+      "email": "mbmore1024@gmail.com",
+      "source": "https://www.threads.com/@mbmore1024",
+      "social": {
+        "instagram": "https://www.instagram.com/mbmore1024/",
+        "threads": "https://www.threads.com/@mbmore1024"
+      },
+      "visitNote": "岩筆模是台灣版畫藝術的綜合平台，提供版畫原作的展覽、販售，與版畫的教學。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/mbmore/logo.webp?v=f331216092aca4d3",
+        "source": "https://www.threads.com/@mbmore1024",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 mbmore1024 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "latlng": {
+        "lat": 25.053407634574,
+        "lng": 121.50945595907
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區永樂里16鄰南京西路275號"
     }
   ]
 }
