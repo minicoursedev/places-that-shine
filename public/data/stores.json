@@ -14344,6 +14344,36 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%96%B9%E6%9B%B8%E5%BA%97&query_place_id=ChIJ32Zl_5k4aTQRYXdjVg4bVjc",
       "coordinateNote": "Google 地圖商家圖釘：南方書店，50043彰化縣彰化市長樂里三民路9-1號"
+    },
+    {
+      "id": "chyr-caffe",
+      "name": "小池咖啡",
+      "address": "臺北市大同區重慶北路一段1號1樓",
+      "phone": "02-2556-8735",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.049577,
+        "lng": 121.513627
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E3%80%8C%E5%B0%8F%E6%B1%A0%E5%92%96%E5%95%A1%E3%80%8D%E7%87%9F%E6%A5%AD%E6%99%82%E9%96%93%E4%BB%A5IG%E5%85%AC%E5%B8%83%E7%82%BA%E4%B8%BB&query_place_id=ChIJI0nvcxypQjQRsryE_7k1GS4",
+      "coordinateNote": "Google 地圖商家圖釘：「小池咖啡」營業時間以IG公布為主，103臺北市大同區建明里重慶北路一段1號1F",
+      "social": {
+        "threads": "https://www.threads.com/@chyr_caffe",
+        "website": "https://www.walkerland.com.tw/poi/view/147572",
+        "facebook": "https://www.facebook.com/TaipeiWalker.Walkerland"
+      },
+      "shopPhoto": {
+        "url": "./media/library/chyr-caffe/logo.webp?v=ee9a29a505c10174",
+        "source": "https://www.threads.com/@chyr_caffe",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 chyr_caffe 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "visitNote": "平日8:00～16:00\n咖啡店勞闆自閉且社恐"
     }
   ]
 }
