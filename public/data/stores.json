@@ -13091,6 +13091,40 @@
         "checkedAt": "2026-12-03",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Sunshine Brunch | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 413 × 413。"
       }
+    },
+    {
+      "id": "professor-kitchen-dulan",
+      "name": "天牛教授 - 原味廚神",
+      "address": "台東縣東河鄉都蘭路445-5號",
+      "phone": "0928-517-209",
+      "category": "正餐",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "social": {
+        "website": "https://www.johotaiwan.com/joho_store_professor-kitchen",
+        "facebook": "https://www.facebook.com/XingFarm11/?locale=zh_TW"
+      },
+      "visitNote": "探索味蕾的奇妙之旅！主打酸辣生蝦、障泥烏賊冷麵、海神蝦、清蒸魚及單一純麥威士忌燒龍膽石斑。",
+      "shopPhoto": {
+        "url": "./media/library/professor-kitchen-dulan/logo.webp?v=67bc2d91a344bb0e",
+        "source": "https://www.facebook.com/XingFarm11/?locale=zh_TW",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；天牛教授的魔法廚房 | Taitunghsien ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 709。",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 22.88121,
+        "lng": 121.2328156
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%91%B3%E5%BB%9A%E7%A5%9E&query_place_id=ChIJ65CQoYajbzQRJ47NqXuTS7Q",
+      "coordinateNote": "Google 地圖商家圖釘：原味廚神，臺東縣東河鄉都蘭路445-5號",
+      "sources": [
+        "https://www.johotaiwan.com/joho_store_professor-kitchen",
+        "https://fnc.ebc.net.tw/travelfood/program/2/408",
+        "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%91%B3%E5%BB%9A%E7%A5%9E&query_place_id=ChIJ65CQoYajbzQRJ47NqXuTS7Q"
+      ]
     }
   ]
 }
