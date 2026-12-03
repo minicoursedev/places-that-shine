@@ -3416,11 +3416,11 @@
     {
       "id": "smoko-salad-bar",
       "name": "Smoko Salad Bar",
-      "address": "高雄市前鎮區林森三路55號",
+      "address": "800高雄市新興區浩然里青年一路176巷26號",
       "category": "正餐",
       "latlng": {
-        "lat": 22.6114656,
-        "lng": 120.3074697
+        "lat": 22.6234902,
+        "lng": 120.3096029
       },
       "openingHours": {
         "status": "verified",
@@ -3433,10 +3433,13 @@
       "social": {
         "facebook": "https://www.facebook.com/smokosaladbar/",
         "instagram": "https://www.instagram.com/smokosaladbar/",
-        "threads": "https://www.threads.com/@smokosaladbar"
+        "threads": "https://www.threads.com/@smokosaladbar",
+        "website": "https://devonsusu.com/new_smokosaladbar/#rtoc-2"
       },
       "verification": false,
-      "verificationNote": "使用者指定收錄，verification依本次指示設為JSON布林值false。查證子代理與主代理直接讀取官方Threads，確認店名Smoko Salad Bar及高雄市前鎮區林森三路55號；官方Instagram為同名同帳號，食記明確連至同一Facebook與Instagram。販售沙拉、果昔與炸魚薯條等餐點，沿用正餐分類。已比對全部147筆既有紀錄（含disabled）的店名、地址及社群，未發現重複。第三方搬遷傳聞未獲官方新址佐證，不據此改址。"
+      "verificationNote": "使用者指定收錄，verification依本次指示設為JSON布林值false。查證子代理與主代理直接讀取官方Threads，確認店名Smoko Salad Bar及高雄市前鎮區林森三路55號；官方Instagram為同名同帳號，食記明確連至同一Facebook與Instagram。販售沙拉、果昔與炸魚薯條等餐點，沿用正餐分類。已比對全部147筆既有紀錄（含disabled）的店名、地址及社群，未發現重複。第三方搬遷傳聞未獲官方新址佐證，不據此改址。",
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Smoko+Salad+Bar&query_place_id=ChIJF2mD53wDbjQRq8P4NRW_gSE",
+      "coordinateNote": "Google 地圖商家圖釘：Smoko Salad Bar，800高雄市新興區浩然里青年一路176巷26號"
     },
     {
       "id": "faguozi-skewers",
