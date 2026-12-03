@@ -8692,7 +8692,16 @@
       },
       "verification": false,
       "verificationNote": "收錄自「欣好店家-1122」",
-      "visitNote": "推薦品項：不濾渣豆漿跟蔬菜爆多早午餐。"
+      "visitNote": "推薦品項：不濾渣豆漿跟蔬菜爆多早午餐。",
+      "phone": "04-2329-3185",
+      "shopPhoto": {
+        "url": "./media/library/achun-1508/logo.webp?v=b753166e2a489537",
+        "source": "https://www.facebook.com/togeeshop/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；豆吉小舖 | Taichung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 341 × 333。",
+        "checkedAt": "2026-12-03"
+      }
     },
     {
       "id": "achun-1507",
