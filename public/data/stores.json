@@ -12968,6 +12968,124 @@
         "checkedAt": "",
         "note": "本批來源未提供可確認為竹南店家官方個人檔案頭像的圖片。"
       }
+    },
+    {
+      "id": "aiyu-yu-xiancao-yonghe",
+      "name": "愛玉・羽・仙草",
+      "address": "新北市永和區民生路17號1樓",
+      "phone": "02-2913-7574",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 24.9991591,
+        "lng": 121.5230389
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%84%9B%E7%8E%89%E7%BE%BD%E4%BB%99%E8%8D%89+%E5%8E%9F%E6%84%9B%E4%BE%86%E6%84%9B%E7%8E%89+%E6%96%B0%E5%BA%97%E6%B0%91%E6%97%8F%E5%BA%97&query_place_id=ChIJn010Y_cBaDQRlE6rKamoJDY",
+      "coordinateNote": "Google 地圖商家圖釘：愛玉羽仙草 原愛來愛玉 新店民族店，已核對同一門牌。",
+      "openingHours": {
+        "status": "verified",
+        "text": "週二至週六 14:00–21:30\n週日、週一公休。"
+      },
+      "visitNote": "供應手洗愛玉、自煮仙草茶與仙草凍，搭配手工熬煮的黑糖水。\n門市電話 02-2913-7574",
+      "social": {
+        "facebook": "https://www.facebook.com/iliumsr17/"
+      },
+      "sources": [
+        "https://www.gomaji.com/store/182686/pid/294916",
+        "https://www.foodyas.com/TW/Xinbei/138955126280030/愛玉-羽-仙草--原愛玉新店民族店%2B中和秀山店",
+        "https://ifoodie.tw/restaurant/62011cdabaf6d361f23c853e",
+        "https://www.facebook.com/iliumsr17/",
+        "https://www.google.com/maps/search/?api=1&query=%E6%84%9B%E7%8E%89%E7%BE%BD%E4%BB%99%E8%8D%89+%E5%8E%9F%E6%84%9B%E4%BE%86%E6%84%9B%E7%8E%89+%E6%96%B0%E5%BA%97%E6%B0%91%E6%97%8F%E5%BA%97&query_place_id=ChIJn010Y_cBaDQRlE6rKamoJDY"
+      ],
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/aiyu-yu-xiancao-yonghe/logo.webp?v=c50c18cf94d512a8",
+        "status": "verified",
+        "source": "https://www.facebook.com/iliumsr17/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；愛玉-羽-仙草  原愛玉新店民族店+中和秀山店 | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "hsun-beef-noodles-yonghe",
+      "name": "勳牛肉麵",
+      "address": "新北市永和區安樂路194巷3號1樓",
+      "phone": "02-2929-0588",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.0013852,
+        "lng": 121.5152914
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8B%B3%E7%89%9B%E8%82%89%E9%BA%B5&query_place_id=ChIJbyekzJCpQjQRsm9dxLpMJ-Q",
+      "coordinateNote": "Google 地圖商家圖釘：勳牛肉麵，已核對同一門牌。",
+      "openingHours": {
+        "status": "verified",
+        "text": "週三至週日 11:00–14:00、17:00–20:30\n週一、週二公休。"
+      },
+      "visitNote": "四號公園旁的牛肉麵店，供應紅燒、清燉牛肉麵、半筋半肉麵與滷味小菜。\n門市電話 02-2929-0588",
+      "social": {
+        "facebook": "https://www.facebook.com/xun.beef.noodles/"
+      },
+      "sources": [
+        "https://www.gomaji.com/store/133162/pid/337190",
+        "https://travel.yam.com/place/13311",
+        "https://www.walkerland.com.tw/article/view/215127",
+        "https://www.findglocal.com/TW/Taipei/265315120797663/勳牛肉麵",
+        "https://www.facebook.com/xun.beef.noodles/",
+        "https://www.google.com/maps/search/?api=1&query=%E5%8B%B3%E7%89%9B%E8%82%89%E9%BA%B5&query_place_id=ChIJbyekzJCpQjQRsm9dxLpMJ-Q"
+      ],
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/hsun-beef-noodles-yonghe/logo.webp?v=5d4b057f1715aae0",
+        "status": "verified",
+        "source": "https://www.facebook.com/xun.beef.noodles/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；勳牛肉麵 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      }
+    },
+    {
+      "id": "sunshine-brunch-yonghe",
+      "name": "Sunshine Brunch 早午餐",
+      "address": "新北市永和區成功路二段193號",
+      "phone": "02-2943-0213",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.9964164,
+        "lng": 121.5266085
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Sunshine+Brunch%E6%97%A9%E5%8D%88%E9%A4%90&query_place_id=ChIJz2GsxvypQjQRWWMq2EVqpvc",
+      "coordinateNote": "Google 地圖商家圖釘：Sunshine Brunch早午餐，已核對同一門牌。",
+      "openingHours": {
+        "status": "verified",
+        "text": "週一至週六 06:00–13:30\n週日公休。"
+      },
+      "visitNote": "永和的早午餐店，供應炒麵、抓餅與蘿蔔糕，可搭配自製小魚辣醬和油膏。\n門市電話 02-2943-0213",
+      "social": {
+        "facebook": "https://www.facebook.com/people/Sunshine-Brunch/100063702433868/"
+      },
+      "sources": [
+        "https://www.gomaji.com/blog/永和早午餐/",
+        "https://www.chickpt.com.tw/company/Dlk0lDbV0G27",
+        "https://footinder.app/places/64273a264452c39081010db0",
+        "https://www.facebook.com/people/Sunshine-Brunch/100063702433868/",
+        "https://www.google.com/maps/search/?api=1&query=Sunshine+Brunch%E6%97%A9%E5%8D%88%E9%A4%90&query_place_id=ChIJz2GsxvypQjQRWWMq2EVqpvc"
+      ],
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/sunshine-brunch-yonghe/logo.webp?v=20367b3fde16804a",
+        "status": "verified",
+        "source": "https://www.facebook.com/people/Sunshine-Brunch/100063702433868/",
+        "platform": "facebook",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Sunshine Brunch | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 413 × 413。"
+      }
     }
   ]
 }
