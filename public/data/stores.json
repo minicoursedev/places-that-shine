@@ -12730,6 +12730,37 @@
         "note": "官方帳號 jewellanecoffee2020 的 hd_profile_pic_versions",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "mametaro-coffee-yuanlin",
+      "name": "豆太郎咖啡",
+      "address": "510012彰化縣員林市南平里員林大道五段112號",
+      "category": "咖啡豆",
+      "phone": "04-8393115",
+      "latlng": {
+        "lat": 23.9723509,
+        "lng": 120.5685742
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%B1%86%E5%A4%AA%E9%83%8E%E7%8F%88%E7%90%B2%EF%BD%9C%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%EF%BD%9C%E5%92%96%E5%95%A1%E8%B1%86%C2%B7%E8%99%B9%E5%90%B8%C2%B7%E5%B0%88%E9%96%80%E5%BA%97&query_place_id=ChIJidG9rCo3aTQRYS3pCfVGV3U",
+      "coordinateNote": "採用使用者提供、已核對的 Google 商家圖釘座標，來源為使用者指定的地圖連結。店家 LINE 官方帳號的地圖連結也列出相同座標。",
+      "social": {
+        "threads": "https://www.threads.com/@cafe.mametaro",
+        "instagram": "https://www.instagram.com/cafe.mametaro/",
+        "facebook": "https://www.facebook.com/mametarocafe/",
+        "website": "https://page.line.me/vma7504h"
+      },
+      "visitNote": "豆太郎咖啡開在員林，是因為我們想把喜歡的咖啡、京都學來的烘豆技藝，帶回自己的生活圈。買咖啡？就從生豆開始吧！店裡可以挑選生豆、現場烘焙，也提供手沖、虹吸及義式咖啡。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/mametaro-coffee-yuanlin/logo.webp?v=991f79546935f6a9",
+        "source": "https://www.threads.com/@cafe.mametaro",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 cafe.mametaro 的 hd_profile_pic_versions"
+      }
     }
   ]
 }
