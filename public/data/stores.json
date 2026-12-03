@@ -12671,6 +12671,35 @@
         "note": "官方帳號 nativegardenerandco 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
         "checkedAt": "2026-12-03"
       }
+    },
+    {
+      "id": "echonode-space",
+      "name": "ECHO NODE｜中山區共享工作空間",
+      "address": "台北市中山區合江街180巷21號",
+      "category": "其它",
+      "serviceType": "共享工作空間",
+      "social": {
+        "threads": "https://www.threads.com/@echonode_space",
+        "instagram": "https://www.instagram.com/echonode_space/"
+      },
+      "visitNote": "⌚️座位計時制｜時段包場\n☕茶飲餅乾點心吧自由取用\n另有會議室出租/樂器租借服務\nWork • Meet • Create",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/echonode-space/logo.webp?v=21bda79216d32c27",
+        "source": "https://www.threads.com/@echonode_space",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 echonode_space 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.061191452856,
+        "lng": 121.53817838229
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%90%88%E6%B1%9F%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市中山區江寧里5鄰合江街180巷21號"
     }
   ]
 }
