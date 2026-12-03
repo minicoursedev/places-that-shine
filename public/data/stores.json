@@ -12861,6 +12861,35 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "jiaben-bento-keelung",
+      "name": "呷奔快餐專賣店",
+      "address": "基隆市仁愛區愛一路60號",
+      "category": "正餐",
+      "phone": "02-2428-8308",
+      "social": {
+        "threads": "https://www.threads.com/@timohuang0822",
+        "facebook": "https://www.facebook.com/profile.php?id=100075480926108"
+      },
+      "visitNote": "我家的便當都是要事先預訂才有。",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/jiaben-bento-keelung/logo.webp?v=7ad4ebf550dd81e9",
+        "source": "https://www.threads.com/@timohuang0822",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 timohuang0822 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 25.129754738552,
+        "lng": 121.74143362905
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10017-%E6%84%9B%E4%B8%80%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：基隆市仁愛區仁德里19鄰愛一路60號"
     }
   ]
 }
