@@ -6197,7 +6197,11 @@
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%9D%BE%E6%9F%8F%E8%A1%97.csv",
       "verification": false,
       "visitNote": "分店公告指引從松柏街83號獨立樓梯上2樓。",
-      "disabled": false
+      "disabled": false,
+      "verificationNote": "恬恬教練與 King 教練的運動體驗表單將 HOOAH「新北板橋店」列於新北市板橋區松柏街83號，品牌及門牌與名冊既有的江翠店相符。表單未列樓層及附號，保留既有完整地址「新北市板橋區松柏街83號1樓之2」、座標與到訪指引。",
+      "sources": [
+        "https://asking.wenjoy.com/s/xuFt8mE"
+      ]
     },
     {
       "id": "miaozai-bar",
