@@ -14490,6 +14490,36 @@
         "checkedAt": "2026-12-03",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；鹿鹿鬆餅屋；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
       }
+    },
+    {
+      "id": "bvkcurry",
+      "name": "BVKcurry 必咖哩",
+      "address": "彰化縣彰化市仁愛路126號",
+      "phone": "0906-153-371",
+      "category": "正餐",
+      "social": {
+        "threads": "https://www.threads.com/@bvkcurry",
+        "instagram": "https://www.instagram.com/bvkcurry/",
+        "facebook": "https://www.facebook.com/bvkcurrybvk/?locale=zh_TW"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "在不知道吃什麼的時代裡，你還有我啊！提供 Wi-Fi，可用現金或 LINE Pay 付款；不接受外食或信用卡付款。",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/bvkcurry/logo.webp?v=8bd81a03dde1fdcf",
+        "source": "https://www.threads.com/@bvkcurry",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 bvkcurry 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 24.069888721208,
+        "lng": 120.53682859871
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10007-%E4%BB%81%E6%84%9B%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：彰化縣彰化市彰安里23鄰仁愛路126號"
     }
   ]
 }
