@@ -14703,6 +14703,68 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%B0%91%E6%97%8F%E8%A5%BF%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大同區揚雅里3鄰民族西路182巷17號"
+    },
+    {
+      "id": "iam-hotel-osaka",
+      "name": "IAM HOTEL",
+      "address": "日本〒542-0074 大阪府大阪市中央区千日前1丁目5−13",
+      "category": "其它",
+      "serviceType": "飯店",
+      "latlng": {
+        "lat": 34.66779,
+        "lng": 135.5043787
+      },
+      "addressSource": "https://www.iamhotel.jp/jp/location/access-jp/",
+      "coordinateSource": "https://maps.app.goo.gl/potigg6oyZTdUdpT9?g_st=ic",
+      "coordinateNote": "Google 地圖 IAM HOTEL 商家圖釘，與飯店官網的千日前 1-5-13 門牌相符。",
+      "phone": "+81 6-6227-8128",
+      "social": {
+        "website": "https://www.iamhotel.jp/",
+        "instagram": "https://www.instagram.com/iamhotel.official/",
+        "threads": "https://www.threads.com/@iamhotel.official"
+      },
+      "visitNote": "IAM HOTEL為結合了休閒及商務的新式飯店。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/iam-hotel-osaka/logo.webp?v=a1d3016b8ac4b661",
+        "source": "https://www.threads.com/@iamhotel.official",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 iamhotel.official 的 hd_profile_pic_versions；來源 320 × 320，本站頭像 256 × 256。"
+      }
+    },
+    {
+      "id": "maruko-cafe-osaka",
+      "name": "MARUKO CAFE",
+      "address": "日本〒542-0081 大阪府大阪市中央区南船場2丁目7−6 セレニテ心斎橋グランデ 1F",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 34.6768578,
+        "lng": 135.5052299
+      },
+      "addressSource": "https://tabelog.com/osaka/A2701/A270201/27115382/dtlmap/",
+      "coordinateSource": "https://maps.app.goo.gl/JTtzChtBmSate2QKA?g_st=ic",
+      "coordinateNote": "Google 地圖 MARUKO CAFE（圓子カフェ）商家圖釘，位於大阪市中央区南船場 2-7-6。",
+      "phone": "+81 6-4256-4329",
+      "social": {
+        "instagram": "https://www.instagram.com/toufa_maruko.5588/",
+        "threads": "https://www.threads.com/@toufa_maruko.5588"
+      },
+      "visitNote": "台湾人ﾏﾏが営む¨豆花¨を中心とした台湾グルメのお店🇹🇼",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/maruko-cafe-osaka/logo.webp?v=60e60e400aa84bc9",
+        "source": "https://www.threads.com/@toufa_maruko.5588",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 toufa_maruko.5588 的 hd_profile_pic_versions；來源 320 × 320，本站頭像 256 × 256。"
+      }
     }
   ]
 }
