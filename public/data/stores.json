@@ -12917,6 +12917,32 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "renxin-decoration-xindian",
+      "name": "仁信裝潢有限公司",
+      "address": "新北市新店區信義里順安街35號",
+      "category": "其它",
+      "serviceType": "室內裝潢設計工程",
+      "phone": "02 2914 6465",
+      "latlng": {
+        "lat": 24.9858899,
+        "lng": 121.5407298
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%BB%81%E4%BF%A1%E8%A3%9D%E6%BD%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8&query_place_id=ChIJpwP67v4BaDQR2xgrMoZrrUo",
+      "coordinateNote": "Google 地圖商家圖釘：仁信裝潢有限公司，新北市新店區信義里順安街35號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "本次來源未提供可確認歸屬的官方個人檔案頭像。"
+      }
     }
   ]
 }
