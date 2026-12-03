@@ -14549,6 +14549,36 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "name": "畇果 CAKE",
+      "address": "彰化縣彰化市中正路二段602巷13號",
+      "category": "甜點飲料",
+      "social": {
+        "threads": "https://www.threads.com/@guo.homebake",
+        "instagram": "https://www.instagram.com/guo.homebake/"
+      },
+      "visitNote": "訂購蛋糕請提前一週以上。客製化蛋糕訂購請看精選動態「訂購必看」。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "id": "guo-homebake",
+      "addressSource": "https://www.google.com/maps/search/?api=1&query=%E7%95%87%E6%9E%9CCAKE&query_place_id=ChIJK1x7WqQ5aTQR4l2iP6iSNHw",
+      "latlng": {
+        "lat": 24.0690227,
+        "lng": 120.5348452
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%95%87%E6%9E%9CCAKE&query_place_id=ChIJK1x7WqQ5aTQR4l2iP6iSNHw",
+      "coordinateNote": "使用者提供的 Google 商家「畇果CAKE」圖釘；門牌與店家官方 Threads 自介相符。",
+      "phone": "04 722 0257",
+      "shopPhoto": {
+        "source": "https://www.threads.com/@guo.homebake",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 guo.homebake 的 hd_profile_pic_versions",
+        "url": "./media/library/guo-homebake/logo.webp?v=115ab6ad9394b9b6"
+      }
     }
   ]
 }
