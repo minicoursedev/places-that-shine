@@ -12612,6 +12612,34 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/64-%E6%B0%B8%E5%B9%B3%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：高雄市苓雅區苓中里10鄰永平路40號"
+    },
+    {
+      "id": "jiami-restaurant-taipei",
+      "name": "呷米友善餐廳",
+      "address": "臺北市中正區重慶南路一段47號1樓",
+      "category": "正餐",
+      "phone": "0932138749",
+      "email": "peace.a0201@gmail.com",
+      "social": {
+        "instagram": "https://www.instagram.com/jiami__restaurant"
+      },
+      "visitNote": "呷米的料理近90%選用來自台灣各地的友善有機食材，包括台灣當地小農、自產自銷魚販，提供純素、蔬食、永續海漁的料理。身處擁有百年歷史的城南街區，也是都市的核心地帶，希望成為「城裡的綠洲」，讓更多人享用真材實料的綠色餐點。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/jiami__restaurant",
+        "platform": "instagram",
+        "status": "unverified",
+        "note": "店家綠界頁（https://jiami.cashier.ecpay.com.tw/）頁尾連至此 Instagram 帳號；頭像圖片尚未查證。"
+      },
+      "latlng": {
+        "lat": 25.0447993,
+        "lng": 121.5133158
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%91%B7%E7%B1%B3%E5%8F%8B%E5%96%84%E9%A4%90%E5%BB%B3&query_place_id=ChIJCW2hSQupQjQR-22hz49tdhs",
+      "coordinateNote": "Google 地圖商家圖釘：呷米友善餐廳，100臺北市中正區黎明里重慶南路一段47號1樓"
     }
   ]
 }
