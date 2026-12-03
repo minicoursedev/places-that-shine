@@ -12830,6 +12830,33 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "hawei-spicy-sour-kitchen",
+      "name": "哈味麻辣.酸辣廚房",
+      "address": "臺中市西屯區西安里西屯路二段295-22號",
+      "category": "正餐",
+      "phone": "0933-237-941",
+      "latlng": {
+        "lat": 24.1780501,
+        "lng": 120.641657
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%93%88%E5%91%B3%E9%BA%BB%E8%BE%A3.%E9%85%B8%E8%BE%A3%E5%BB%9A%E6%88%BF&query_place_id=ChIJAd2NE-kXaTQRH7I3aKkJI90",
+      "coordinateNote": "Google 地圖商家圖釘：哈味麻辣.酸辣廚房，臺中市西屯區西安里西屯路二段295-22號",
+      "social": {
+        "facebook": "https://www.facebook.com/madahahomemade/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/hawei-spicy-sour-kitchen/logo.webp?v=78ff8d9f8b9d43d3",
+        "source": "https://www.facebook.com/madahahomemade/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；哈味麻辣廚房 | Taichung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
