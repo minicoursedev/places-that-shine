@@ -13125,6 +13125,34 @@
         "https://fnc.ebc.net.tw/travelfood/program/2/408",
         "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E5%91%B3%E5%BB%9A%E7%A5%9E&query_place_id=ChIJ65CQoYajbzQRJ47NqXuTS7Q"
       ]
+    },
+    {
+      "id": "chayan-taipei-bade",
+      "name": "茶焰-台北八德店",
+      "address": "台北市松山區八德路三段158巷20弄1號",
+      "category": "甜點飲料",
+      "social": {
+        "threads": "https://www.threads.com/@ch.ayan937",
+        "instagram": "https://www.instagram.com/ch.ayan937/"
+      },
+      "visitNote": "火：讓茶更香   茶：讓生活更有溫度。\n〔茶焰〕取自製茶關鍵「火候」,用細節淬鍊每一杯質感好茶。\n無論上班下班、看診或散步回家,路過就順手帶一杯吧，相信不會讓您失望的!\n必喝推薦:蕎麥茶|赤焰拿鐵",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/chayan-taipei-bade/logo.webp?v=56e40f5fe2e8d34a",
+        "source": "https://www.threads.com/@ch.ayan937",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 ch.ayan937 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-03"
+      },
+      "latlng": {
+        "lat": 25.0471882,
+        "lng": 121.5551276
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E7%84%B0-%E6%89%8B%E6%90%96%E9%A3%B2%E5%B0%88%E8%B3%A3%E5%BA%97%EF%BC%88%E5%8F%B0%E5%8C%97%E5%85%AB%E5%BE%B7%E5%BA%97%EF%BC%89&query_place_id=ChIJ0RuHS3-rQjQRJLuLfQ_Y3-w",
+      "coordinateNote": "Google 地圖商家圖釘：茶焰-手搖飲專賣店（台北八德店），105臺北市松山區八德路三段158巷20弄1號"
     }
   ]
 }
