@@ -12643,6 +12643,34 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%91%B7%E7%B1%B3%E5%8F%8B%E5%96%84%E9%A4%90%E5%BB%B3&query_place_id=ChIJCW2hSQupQjQR-22hz49tdhs",
       "coordinateNote": "Google 地圖商家圖釘：呷米友善餐廳，100臺北市中正區黎明里重慶南路一段47號1樓"
+    },
+    {
+      "id": "nativegardenerandco",
+      "name": "植 嶼 Native Gardener & Co.",
+      "address": "屏東縣潮州鎮四維路39號",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 22.55090756718,
+        "lng": 120.54459779371
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10013-%E5%9B%9B%E7%B6%AD%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：屏東縣潮州鎮潮州里3鄰四維路39號",
+      "social": {
+        "website": "https://www.pinkoi.com/store/nativegardenerandco",
+        "threads": "https://www.threads.com/@nativegardenerandco"
+      },
+      "visitNote": "選用 100% 阿拉比卡咖啡豆，由植嶼 N & Co. 團隊裡國際認證的專業烘豆師烘焙，著重於中淺焙咖啡酸甜平衡、多重層次、像香水般調性豐富的風味表現。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/nativegardenerandco/logo.webp?v=453d7ecd9a7a5abd",
+        "source": "https://www.threads.com/@nativegardenerandco",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 nativegardenerandco 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-03"
+      }
     }
   ]
 }
