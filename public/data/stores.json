@@ -12890,6 +12890,33 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10017-%E6%84%9B%E4%B8%80%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：基隆市仁愛區仁德里19鄰愛一路60號"
+    },
+    {
+      "id": "ameriya-hualien",
+      "name": "日本媽媽點心坊（あめり屋）",
+      "address": "花蓮縣花蓮市延平街74巷",
+      "category": "甜點飲料",
+      "phone": "03-831-5520",
+      "latlng": {
+        "lat": 23.9849112,
+        "lng": 121.6015835
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E6%97%A5%E6%9C%AC%E5%AA%BD%E5%AA%BD%E9%BB%9E%E5%BF%83%E5%9D%8A+(%E3%81%82%E3%82%81%E3%82%8A%E5%B1%8B)/@23.9849112,121.6015835,17z/data=!3m1!4b1!4m6!3m5!1s0x34689fb90dd49119:0x7c0b7f523291168c!8m2!3d23.9849112!4d121.6015835!16s%2Fg%2F11g86lwtvj?entry=tts&g_ep=EgoyMDI2MTEzMC4wIOC7DCoASAFQAw%3D%3D&skid=e557e045-97cd-4e1c-af5e-1ce840497607",
+      "coordinateNote": "指定的 Google 地點頁所列店家座標",
+      "social": {
+        "facebook": "https://www.facebook.com/wakurabasweets"
+      },
+      "shopPhoto": {
+        "url": "./media/library/ameriya-hualien/logo.webp?v=d73d2fba262262d2",
+        "source": "https://www.facebook.com/wakurabasweets/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；日本媽媽點心 | Hualien City ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 695 × 695。",
+        "checkedAt": "2026-12-03"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
