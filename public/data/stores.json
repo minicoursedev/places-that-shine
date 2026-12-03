@@ -1187,8 +1187,12 @@
         "text": "週一至週六 09:00–21:00\n週日公休。"
       },
       "shopPhoto": {
-        "url": "./media/library/hexin-pharmacy/logo.webp",
-        "status": "verified"
+        "url": "./media/library/hexin-pharmacy/logo.webp?v=93798f31545a52ce",
+        "status": "verified",
+        "source": "https://www.threads.com/@yutingztw",
+        "platform": "threads",
+        "checkedAt": "2026-12-03",
+        "note": "官方帳號 yutingztw 的 hd_profile_pic_versions"
       },
       "social": {
         "facebook": "https://www.facebook.com/profile.php?id=61555371133069",
