@@ -3993,7 +3993,7 @@
         "facebook": "https://www.facebook.com/egg.milk.tree/"
       },
       "verification": true,
-      "verificationNote": "本次指定 Facebook 帳號與快照既有 egg-milk-tree 紀錄相符，補查原紀錄，保留既有 verification 與 disabled。已比對全部紀錄（含 disabled 店家）的店名、地址及社群帳號，未發現第二筆相同店家。官方 Facebook 公開 HTML 的 profile_name 為「蛋奶樹 蔬食專賣 | Taipei」，簡介明示蔬食、水果及自家烘焙天然酵母歐式麵包；沿用正餐分類。觀光署海外資訊與蔬福生活所列完整營業門牌及電話與既有資料相符，保留原地址與座標。未取得可確認的官方 Instagram 或 Threads 帳號，留空。",
+      "verificationNote": "本次指定 Facebook 帳號與快照既有 egg-milk-tree 紀錄相符，補查原紀錄，保留既有 verification 與 disabled。已比對全部紀錄（含 disabled 店家）的店名、地址及社群帳號，未發現第二筆相同店家。官方 Facebook 公開 HTML 的 profile_name 為「蛋奶樹 蔬食專賣 | Taipei」，簡介明示蔬食、水果及自家烘焙天然酵母歐式麵包；沿用正餐分類。觀光署海外資訊與蔬福生活所列完整營業門牌及電話與既有資料相符，保留原地址與座標。未取得可確認的官方 Instagram 或 Threads 帳號，留空。此次補入的 website 為 inline 店家訂位頁，頁面標題為「蛋奶樹蔬食專賣 | 立即訂位！inline 線上訂位預約」，並非獨立官網。",
       "disabled": false
     },
     {
