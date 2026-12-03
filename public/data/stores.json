@@ -1190,16 +1190,6 @@
         "url": "./media/library/hexin-pharmacy/logo.webp",
         "status": "verified"
       },
-      "productImages": [
-        {
-          "url": "./media/library/hexin-pharmacy/1.webp",
-          "alt": "蕭智元藥師形象照片"
-        },
-        {
-          "url": "./media/library/hexin-pharmacy/2.webp",
-          "alt": "蕭智元和順里服務介紹"
-        }
-      ],
       "social": {
         "facebook": "https://www.facebook.com/profile.php?id=61555371133069",
         "threads": "https://www.threads.com/@yutingztw"
