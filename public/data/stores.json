@@ -15457,6 +15457,33 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E6%9D%B1%E8%88%88%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺南市東區東明里11鄰東興路145號"
+    },
+    {
+      "id": "trueway-scone-taipei",
+      "name": "Trueway 司康研究所&甜點取物所",
+      "address": "臺北市大安區永康里金山南路二段109號",
+      "category": "甜點飲料",
+      "phone": "02 2321 9899",
+      "latlng": {
+        "lat": 25.030642,
+        "lng": 121.526842
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Trueway+%E5%8F%B8%E5%BA%B7%E7%A0%94%E7%A9%B6%E6%89%80%26%E7%94%9C%E9%BB%9E%E5%8F%96%E7%89%A9%E6%89%80&query_place_id=ChIJGU6HbACpQjQRCDYAvt2g1mM",
+      "coordinateNote": "Google 地圖商家圖釘：Trueway 司康研究所&甜點取物所，臺北市大安區永康里金山南路二段109號",
+      "social": {
+        "facebook": "https://www.facebook.com/truewaycake"
+      },
+      "shopPhoto": {
+        "url": "./media/library/trueway-scone-taipei/logo.webp?v=fb3ce7f5a8c1a797",
+        "source": "https://www.facebook.com/truewaycake",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Trueway麵線研究所&甜點取物所 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-04"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
