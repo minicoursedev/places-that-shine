@@ -15378,6 +15378,28 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "taiwan-library-chiayi",
+      "name": "台灣圖書室",
+      "address": "嘉義市東區中山路255號",
+      "category": "其它",
+      "latlng": {
+        "lat": 23.48053,
+        "lng": 120.45122
+      },
+      "coordinateSource": "https://www.chiayitravel.kptw.org/index.php?doc=247",
+      "openingHours": {
+        "status": "unverified",
+        "text": "開放時間及公休日請先確認。"
+      },
+      "visitNote": "關注臺灣文化與地方議題的閱讀空間，亦不定期舉辦講座與活動；開放時間請先向官方確認。",
+      "social": {
+        "facebook": "https://www.facebook.com/taiwanlib/",
+        "threads": "https://www.threads.com/@taiwanlib"
+      },
+      "verification": false,
+      "disabled": false
     }
   ]
 }
