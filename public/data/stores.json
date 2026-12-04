@@ -15332,6 +15332,25 @@
         "note": "官方帳號 pokeme520 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
         "checkedAt": "2026-12-04"
       }
+    },
+    {
+      "id": "oh-snow-xinyi-eca751924b",
+      "phone": "02-2765-9701",
+      "sources": [
+        "https://www.google.com/maps/search/?api=1&query=Oh+Snow+%E7%B6%B2%E7%BE%8E%E6%97%97%E8%89%A6%E5%BA%97&query_place_id=ChIJIXB02larQjQRkEgkON5-QYc"
+      ],
+      "name": "Oh Snow 網美旗艦店",
+      "address": "臺北市信義區敦厚里永吉路120巷72號1樓",
+      "latlng": {
+        "lat": 25.0429927,
+        "lng": 121.5700986
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Oh+Snow+%E7%B6%B2%E7%BE%8E%E6%97%97%E8%89%A6%E5%BA%97&query_place_id=ChIJIXB02larQjQRkEgkON5-QYc",
+      "coordinateNote": "Google 地圖商家圖釘：Oh Snow 網美旗艦店，臺北市信義區敦厚里永吉路120巷72號1樓",
+      "verification": true,
+      "social": {
+        "website": "https://www.ohsnow.com.tw/"
+      }
     }
   ]
 }
