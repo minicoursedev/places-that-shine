@@ -15152,6 +15152,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%AF%A7%E6%B3%A2%E6%9D%B1%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市中正區新營里7鄰寧波東街11之2號"
+    },
+    {
+      "id": "mashifu-massage",
+      "name": "馬師傅專業運動按摩",
+      "address": "新北市板橋區文化路一段387巷23號1樓",
+      "category": "日常生活",
+      "serviceType": "運動按摩",
+      "latlng": {
+        "lat": 25.0221764,
+        "lng": 121.4659666
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E9%A6%AC%E5%B8%AB%E5%82%85%E5%B0%88%E6%A5%AD%E9%81%8B%E5%8B%95%E6%8C%89%E6%91%A9/data=!4m6!3m5!1s0x3442a9deddb793d9:0x12d551e0a1b84767!8m2!3d25.0221764!4d121.4659666!16s%2Fg%2F11txfpnwx5",
+      "coordinateNote": "Google 地圖商家圖釘，新北市板橋區文化路一段387巷23號1樓",
+      "social": {
+        "website": "https://mashifu-massage.com/",
+        "instagram": "https://www.instagram.com/mar.tin.saji/",
+        "threads": "https://www.threads.com/@mar.tin.saji"
+      },
+      "visitNote": "想全身好好放鬆，可以選運動按摩，以美式深壓和 PNF 伸展為主，視需要搭配筋膜刀或拔罐。如果有某個部位特別卡，可以選張力調整，放鬆後再跟著馬師傅練幾個動作。工作室採一對一獨立空間，親友可陪同等候。",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/mashifu-massage/logo.webp?v=db6b44050c9cefe1",
+        "source": "https://www.threads.com/@mar.tin.saji?xmt=AQG05ETwIzZw9zIq9nPSyQpuol5_tY5fhGUJOYkUqA_2qhM",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 mar.tin.saji 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-04"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
