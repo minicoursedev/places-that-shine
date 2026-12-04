@@ -15227,6 +15227,24 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "wangji-guava-neihu",
+      "name": "王記甘草芭樂",
+      "address": "臺北市內湖區內湖路一段737巷35號",
+      "category": "小吃",
+      "source": "店名與地址由使用者提供",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 25.0798279,
+        "lng": 121.5787975
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5737%E5%B7%B735%E8%99%9F/data=!4m6!3m5!1s0x3442ac63b933a1fd:0x487e4e4ca6c967a0!8m2!3d25.0798279!4d121.5787975!16s%2Fg%2F11nnks6rmk",
+      "coordinateNote": "攤位位於 7-ELEVEN 港鑫門市前，座標取自內湖路一段737巷35號門牌。",
+      "visitNote": "攤位位於 7-ELEVEN 港鑫門市前。"
     }
   ]
 }
