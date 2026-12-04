@@ -15211,6 +15211,22 @@
         "checkedAt": "2026-12-04",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；勵志書局 玩具店. A Toy Store | Kaohsiung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 718。"
       }
+    },
+    {
+      "id": "diteng-shoes-jingmei",
+      "name": "帝騰鞋店",
+      "address": "臺北市文山區景美街67號",
+      "category": "服飾鞋店",
+      "latlng": {
+        "lat": 24.9908495,
+        "lng": 121.5418554
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E5%B8%9D%E9%A8%B0%E9%9E%8B%E5%BA%97/data=!4m6!3m5!1s0x3442aa00c67ad47b:0xa8b9f1c014313e18!8m2!3d24.9908495!4d121.5418554!16s%2Fg%2F1tg2b5pq",
+      "coordinateNote": "Google 地圖商家圖釘，臺北市文山區景美街67號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
