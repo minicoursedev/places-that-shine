@@ -15400,6 +15400,34 @@
       },
       "verification": false,
       "disabled": false
+    },
+    {
+      "id": "refill-baking",
+      "name": "道滿",
+      "address": "新北市三重區光明路36號1樓",
+      "category": "甜點飲料",
+      "social": {
+        "threads": "https://www.threads.com/@refill_baking?igshid=NTc4MTIwNjQ2YQ==",
+        "instagram": "https://www.instagram.com/refill_baking?fqnt=M3lpZjN1djRpYjJm&utm_source=qr"
+      },
+      "visitNote": "新北三重甜點工作室，招牌是肉桂捲，目前只有外帶。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/refill-baking/logo.webp?v=dbc8b59c1b97303b",
+        "source": "https://www.threads.com/@refill_baking",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 refill_baking 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "latlng": {
+        "lat": 25.058427894155,
+        "lng": 121.49138882478
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E5%85%89%E6%98%8E%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新北市三重區菜寮里9鄰光明路36號"
     }
   ]
 }
