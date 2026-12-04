@@ -15363,7 +15363,11 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E8%88%88%E7%B4%85%E8%B1%86%E6%B9%AF&query_place_id=ChIJ779jY4SVbjQRKx5hht1DP_c",
       "coordinateNote": "Google 地圖商家圖釘：高興紅豆湯，嘉義市西區文化里中央第一商場82號",
-      "social": {},
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=100057497355967",
+        "instagram": "https://www.instagram.com/happiness_181023/",
+        "threads": "https://www.threads.com/@happiness_181023"
+      },
       "shopPhoto": {
         "url": "",
         "source": "https://www.facebook.com/%E9%AB%98%E8%88%88%E7%B4%85%E8%B1%86%E6%B9%AF-1871745009606800/?modal=admin_todo_tour",
