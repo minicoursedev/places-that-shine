@@ -15304,6 +15304,33 @@
         "checkedAt": "2026-12-04",
         "note": "官方帳號 kngbookstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       }
+    },
+    {
+      "id": "fu-you-kissa-xizhi",
+      "name": "蜉蝣喫茶（噴香水請不要摸貓）",
+      "address": "新北市汐止區福德里福德一路201巷12號一樓",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 25.0652962,
+        "lng": 121.635712
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E8%9C%89%E8%9D%A3%E5%96%AB%E8%8C%B6%EF%BC%88%E5%99%B4%E9%A6%99%E6%B0%B4%E8%AB%8B%E4%B8%8D%E8%A6%81%E6%91%B8%E8%B2%93%EF%BC%89/@25.0652962,121.635712,17z/data=!3m1!4b1!4m6!3m5!1s0x345d533908367f3b:0x462e87a62629c6de!8m2!3d25.0652962!4d121.635712!16s%2Fg%2F11y46xy7jd?entry=tts&g_ep=EgoyMDI2MTIwMi4wIOC7DCoASAFQAw%3D%3D&skid=960a7797-41a5-4b14-add5-cde394983c7a",
+      "coordinateNote": "Google 地圖商家圖釘，新北市汐止區福德里福德一路201巷12號一樓",
+      "social": {
+        "instagram": "https://www.instagram.com/pokeme520/",
+        "threads": "https://www.threads.com/@pokeme520"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/fu-you-kissa-xizhi/logo.webp?v=0af37e9676a56487",
+        "source": "https://www.threads.com/@pokeme520",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 pokeme520 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-04"
+      }
     }
   ]
 }
