@@ -1027,6 +1027,20 @@ body:has(.store-map-layout.is-showing-map) > :is(.site-header, .site-footer) {
   }
 }
 
+.store-map .store-event-place-marker {
+  display: grid;
+  place-items: center;
+  border: 2px solid white;
+  border-radius: 50%;
+  background: #395c70;
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 2px 6px #0005;
+}
+
+.store-event-place-popup p { margin: .4em 0; }
+
 .store-map .store-cluster {
   display: grid;
   place-items: center;

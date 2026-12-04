@@ -17,6 +17,7 @@
  * @property {StoreEventItineraryItem[]} [itinerary]
  * @property {string} [shareImageAlt]
  * @property {[number, number][]} [mapRoute] Road coordinates in latitude, longitude order.
+ * @property {{ name: string, coordinates: [number, number], address?: string, label?: string }[]} [mapPlaces]
  * @property {StoreEventMapArea[]} [mapAreas]
  * @property {{ name: string, storeIds: string[], closedLoop?: boolean }[]} groups
  */

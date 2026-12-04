@@ -594,6 +594,29 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
 
   const areaBounds = L.latLngBounds();
   const areas = new Map();
+  for (const place of event?.mapPlaces ?? []) {
+    if (!Array.isArray(place.coordinates) || place.coordinates.length !== 2
+      || !place.coordinates.every(Number.isFinite)) continue;
+    const pinLabel = element('span', '', place.label || '景');
+    const marker = L.marker(place.coordinates, {
+      title: place.name,
+      alt: place.name,
+      icon: L.divIcon({ className: 'store-event-place-marker', html: pinLabel, iconSize: [34, 34], iconAnchor: [17, 17] }),
+    }).addTo(map);
+    const popup = element('div', 'store-event-place-popup');
+    popup.append(element('strong', '', place.name));
+    if (place.address) {
+      popup.append(element('p', '', place.address));
+      const directions = element('a', '', '開啟導航');
+      directions.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.address)}`;
+      directions.target = '_blank';
+      directions.rel = 'noopener noreferrer';
+      popup.append(directions);
+    }
+    marker.bindPopup(popup);
+    marker.bindTooltip(place.name, { direction: 'top', offset: [0, -12] });
+    areaBounds.extend(place.coordinates);
+  }
   for (const {
     name, coordinates, color = '#74419c', fillColor = color, labelDirection = 'top', labelPosition,
   } of event?.mapAreas ?? []) {
