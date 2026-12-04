@@ -15516,6 +15516,35 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "jiachuan-luwei-keelung",
+      "name": "家傳加熱滷味",
+      "address": "基隆市七堵區南興路28號",
+      "addressSource": "https://www.facebook.com/p/%E5%AE%B6%E5%82%B3%E5%8A%A0%E7%86%B1%E6%BB%B7%E5%91%B3-100071985876027/",
+      "phone": "0922-617-360",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0975112,
+        "lng": 121.7144598
+      },
+      "coordinateSource": "https://www.google.com/maps?cid=10478815137913813878",
+      "coordinateNote": "Google 地圖「家傳加熱滷味」店家圖釘，與指定 Facebook 粉專的門牌及電話相符。",
+      "social": {
+        "facebook": "https://www.facebook.com/p/%E5%AE%B6%E5%82%B3%E5%8A%A0%E7%86%B1%E6%BB%B7%E5%91%B3-100071985876027/"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "說實在的不敢說這是世界上最好吃的滷味 但是咱家滷味會越嚼越香讓你允指回味.",
+      "shopPhoto": {
+        "url": "./media/library/jiachuan-luwei-keelung/logo.webp?v=4080259268163053",
+        "source": "https://www.facebook.com/p/%E5%AE%B6%E5%82%B3%E5%8A%A0%E7%86%B1%E6%BB%B7%E5%91%B3-100071985876027/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-05",
+        "note": "取自使用者提供的店家 Facebook 粉專頭像。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
