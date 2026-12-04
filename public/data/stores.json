@@ -14794,6 +14794,34 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "cangjiu-egg-pancake-taichung",
+      "name": "藏久手工蛋餅",
+      "category": "小吃",
+      "social": {
+        "threads": "https://www.threads.com/@malin200452",
+        "instagram": "https://www.instagram.com/malin200452/"
+      },
+      "visitNote": "藏久手工蛋餅——手工現做，溫暖藏心💛\n每個早晨，都從幸福的香氣開始。🍳\n🥚 純手工蛋餅｜嚴選鼎泰豐同款專用麵粉×自擀麵皮\n🌿 蔥油餅｜現擀現煎，酥香誘人\n☕ 古早味紅茶｜阿薩姆＋決明子＋紅糖膏，每日現煮回甘。",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/cangjiu-egg-pancake-taichung/logo.webp?v=e99da2f6159031e2",
+        "source": "https://www.threads.com/@malin200452",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 malin200452 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "verification": true,
+      "disabled": false,
+      "address": "臺中市北區育德里大德街82巷2號",
+      "latlng": {
+        "lat": 24.1584335,
+        "lng": 120.6788211
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%97%8F%E4%B9%85%E6%89%8B%E5%B7%A5%E8%9B%8B%E9%A4%85&query_place_id=ChIJ1XJeYAA9aTQRk4NiIH8U13M",
+      "coordinateNote": "Google 地圖門牌座標（圖釘標示）：藏久手工蛋餅，404臺中市北區育德里大德街82巷2號"
     }
   ]
 }
