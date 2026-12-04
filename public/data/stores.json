@@ -15245,6 +15245,37 @@
       "coordinateSource": "https://www.google.com/maps/place/%E8%87%BA%E5%8C%97%E5%B8%82%E5%85%A7%E6%B9%96%E5%8D%80%E5%85%A7%E6%B9%96%E8%B7%AF%E4%B8%80%E6%AE%B5737%E5%B7%B735%E8%99%9F/data=!4m6!3m5!1s0x3442ac63b933a1fd:0x487e4e4ca6c967a0!8m2!3d25.0798279!4d121.5787975!16s%2Fg%2F11nnks6rmk",
       "coordinateNote": "攤位位於 7-ELEVEN 港鑫門市前，座標取自內湖路一段737巷35號門牌。",
       "visitNote": "攤位位於 7-ELEVEN 港鑫門市前。"
+    },
+    {
+      "id": "hianlaubookstore",
+      "name": "現流冊店 hiān-lâu tsheh-tiàm",
+      "address": "臺北市大同區重慶北路二段70巷15號1樓",
+      "category": "書店",
+      "phone": "0972-366-526",
+      "latlng": {
+        "lat": 25.0561501,
+        "lng": 121.5131574
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E7%8F%BE%E6%B5%81%E5%86%8A%E5%BA%97%20hi%C4%81n-l%C3%A2u%20tsheh-ti%C3%A0m/data=!4m6!3m5!1s0x3442a9416875a941:0x919ab3e5b0247414!8m2!3d25.0561501!4d121.5131574!16s%2Fg%2F11jyhl5hxt",
+      "coordinateNote": "Google 地圖商家圖釘，臺北市大同區重慶北路二段70巷15號1樓",
+      "social": {
+        "website": "https://hianlaubookshop.com/",
+        "facebook": "https://www.facebook.com/hianlaubookstore",
+        "instagram": "https://www.instagram.com/hianlaubookstore",
+        "threads": "https://www.threads.net/@hianlaubookstore"
+      },
+      "visitNote": "一點台灣文學，一些獨立音樂。以「生鮮漁獲」為空間精神，日日捕捉本土的現流仔——台灣文化、文學、歷史、美學、音樂、電影、公共議題。店內也供應咖哩、咖啡與啤酒。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/hianlaubookstore/logo.webp?v=7e356551ddf36928",
+        "source": "https://www.threads.net/@hianlaubookstore",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 hianlaubookstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-04"
+      }
     }
   ]
 }
