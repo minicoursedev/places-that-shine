@@ -15106,6 +15106,25 @@
         "status": "unverified",
         "note": "本次來源未提供可查證的官方社群頭像。"
       }
+    },
+    {
+      "id": "gelisi-anan-wenshan",
+      "name": "葛莉絲的安安",
+      "address": "臺北市文山區萬興里新光路一段36號",
+      "category": "其它",
+      "phone": "02 2234 1418",
+      "latlng": {
+        "lat": 24.989567,
+        "lng": 121.5736209
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%91%9B%E8%8E%89%E7%B5%B2%E7%9A%84%E5%AE%89%E5%AE%89&query_place_id=ChIJ9dGHVHqqQjQR51oZPhKm0OA",
+      "coordinateNote": "Google 地圖商家圖釘：葛莉絲的安安，臺北市文山區萬興里新光路一段36號",
+      "social": {
+        "website": "http://white199207.pixnet.net/blog/post/69671973"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
