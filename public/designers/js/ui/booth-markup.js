@@ -48,14 +48,14 @@ function workHtml(w, index, name, profile, booth) {
   const video = safeUrl(w.video);
   const description = w.caption ? `<span class="bo-caption">${esc(w.caption)}</span>` : '';
   const path = designerWorkSharePath(booth.store, w.id, booth.id[0]);
-  const actions = `<div class="bo-work-actions"><a class="bo-work-detail" href="${esc(path)}">查看作品</a><button type="button" class="btn" data-share-work="${esc(path)}" data-work-designer="${esc(name)}" data-work-image="${esc(safeUrl(w.cover))}" data-work-label="${esc(label)}" aria-label="分享${esc(label)}" aria-haspopup="dialog" aria-controls="work-share-dialog">分享作品</button></div>`;
+  const actions = `<div class="bo-work-actions"><a class="bo-work-detail" href="${esc(path)}" data-click-label="查看作品" data-click-item="${esc(label)}" data-click-placement="設計師攤位">查看作品</a><button type="button" class="btn" data-click-label="分享作品" data-click-item="${esc(label)}" data-click-placement="設計師攤位" data-share-work="${esc(path)}" data-work-designer="${esc(name)}" data-work-image="${esc(safeUrl(w.cover))}" data-work-label="${esc(label)}" aria-label="分享${esc(label)}" aria-haspopup="dialog" aria-controls="work-share-dialog">分享作品</button></div>`;
   if (video) return `<li><div class="bo-work"><video controls playsinline preload="metadata" poster="${esc(safeUrl(w.cover))}" aria-label="${esc(label)}" style="display:block;width:100%;max-height:400px" src="${esc(video)}"></video>${description}</div>${actions}</li>`;
   const url = safeUrl(w.url);
   // Image alternative text is not a display title; only explicit captions appear below works.
   const cover = coverHtml(w.cover, label, w.width, w.height, { eager: profile && index === 0, thumbnail: w.thumbnail });
   const inner = `${cover}${description}`;
   return url
-    ? `<li><a class="bo-work" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>${actions}</li>`
+    ? `<li><a class="bo-work" href="${esc(url)}" target="_blank" rel="noopener" data-click-label="查看作品原始連結" data-click-item="${esc(label)}" data-click-placement="設計師攤位">${inner}</a>${actions}</li>`
     : `<li><span class="bo-work">${inner}</span>${actions}</li>`;
 }
 
@@ -133,7 +133,7 @@ export function boothHtml(booth, store, { profile = false, staticProfile = false
       ${genericLinks ? `<div class="bo-share bo-links" aria-label="通用連結">${genericLinks}</div>` : ''}
       <div class="bo-share">
         ${storeUrl ? `<a class="btn btn-primary" href="${esc(storeUrl)}" target="_blank" rel="noopener">看設計師</a>` : ''}
-        <button type="button" class="btn" data-share-designer="${esc(designerSharePath(booth.store, booth.id[0]))}" aria-haspopup="dialog" aria-controls="designer-share-dialog">分享設計師</button>
+        <button type="button" class="btn" data-click-label="分享設計師" data-click-item="${esc(name)}" data-click-placement="設計師攤位" data-share-designer="${esc(designerSharePath(booth.store, booth.id[0]))}" aria-haspopup="dialog" aria-controls="designer-share-dialog">分享設計師</button>
       </div>
     </div>`;
 }

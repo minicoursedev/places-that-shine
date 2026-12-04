@@ -3,7 +3,7 @@
 import { state, toast, findBoothIn } from '../state.js?v=20261031-yilan-zones';
 import { loadSearch, loadAisle, aisleOfBooth } from '../data.js?v=20261031-oshen-shop';
 import { goToBooth } from '../nav.js?v=20261031-oshen-shop';
-import { openBooth } from './booth.js?v=20261123-webp';
+import { openBooth } from './booth.js?v=20261204-clicks';
 import { thumbnailUrl, retryOriginal } from '../images.js';
 
 const PAGE = 60;
@@ -110,13 +110,13 @@ export function mountList(container) {
 
   function cardHtml(r) {
     const where = r.zone;
-    return `<article class="lc" data-id="${esc(r.id)}" data-category="${esc(r.zone)}">
+    return `<article class="lc" data-id="${esc(r.id)}" data-category="${esc(r.zone)}" data-click-label="查看攤位" data-click-item="${esc(r.store)}" data-click-placement="宜蘭市集列表">
       <div class="lc-heading"><span class="lc-logo lc-cv" aria-hidden="true"></span><h3 class="lc-name"><button type="button" class="lc-open">${esc(r.store)}</button></h3></div>
       <div class="lc-covers" aria-hidden="true"></div>
       <div class="lc-meta"><span class="lc-id mono">${esc(r.id)}</span>${r.type ? `<span class="lc-type">${esc(r.type)}</span>` : ''}</div>
       <p class="lc-owner">攤商 ${esc(r.owner)}</p>
       <p class="lc-zone">${esc(hallName(r.hall))}・${esc(where)}</p>
-      <button type="button" class="btn lc-go">看攤位</button>
+      <button type="button" class="btn lc-go" data-click-label="前往攤位">看攤位</button>
     </article>`;
   }
 

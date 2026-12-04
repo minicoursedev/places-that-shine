@@ -55,7 +55,7 @@ const fontText = [
       location.replace(target);
     } else {
       const analytics = document.createElement('script');
-      analytics.src = '/assets/analytics.js?v=20261019-content-group';
+      analytics.src = '/assets/analytics.js?v=20261204-clicks';
       document.head.appendChild(analytics);
     }
   </script>
@@ -79,7 +79,7 @@ const fontText = [
       <span class="hero-mark" aria-hidden="true">✦</span>
       <h1 id="home-title">{title}</h1>
       <p class="hero-quote">{quoteLead}<br />{quoteLine}</p>
-      <a class="hero-action" href="#explore">{actionLabel} <span aria-hidden="true">↓</span></a>
+      <a class="hero-action" href="#explore" data-click-label={actionLabel}>{actionLabel} <span aria-hidden="true">↓</span></a>
     </div>
   </section>
   <section id="explore" class="explore page-width" aria-labelledby="explore-title">
@@ -88,7 +88,7 @@ const fontText = [
       {entries.map(({ href, title, description, cover, coverAvif, width, height }) => {
         const Photo = coverAvif ? 'picture' : 'div';
         return (
-          <a class="entry" href={href}>
+          <a class="entry" href={href} data-click-label={title}>
             <Photo class="entry-photo">
               {coverAvif && <source type="image/avif" srcset={`/media/${coverAvif}`} />}
               <img src={`/media/${cover}`} width={width} height={height} alt="" />
@@ -101,7 +101,7 @@ const fontText = [
         );
       })}
     </div>
-    <a class="entry story-entry" href="/stories/">
+    <a class="entry story-entry" href="/stories/" data-click-label={storyTitle}>
       <span class="story-mark" aria-hidden="true">✦</span>
       <div class="entry-info">
         <div><h3>{storyTitle}</h3><p>{storyDescription}</p></div>
@@ -112,7 +112,7 @@ const fontText = [
 </SiteLayout>
 
 <style>
-  .hero-picture { position: absolute; inset: 0; }
+  .hero-picture { position: absolute; inset: 0; pointer-events: none; }
 
   .story-entry {
     flex-direction: row;

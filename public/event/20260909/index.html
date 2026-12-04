@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
 <head>
-<script src="/assets/analytics.js"></script>
+<script defer src="/assets/analytics.js?v=20261204-clicks"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI 說可以｜台南 AI 聚會「台南AI爽」2026/09/09 場次簡報</title>
@@ -810,6 +810,7 @@
     function nextSlide() {
       if (currentSlide < slides.length - 1) {
         currentSlide++;
+        window.minicourseTrackAction?.({ label: "切換投影片", item: String(currentSlide + 1), placement: "slides" });
         updateSlide();
       }
     }
@@ -817,6 +818,7 @@
     function prevSlide() {
       if (currentSlide > 0) {
         currentSlide--;
+        window.minicourseTrackAction?.({ label: "切換投影片", item: String(currentSlide + 1), placement: "slides" });
         updateSlide();
       }
     }

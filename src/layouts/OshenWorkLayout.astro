@@ -44,7 +44,7 @@ const structuredData = {
 <html lang="zh-Hant-TW">
 <head>
   <meta charset="utf-8" />
-  <script is:inline defer src="/assets/analytics.js?v=20261019-content-group"></script>
+  <script is:inline defer src="/assets/analytics.js?v=20261204-clicks"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{title}</title>
   <link rel="canonical" href={canonical} />
@@ -96,9 +96,9 @@ const structuredData = {
         </section>
         <div class="work-actions">
           <a class="btn btn-primary" data-work-booth href={firstHall.boothPath}>逛他的攤位 →</a>
-          <button class="btn" type="button" data-share-work={firstHall.sharePath} data-work-designer={designer.name} data-work-image={work.cover} data-work-label={label} aria-haspopup="dialog" aria-controls="work-share-dialog">分享這件作品</button>
+          <button class="btn" type="button" data-click-label="分享作品" data-click-item={`${designer.name}－${workTitle}`} data-click-placement="作品頁" data-share-work={firstHall.sharePath} data-work-designer={designer.name} data-work-image={work.cover} data-work-label={label} aria-haspopup="dialog" aria-controls="work-share-dialog">分享這件作品</button>
         </div>
-        {work.url && <a class="work-source" href={work.url} target="_blank" rel="noopener noreferrer">查看原始連結 ↗</a>}
+        {work.url && <a class="work-source" href={work.url} target="_blank" rel="noopener noreferrer" data-click-label="查看作品原始連結" data-click-item={`${designer.name}－${workTitle}`} data-click-placement="作品頁">查看原始連結 ↗</a>}
         <div class="work-more"><a class="work-market-link" href={firstHall.marketPath}>繼續逛市集 →</a></div>
       </div>
     </article>

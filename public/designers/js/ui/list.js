@@ -3,7 +3,7 @@
 import { state, toast, findBoothIn } from '../state.js';
 import { loadSearch, loadAisle, aisleOfBooth } from '../data.js?v=20261126-booth-order';
 import { goToBooth } from '../nav.js?v=20261127-hall-og';
-import { openBooth } from './booth.js?v=20261126-booth-order';
+import { openBooth } from './booth.js?v=20261204-clicks';
 import { thumbnailUrl, retryOriginal } from '../images.js';
 import { loadProducts } from '../products.js?v=20261126-vote-hall';
 import { designerPath, designerSharePath, designerWalkPath } from '../routes.js?v=20261126-vote-hall';
@@ -165,8 +165,8 @@ export function mountList(container) {
     const workCount = r.designer?.productsUrl ? 0 : r.booth.works.length;
     const hasWorks = Boolean(r.booth.works.length || r.designer?.productsUrl);
     const profileLabel = hasWorks ? '看作品' : '看介紹';
-    return `<article class="lc lc-designer" data-id="${esc(r.id)}">
-      <div class="lc-heading"><span class="lc-logo lc-cv" aria-hidden="true"${r.designer?.avatar ? '' : ' hidden'}></span><h3 class="lc-name"><a class="lc-open" href="${path}">${name}</a></h3></div>
+    return `<article class="lc lc-designer" data-id="${esc(r.id)}" data-click-label="查看設計師" data-click-item="${name}" data-click-placement="設計師列表" data-click-destination="${path}">
+      <div class="lc-heading"><span class="lc-logo lc-cv" aria-hidden="true"${r.designer?.avatar ? '' : ' hidden'}></span><h3 class="lc-name"><a class="lc-open" href="${path}" data-click-label="查看設計師" data-click-item="${name}" data-click-placement="設計師列表">${name}</a></h3></div>
       <div class="lc-meta">
         <span class="lc-id mono">${esc(r.id)}</span>
         <span class="lc-work-count"${workCount ? '' : ' hidden'}>${fmt(workCount)} 件作品</span>
@@ -175,8 +175,8 @@ export function mountList(container) {
       <p class="lc-zone">${esc(hallName(r.hall))}・${esc(r.zone)}</p>
       ${r.designer?.description ? `<p class="lc-intro">${esc(r.designer.description)}</p>` : ''}
       <div class="lc-actions">
-        <a class="btn btn-primary lc-profile" href="${path}" aria-label="${profileLabel} ${name}">${profileLabel}</a>
-        <button type="button" class="btn lc-walk" aria-label="去攤位 ${name}">去攤位</button>
+        <a class="btn btn-primary lc-profile" href="${path}" aria-label="${profileLabel} ${name}" data-click-label="查看設計師" data-click-item="${name}" data-click-placement="設計師列表">${profileLabel}</a>
+        <button type="button" class="btn lc-walk" aria-label="去攤位 ${name}" data-click-label="去攤位" data-click-item="${name}" data-click-placement="設計師列表" data-click-destination="${esc(designerWalkPath(r.id.split('-')[0], r.id))}">去攤位</button>
       </div>
       <div class="lc-covers" hidden></div>
     </article>`;

@@ -137,6 +137,9 @@ function player() {
 function stageCard(entry, videoPlayer) {
   const item = element('li', 'catalogue-card');
   const link = externalLink(entry.url, 'catalogue-card-link');
+  link.dataset.clickLabel = '開啟影片';
+  link.dataset.clickItem = entry.name;
+  link.dataset.clickPlacement = '舞台影片列表';
   const cover = element('div', 'catalogue-cover catalogue-cover-video');
   if (entry.image) cover.append(imageElement(entry.image));
   const play = element('span', 'catalogue-play');

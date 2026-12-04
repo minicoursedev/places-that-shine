@@ -29,6 +29,9 @@ export function bindNameplates(root, onOpen) {
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
         if (a.textContent !== store.name) a.textContent = store.name;
         a.dataset.booth = booth.id;
+        a.dataset.clickLabel = '查看設計師';
+        a.dataset.clickItem = store.name;
+        a.dataset.clickPlacement = '設計師走道';
         a.dataset.side = portrait.get(booth.id).side;
         a.style.setProperty('--portrait-x', portrait.get(booth.id).x);
         a.style.setProperty('--landscape-x', landscape.get(booth.id).x);

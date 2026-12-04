@@ -24,9 +24,9 @@ const siteKey = import.meta.env.PUBLIC_STORE_REPORT_TURNSTILE_SITE_KEY
       <form id="store-report" data-sitekey={siteKey} method="post" action="/api/reports" enctype="multipart/form-data">
         <fieldset class="choices">
           <legend>選一種推薦方式</legend>
-          <label><input name="kind" type="radio" value="url" checked /> 店家連結</label>
-          <label><input name="kind" type="radio" value="address" /> 店名＋地址</label>
-          <label><input name="kind" type="radio" value="photo" /> 店名＋照片</label>
+          <label><input name="kind" type="radio" data-click-label="選擇推薦方式" data-click-item="店家連結" value="url" checked /> 店家連結</label>
+          <label><input name="kind" type="radio" data-click-label="選擇推薦方式" data-click-item="店名與地址" value="address" /> 店名＋地址</label>
+          <label><input name="kind" type="radio" data-click-label="選擇推薦方式" data-click-item="店名與照片" value="photo" /> 店名＋照片</label>
         </fieldset>
         <label data-field="url">Google Maps 或店家社群連結
           <input name="sourceUrl" type="url" maxlength="2048" placeholder="https://" required />

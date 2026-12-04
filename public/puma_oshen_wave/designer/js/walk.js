@@ -4,7 +4,7 @@
 import { isVisited, toast } from './state.js';
 import { catFits, pickLine, praiseLine } from './cats.js?v=20261030-site-data';
 import { thumbnailUrl, retryOriginal } from './images.js';
-import { bindStageLabels, STAGE_AUTHOR, STAGE_EXIT_WIDTH, STAGE_SCREEN, STAGE_TITLE, STAGE_WIDTH } from '../../stage/walk-labels.js';
+import { bindStageLabels, STAGE_AUTHOR, STAGE_EXIT_WIDTH, STAGE_SCREEN, STAGE_TITLE, STAGE_WIDTH } from '../../stage/walk-labels.js?v=20261204-clicks';
 
 const FONT = '"Noto Sans TC", system-ui, -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif';
 const MONO = '"IBM Plex Mono", ui-monospace, Consolas, monospace';
@@ -41,7 +41,7 @@ function rng(s) {
 }
 
 export function createWalkView(canvas, {
-  onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onEnd = () => {},
+  onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onCanvasOpen = () => {}, onCanvasCreator = () => {}, onEnd = () => {},
   catContext = () => ({}), display = 'booth', visited = isVisited,
   opening = null, openingLabels = null, resolveStage = () => null, onFirstDraw = null,
 } = {}) {
@@ -1022,7 +1022,7 @@ export function createWalkView(canvas, {
     ptr = null;
     if (tap) {
       const creator = creatorAt(w.x, w.y);
-      if (creator) { stopAll(); onCreator(creator.b.id); kick(); return; }
+      if (creator) { stopAll(); onCanvasCreator(creator.b.id); onCreator(creator.b.id); kick(); return; }
       const kitty = catAt(w.x, w.y);
       if (kitty) { say(kitty); kick(); return; }
       const passer = chatter ? npcAt(w.x, w.y) : null;
@@ -1036,7 +1036,7 @@ export function createWalkView(canvas, {
         return;
       }
       const B = boothAt(w.x, w.y);
-      if (B) { target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
+      if (B) { onCanvasOpen(B.b.id); target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
     } else target = null;
     kick();
   }
@@ -1055,7 +1055,7 @@ export function createWalkView(canvas, {
     if (!canAct(e)) return;
     if (e.key === 'Enter') {
       const t = e.target;
-      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onOpen(nearId); }
+      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onCanvasOpen(nearId); onOpen(nearId); }
       return;
     }
     const k = keyOf(e);

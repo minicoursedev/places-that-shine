@@ -2,7 +2,7 @@
 // World: a horizontal aisle in world units. N booths on top (poster stand, table, cloth), S booths below (table seen from
 // above, covers lying flat). Redraws only while something moves or an image arrives.
 import { EXIT_W, DESIGNER_BOOTH_WIDTH, NAMEPLATE_WIDTH, NORTH_NAME_Y, placeIslands, southNameY } from './walk-layout.js';
-import { bindNameplates } from './walk-nameplates.js?v=20261125-hall-routes';
+import { bindNameplates } from './walk-nameplates.js?v=20261204-clicks';
 import { isVisited, toast } from './state.js';
 import { catFits, pickLine, praiseLine } from './cats.js?v=20261030-site-data';
 import { thumbnailUrl, retryOriginal } from './images.js';
@@ -39,7 +39,7 @@ function rng(s) {
   };
 }
 
-export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onEnd = () => {}, catContext = () => ({}), display = 'booth', visited = isVisited, nameplates = null, omitNameplates = false, onFirstDraw = null, opening = null } = {}) {
+export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onCanvasOpen = () => {}, onCanvasCreator = () => {}, onEnd = () => {}, catContext = () => ({}), display = 'booth', visited = isVisited, nameplates = null, omitNameplates = false, onFirstDraw = null, opening = null } = {}) {
   const palette = opening?.palette || getComputedStyle(document.documentElement);
   const color = name => palette.getPropertyValue(name).trim();
   const INK = color('--ink');
@@ -1024,7 +1024,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
         return;
       }
       const creator = creatorAt(w.x, w.y);
-      if (creator) { stopAll(); onCreator(creator.b.id); kick(); return; }
+      if (creator) { stopAll(); onCanvasCreator(creator.b.id); onCreator(creator.b.id); kick(); return; }
       const kitty = catAt(w.x, w.y);
       if (kitty) { say(kitty); kick(); return; }
       const ex = exitAt(w.x, w.y);
@@ -1036,7 +1036,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
         return;
       }
       const B = boothAt(w.x, w.y);
-      if (B) { target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
+      if (B) { onCanvasOpen(B.b.id); target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
     } else target = null;
     kick();
   }
@@ -1055,7 +1055,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
     if (!canAct(e)) return;
     if (e.key === 'Enter') {
       const t = e.target;
-      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onOpen(nearId); }
+      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onCanvasOpen(nearId); onOpen(nearId); }
       return;
     }
     const k = keyOf(e);

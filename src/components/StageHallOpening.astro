@@ -26,11 +26,11 @@ const properties = [
       return (
         <div data-booth={video.boothId} data-stage-id={video.id} class:list={[{ 'is-near': index === 0 }]} style={`--scene-booth-x:${x}`}>
           {video.video.poster && (
-            <a class="stage-scene-poster" href={links.video} aria-label={video.title} tabindex="-1"
+            <a class="stage-scene-poster" href={links.video} aria-label={video.title} tabindex="-1" data-click-label="開啟影片" data-click-item={video.title} data-click-placement="舞台走道"
               style={`--stage-poster:url(${JSON.stringify(video.video.poster)})`}></a>
           )}
-          <a class="stage-scene-title" href={links.video}>{video.title}</a>
-          {video.creator && <a class="stage-scene-author" href={links.author}>{video.creator}</a>}
+          <a class="stage-scene-title" href={links.video} data-click-label="開啟影片" data-click-item={video.title} data-click-placement="舞台走道">{video.title}</a>
+          {video.creator && <a class="stage-scene-author" href={links.author} data-click-label="查看作者社群" data-click-item={video.creator} data-click-placement="舞台走道">{video.creator}</a>}
         </div>
       );
     })}

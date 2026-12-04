@@ -30,7 +30,7 @@ const entries = category ? storyEntries.filter(entry => entry.category === categ
       </nav>
       <div class="story-list" id="story-list">
         {entries.map(entry => (
-          <article class="index-entry" id={entry.id} aria-labelledby={`${entry.id}-title`}>
+          <article class="index-entry" id={entry.id} aria-labelledby={`${entry.id}-title`} data-click-item={entry.title} data-click-placement="故事列表">
             <p class="index-kind">
               {entry.category !== 'media' && <span class="index-category">{storyCategories[entry.category]}</span>}
               {entry.type}

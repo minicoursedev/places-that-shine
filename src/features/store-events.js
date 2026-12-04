@@ -36,6 +36,8 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
         const row = document.createElement('li');
         const link = document.createElement('a');
         link.href = storeEventPath(event.id);
+        link.dataset.clickLabel = '查看店家行程';
+        link.dataset.clickItem = event.id;
         link.textContent = event.name;
         row.append(link);
         return row;

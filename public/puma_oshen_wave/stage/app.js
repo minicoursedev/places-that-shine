@@ -1,4 +1,4 @@
-import { createWalkView } from '../designer/js/walk.js?v=20261125-stage-openings';
+import { createWalkView } from '../designer/js/walk.js?v=20261204-clicks';
 import { wireFloatingNav } from '../designer/js/floating-nav.js';
 import { toast } from '../designer/js/state.js';
 import { loadCatalogue, createPublicShowcase } from './data.js?v=20261125-stage-halls';
@@ -238,6 +238,10 @@ function renderList() {
     const card = make('article', undefined, 'video-card');
     const poster = make('button', undefined, 'video-poster');
     poster.type = 'button';
+    poster.dataset.clickLabel = '開啟影片';
+    poster.dataset.clickItem = stage.title;
+    poster.dataset.clickPlacement = '舞台影片列表';
+    poster.dataset.clickDestination = stageVideoPath(stage.id);
     poster.setAttribute('aria-label', `觀看 ${stage.title}`);
     if (stage.video.poster) {
       const image = document.createElement('img');
@@ -247,9 +251,16 @@ function renderList() {
     }
     poster.addEventListener('click', () => openStage(stage));
     const watch = make('button', '觀看影片', 'btn btn-primary');
+    watch.dataset.clickLabel = '開啟影片';
+    watch.dataset.clickItem = stage.title;
+    watch.dataset.clickPlacement = '舞台影片列表';
+    watch.dataset.clickDestination = stageVideoPath(stage.id);
     watch.type = 'button'; watch.addEventListener('click', () => openStage(stage));
     const creator = make('p', undefined, 'muted creator-meta');
     const profile = make('button', stage.creator, 'creator-name');
+    profile.dataset.clickLabel = '查看作者社群';
+    profile.dataset.clickItem = stage.creator;
+    profile.dataset.clickPlacement = '舞台影片列表';
     profile.type = 'button'; profile.setAttribute('aria-label', `查看 ${stage.creator} 的社群連結`);
     profile.addEventListener('click', () => openCreator(stage));
     creator.append(profile);
@@ -270,6 +281,10 @@ function renderMap() {
         const stage = byBooth.get(booth.id);
         const button = make('button', undefined, `plan-stage${visited.has(stage.id) ? ' is-visited' : ''}`);
         button.type = 'button';
+        button.dataset.clickLabel = '前往舞台';
+        button.dataset.clickItem = stage.title;
+        button.dataset.clickPlacement = '舞台地圖';
+        button.dataset.clickDestination = stageHallPath(hallId, { mode: 'walk', aisle: aisle.code, booth: booth.id });
         button.append(make('b', booth.id), make('span', stage.title));
         button.addEventListener('click', () => {
           goToAisle(index, { boothId: booth.id, navigate: true });
@@ -334,6 +349,14 @@ async function boot() {
   const busy = () => dialog.open || creatorDialog.open || mode !== 'walk';
   walk = createWalkView($('walk-canvas'), {
     display: 'stage', visited: id => visited.has(byBooth.get(id)?.id),
+    onCanvasOpen: id => {
+      const stage = byBooth.get(id);
+      if (!busy() && stage) window.minicourseTrackAction?.({ label: '選取舞台影片', item: stage.title, placement: '舞台走道', destination: stageVideoPath(stage.id) });
+    },
+    onCanvasCreator: id => {
+      const stage = byBooth.get(id);
+      if (!busy() && stage) window.minicourseTrackAction?.({ label: '查看作者社群', item: stage.creator, placement: '舞台走道' });
+    },
     openingLabels: $('stage-nameplates'),
     resolveStage: id => byBooth.get(id),
     onFirstDraw: () => $('stage-walk').removeAttribute('data-stage-opening'),
@@ -341,6 +364,11 @@ async function boot() {
       nearId = id;
       $('btn-watch').disabled = !id;
       $('btn-watch').textContent = id ? '觀看影片' : '靠近舞台看影片';
+      const stage = byBooth.get(id);
+      $('btn-watch').dataset.clickLabel = '開啟影片';
+      $('btn-watch').dataset.clickItem = stage?.title || '';
+      $('btn-watch').dataset.clickPlacement = '舞台走道';
+      $('btn-watch').dataset.clickDestination = stage ? stageVideoPath(stage.id) : '';
     },
     onOpen: id => { if (!busy()) openStage(byBooth.get(id)); },
     onCreator: id => { if (!busy()) openCreator(byBooth.get(id)); },

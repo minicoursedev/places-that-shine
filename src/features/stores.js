@@ -38,6 +38,7 @@ function localPhotoUrl(value) {
 function externalLink(label, url, name) {
   const link = element('a', 'store-link', `${label} ↗`);
   link.href = url.href;
+  link.dataset.clickLabel = label;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   link.setAttribute('aria-label', `${name}的${label}（在新分頁開啟）`);
@@ -78,7 +79,8 @@ function createStorePhotoViewer(dialog, onOpen, onClose) {
     (event.key === 'ArrowLeft' ? previous : next).click();
   });
 
-  return (photos, selected) => {
+  return (photos, selected, storeId) => {
+    dialog.dataset.clickItem = storeId;
     track.replaceChildren(...photos.map((photo, index) => {
       const slide = element('figure', 'store-photo-slide');
       const image = element('img');
@@ -98,7 +100,7 @@ function createStorePhotoViewer(dialog, onOpen, onClose) {
   };
 }
 
-function renderStoreGallery(photos, openPhotos) {
+function renderStoreGallery(photos, openPhotos, storeId) {
   const gallery = element('section', 'store-gallery');
   gallery.setAttribute('aria-label', '店家照片');
   const header = element('div', 'store-gallery-heading');
@@ -108,6 +110,7 @@ function renderStoreGallery(photos, openPhotos) {
   for (const [index, photo] of photos.entries()) {
     const thumb = element('button', 'store-gallery-thumb');
     thumb.type = 'button';
+    thumb.dataset.clickLabel = '放大店家照片';
     thumb.setAttribute('aria-label', `放大${photo.alt}`);
     thumb.setAttribute('aria-haspopup', 'dialog');
     thumb.setAttribute('aria-controls', 'store-photo-viewer');
@@ -118,7 +121,7 @@ function renderStoreGallery(photos, openPhotos) {
     image.draggable = false;
     image.src = photo.url.href;
     thumb.append(image, element('span', 'store-gallery-caption', photo.caption ?? photo.alt));
-    thumb.addEventListener('click', () => openPhotos(photos, index));
+    thumb.addEventListener('click', () => openPhotos(photos, index, storeId));
     track.append(thumb);
   }
 
@@ -176,6 +179,7 @@ function renderVisitRecords(records, name) {
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos } = shop;
   const card = element(tag, 'store-card');
+  card.dataset.clickItem = id;
   const summary = element('div', 'store-summary');
   const text = element('div', 'store-text');
   const type = category === '洋流服務站' && serviceType
@@ -184,6 +188,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   const heading = element('h3', 'store-name');
   const profile = element('a', '', name);
   profile.href = storePath(id);
+  profile.dataset.clickLabel = '查看店家';
   if (onSelect) profile.addEventListener('click', onSelect);
   heading.append(profile);
   text.append(element('p', 'store-category', type), heading);
@@ -252,7 +257,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   }
   if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name));
   if (links.childElementCount) card.append(links);
-  if (photos.length) card.append(renderStoreGallery(photos, openPhotos));
+  if (photos.length) card.append(renderStoreGallery(photos, openPhotos, id));
   return card;
 }
 
@@ -262,11 +267,14 @@ function labelField(label, field) {
   return wrapper;
 }
 
-function setOptions(select, allLabel, values) {
-  select.replaceChildren(new Option(allLabel, ''));
-  for (const value of [...new Set(values)].filter(Boolean).sort(compareText)) {
-    select.add(new Option(value, value));
-  }
+function setOptions(select, allLabel, values, destinationFor) {
+  const options = ['', ...[...new Set(values)].filter(Boolean).sort(compareText)].map(value => {
+    const option = new Option(value || allLabel, value);
+    option.dataset.clickItem = value || allLabel;
+    if (destinationFor) option.dataset.clickDestination = destinationFor(value);
+    return option;
+  });
+  select.replaceChildren(...options);
 }
 
 function loadAsset(tag, url) {
@@ -287,7 +295,7 @@ function loadAsset(tag, url) {
   });
 }
 
-function createStorePin(L, shop, largeServiceMarkers, stopNumber) {
+function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber) {
   const artwork = shop.mapMarker;
   const photo = largeServiceMarkers && !stopNumber ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
@@ -329,12 +337,13 @@ function createStorePin(L, shop, largeServiceMarkers, stopNumber) {
   }
   return {
     badge,
-    icon: L.divIcon({ html: badge, className: 'store-marker', iconSize: size, iconAnchor: [size[0] / 2, size[1]] }),
+    icon: new ClickIcon({ clickLabel: '選取店家標記', clickItem: shop.id, html: badge, className: 'store-marker', iconSize: size, iconAnchor: [size[0] / 2, size[1]] }),
   };
 }
 
 function createStoreSheet(panel, container, renderStoreDetails, mobile, onClose) {
   const sheet = element('section', 'store-sheet');
+  sheet.dataset.clickPlacement = 'store_sheet';
   sheet.hidden = true;
   sheet.setAttribute('aria-labelledby', 'store-sheet-title');
   const toolbar = element('div', 'store-sheet-toolbar');
@@ -439,6 +448,7 @@ function createStoreSheet(panel, container, renderStoreDetails, mobile, onClose)
     open(shop, marker, badge, trigger) {
       selected?.badge?.classList.remove('is-selected');
       selected = { marker, badge, trigger };
+      sheet.dataset.clickItem = shop.id;
       badge?.classList.add('is-selected');
       const card = renderStoreDetails(shop);
       card.querySelector('.store-name').id = 'store-sheet-title';
@@ -488,6 +498,8 @@ function createMapLandmarkPicker(directory, areas, onChoose) {
     const item = element('li');
     const option = element('button', 'store-map-landmark-option');
     option.type = 'button';
+    option.dataset.clickLabel = '選取地圖景區';
+    option.dataset.clickItem = name;
     const swatch = element('span', 'store-map-landmark-swatch');
     swatch.style.backgroundColor = point.options.fillColor;
     swatch.setAttribute('aria-hidden', 'true');
@@ -582,6 +594,16 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       basemapUnavailable();
     }
   });
+  // Leaflet can recreate or reuse the outer, keyboard-focusable marker element.
+  class ClickIcon extends L.DivIcon {
+    createIcon(oldIcon) {
+      const icon = super.createIcon(oldIcon);
+      icon.dataset.clickLabel = this.options.clickLabel;
+      if (this.options.clickItem) icon.dataset.clickItem = this.options.clickItem;
+      else delete icon.dataset.clickItem;
+      return icon;
+    }
+  }
   const mapRoute = event?.mapRoute ?? [];
   const hasMapRoute = mapRoute.length > 1;
   const connectedGroups = !hasMapRoute && event?.connectMarkers ? event.groups : [];
@@ -601,9 +623,10 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     const marker = L.marker(place.coordinates, {
       title: place.name,
       alt: place.name,
-      icon: L.divIcon({ className: 'store-event-place-marker', html: pinLabel, iconSize: [34, 34], iconAnchor: [17, 17] }),
+      icon: new ClickIcon({ clickLabel: '選取景點標記', clickItem: place.name, className: 'store-event-place-marker', html: pinLabel, iconSize: [34, 34], iconAnchor: [17, 17] }),
     }).addTo(map);
     const popup = element('div', 'store-event-place-popup');
+    popup.dataset.clickItem = place.name;
     popup.append(element('strong', '', place.name));
     if (place.address) {
       popup.append(element('p', '', place.address));
@@ -716,7 +739,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       const label = element('span', '', String(count));
       label.setAttribute('aria-label', `${count} 間店家，點擊展開`);
       label.title = `${count} 間店家，點擊展開`;
-      return L.divIcon({
+      return new ClickIcon({
+        clickLabel: '展開店家群組',
         className: 'store-cluster',
         html: label,
         iconSize: [44, 44],
@@ -796,7 +820,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         if (!position) continue;
         const stopNumber = walkStops?.get(shop.id)?.number;
         const label = stopNumber ? `第 ${stopNumber} 站・${shop.name}` : shop.name;
-        const { badge, icon } = createStorePin(L, shop, category === '洋流服務站', stopNumber);
+        const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber);
         const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id });
         if (shop.id === focusId) center = marker.getLatLng();
         marker.on('add', () => {
@@ -805,6 +829,10 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           button.onkeydown = event => {
             if (event.key !== 'Enter' && event.key !== ' ') return;
             event.preventDefault();
+            // The DOM click below is synthetic; record the user's keyboard activation once.
+            if (event.isTrusted) window.minicourseTrackAction?.({
+              label: button.dataset.clickLabel, item: shop.id, placement: 'store_map',
+            });
             button.click();
           };
         });
@@ -901,11 +929,14 @@ export async function mountStores(root) {
   search.placeholder = '輸入店名或地址';
   search.autocomplete = 'off';
   const city = element('select', 'store-input');
+  city.dataset.clickLabel = '篩選縣市';
   const category = element('select', 'store-input');
+  category.dataset.clickLabel = '篩選店別';
   setOptions(city, '全部縣市', []);
   setOptions(category, '全部店別', []);
   const filterToggle = element('button', 'store-action store-filter-toggle', '篩選');
   filterToggle.type = 'button';
+  filterToggle.dataset.clickLabel = '店家篩選';
   filterToggle.setAttribute('aria-controls', 'store-filters');
   filterToggle.setAttribute('aria-expanded', 'false');
   const filters = element('div', 'store-filters');
@@ -926,10 +957,12 @@ export async function mountStores(root) {
   modes.append(listMode, mapMode);
   const tools = element('div', 'store-tools');
   tools.id = 'store-tools';
+  tools.dataset.clickPlacement = 'store_tools';
   tools.append(controls, modes);
   tools.append(...directory.querySelectorAll('.store-static-directory, .store-category-directory'));
 
   const toolbar = element('div', 'store-toolbar');
+  toolbar.dataset.clickPlacement = 'store_toolbar';
   toolbar.classList.toggle('is-event-toolbar', Boolean(pageEventId));
   toolbar.setAttribute('role', 'group');
   toolbar.setAttribute('aria-label', pageEventId ? '活動功能' : '店家功能');
@@ -952,6 +985,7 @@ export async function mountStores(root) {
   pageAction.setAttribute('aria-haspopup', 'dialog');
   pageAction.setAttribute('aria-controls', pageEventId ? shareDialog.id : aboutDialog.id);
   const locateButton = element('button', 'store-toolbar-locate');
+  locateButton.dataset.clickLabel = '定位';
   const locateLabel = element('span', 'store-location-label', '定位');
   const locateIcon = element('span', 'store-locate-icon');
   locateIcon.setAttribute('aria-hidden', 'true');
@@ -979,6 +1013,7 @@ export async function mountStores(root) {
   const list = element('ul', 'store-results');
   list.setAttribute('role', 'list');
   const listPanel = element('div', 'store-list-panel');
+  listPanel.dataset.clickPlacement = 'store_list';
   listPanel.append(list, more);
   const mapPanel = element('div', 'store-map-panel');
   const sortCenterButton = element('button', 'store-action store-sort-center', '依地圖中心排序');
@@ -987,6 +1022,7 @@ export async function mountStores(root) {
   const locationStatus = element('p', 'store-location-status');
   locationStatus.setAttribute('role', 'status');
   const mapElement = element('div', 'store-map');
+  mapElement.dataset.clickPlacement = 'store_map';
   mapElement.setAttribute('aria-label', '店家位置');
   const mapMessage = element('p', 'store-map-status');
   mapMessage.setAttribute('role', 'status');
@@ -1246,6 +1282,11 @@ export async function mountStores(root) {
     syncFullscreenScroll();
   }
 
+  function syncListDestination(profile) {
+    if (mobile.matches) delete profile.dataset.clickDestination;
+    else profile.dataset.clickDestination = ''; // A normal desktop click opens the sheet in place.
+  }
+
   function showMore() {
     const batch = listMatches.slice(shown, shown + PAGE_SIZE).map(shop => {
       const card = renderStore(shop, openShare, openPhotos, 'li', event => {
@@ -1255,6 +1296,7 @@ export async function mountStores(root) {
         const trigger = event.currentTarget;
         if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
       });
+      syncListDestination(card.querySelector('.store-name a'));
       return addWalkRecord(card, shop, false);
     });
 
@@ -1327,8 +1369,13 @@ export async function mountStores(root) {
           searchText: `${normalize(shop.name)} ${address}`,
         };
       });
+      for (const link of introduction?.querySelectorAll('a[data-event-store]') ?? []) {
+        if (stores.some(shop => shop.id === link.dataset.eventStore)) link.dataset.clickDestination = '';
+        else delete link.dataset.clickDestination;
+      }
       setOptions(city, '全部縣市', stores.map(shop => shop.city));
-      setOptions(category, '全部店別', stores.map(shop => shop.category));
+      setOptions(category, '全部店別', stores.map(shop => shop.category),
+        pageEventId ? undefined : value => value ? storeCategoryPath(value) : '/stores/');
       category.value = activeCategory;
       search.disabled = city.disabled = category.disabled = listMode.disabled = mapMode.disabled = false;
       filterToggle.disabled = false;
@@ -1417,6 +1464,7 @@ export async function mountStores(root) {
   mapElement.addEventListener('pointerdown', cancelAutomaticLocation, { capture: true, once: true });
   mapElement.addEventListener('keydown', cancelAutomaticLocation, { capture: true, once: true });
   mobile.addEventListener('change', () => {
+    list.querySelectorAll('.store-name a').forEach(syncListDestination);
     storeSheet.close();
     syncFullscreenScroll();
     if (!mobile.matches && !showingMap) void showMap();

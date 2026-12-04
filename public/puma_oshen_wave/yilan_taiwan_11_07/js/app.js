@@ -1,17 +1,17 @@
 // Boot and wiring: header, dock, walk view, dialogs, list and map pages, routes (#/walk/<aisle or booth>, #/list, #/map).
 import { setFullscreenScroll } from '/js/fullscreen-scroll.js?v=1';
-import { state, on, emit, visitedCount, toast } from './state.js?v=20261031-yilan-zones';
+import { state, on, emit, visitedCount, toast, findBoothIn } from './state.js?v=20261031-yilan-zones';
 import { loadIndex, aisleOfBooth, loadBoothForDesigner } from './data.js?v=20261031-oshen-shop';
 import { goToAisle } from './nav.js?v=20261031-oshen-shop';
-import { createWalkView } from './walk.js?v=20261101-landscape-row';
-import { openBooth } from './ui/booth.js?v=20261123-webp';
+import { createWalkView } from './walk.js?v=20261204-clicks';
+import { openBooth } from './ui/booth.js?v=20261204-clicks';
 import { mountMap } from './ui/map.js?v=20261127-document-scroll';
-import { mountList } from './ui/list.js?v=20261127-document-scroll';
+import { mountList } from './ui/list.js?v=20261204-clicks';
 import { loadSchedule, isClosed, closeTagText, msLeft, lastOpenLabel } from './schedule.js?v=20261031-yilan-zones';
 import { loadCats, loadChatter } from './cats.js?v=20261031-yilan-zones';
 import { showClosed } from './ui/closed.js?v=20261031-yilan-zones';
 
-import { designerRoot, updateDesignerMetadata, resolveDesignerRoute } from './routes.js?v=20261031-profile-route';
+import { designerRoot, designerPath, updateDesignerMetadata, resolveDesignerRoute } from './routes.js?v=20261031-profile-route';
 
 const $ = id => document.getElementById(id);
 const BOOTH_ID = /^[A-Z]\d{2}-\d{2}$/;
@@ -110,11 +110,22 @@ async function boot() {
   // the walk view keeps walking to a tapped booth; don't let it open things over a dialog or behind the list
   const busy = () => !!document.querySelector('dialog[open]') || $('stage-walk').hidden;
   walk = createWalkView($('walk-canvas'), {
+    onCanvasOpen: id => {
+      if (busy()) return;
+      const booth = findBoothIn(state.aisle, id);
+      if (!booth) return;
+      window.minicourseTrackAction?.({ label: '選取攤位', item: state.aisle.stores[booth.store]?.name || id, placement: '宜蘭市集走道', destination: designerPath(booth.store) });
+    },
     onNear: id => {
       state.nearBooth = id;
       const btn = $('btn-browse');
       btn.disabled = !id;
       btn.textContent = id ? `逛 ${id} 這攤` : '靠近即可認識攤商';
+      const booth = findBoothIn(state.aisle, id);
+      btn.dataset.clickLabel = '查看攤位';
+      btn.dataset.clickItem = booth ? state.aisle.stores[booth.store]?.name || id : '';
+      btn.dataset.clickPlacement = '宜蘭市集走道';
+      btn.dataset.clickDestination = booth ? designerPath(booth.store) : '';
       emit('near', { boothId: id });
     },
     onOpen: id => { if (!busy()) openBooth(id); },

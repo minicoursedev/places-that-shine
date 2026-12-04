@@ -41,7 +41,7 @@ const shareImage = new URL(oshenHall.image, Astro.site);
     redirectLegacyMarket().then(redirected => {
       if (redirected) return;
       const analytics = document.createElement('script');
-      analytics.src = '/assets/analytics.js?v=20261019-content-group';
+      analytics.src = '/assets/analytics.js?v=20261204-clicks';
       document.head.appendChild(analytics);
     });
     window.addEventListener('hashchange', redirectLegacyMarket);

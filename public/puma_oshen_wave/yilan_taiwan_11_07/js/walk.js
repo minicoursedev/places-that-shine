@@ -49,7 +49,7 @@ function rng(s) {
   };
 }
 
-export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onEnd = () => {}, catContext = () => ({}), display = 'booth', visited = isVisited } = {}) {
+export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, onCreator = () => {}, onCanvasOpen = () => {}, onCanvasCreator = () => {}, onEnd = () => {}, catContext = () => ({}), display = 'booth', visited = isVisited } = {}) {
   // The compact layout halves the aisle depth without squashing the booths or people.
   // Give the lower booth the same 56-unit logo as the upper booth by
   // moving its front up and using a shorter upper number panel.
@@ -1001,7 +1001,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
     ptr = null;
     if (tap) {
       const creator = creatorAt(w.x, w.y);
-      if (creator) { stopAll(); onCreator(creator.b.id); kick(); return; }
+      if (creator) { stopAll(); onCanvasCreator(creator.b.id); onCreator(creator.b.id); kick(); return; }
       const kitty = catAt(w.x, w.y);
       if (kitty) { say(kitty); kick(); return; }
       const passer = chatter ? npcAt(w.x, w.y) : null;
@@ -1015,7 +1015,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
         return;
       }
       const B = boothAt(w.x, w.y);
-      if (B) { target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
+      if (B) { onCanvasOpen(B.b.id); target = frontOf(B); pending = B.b.id; goal = B.b.id; } else target = clampWalk(w);
     } else target = null;
     kick();
   }
@@ -1034,7 +1034,7 @@ export function createWalkView(canvas, { onNear = () => {}, onOpen = () => {}, o
     if (!canAct(e)) return;
     if (e.key === 'Enter') {
       const t = e.target;
-      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onOpen(nearId); }
+      if ((t === canvas || t === document.body || t === document.documentElement) && nearId) { e.preventDefault(); onCanvasOpen(nearId); onOpen(nearId); }
       return;
     }
     const k = keyOf(e);

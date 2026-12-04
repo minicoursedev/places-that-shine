@@ -1,18 +1,18 @@
 // Exhibition navigation, walk view, dialogs and alternate views.
 import { setFullscreenScroll } from '/js/fullscreen-scroll.js?v=1';
-import { state, on, emit, visitedCount, toast } from './state.js';
+import { state, on, emit, visitedCount, toast, findBoothIn } from './state.js';
 import { loadIndex, aisleOfBooth, loadBoothForDesigner, isOshenHall } from './data.js?v=20261126-booth-order';
 import { goToAisle } from './nav.js?v=20261127-hall-og';
-import { createWalkView } from './walk.js?v=20261125-hall-routes';
+import { createWalkView } from './walk.js?v=20261204-clicks';
 import { wireFloatingNav } from './floating-nav.js';
-import { openBooth } from './ui/booth.js?v=20261127-hall-og';
+import { openBooth } from './ui/booth.js?v=20261204-clicks';
 import { mountMap } from './ui/map.js?v=20261127-document-scroll';
-import { mountList } from './ui/list.js?v=20261127-document-scroll';
+import { mountList } from './ui/list.js?v=20261204-clicks';
 import { loadSchedule, isClosed, closeTagText, msLeft, lastOpenLabel } from './schedule.js?v=20261030-site-data';
 import { loadCats, loadChatter } from './cats.js?v=20261030-site-data';
 import { showClosed } from './ui/closed.js';
 
-import { designerHallRoot, designerViewPath, designerWalkPath, hallPageForPath, updateDesignerMetadata, resolveDesignerRoute } from './routes.js?v=20261127-hall-og';
+import { designerHallRoot, designerViewPath, designerWalkPath, designerPath, designerSharePath, hallPageForPath, updateDesignerMetadata, resolveDesignerRoute } from './routes.js?v=20261127-hall-og';
 import { legacyDesignerDestination } from './legacy-entry.js?v=20261126-vote-hall';
 
 const $ = id => document.getElementById(id);
@@ -130,12 +130,25 @@ async function boot() {
   const busy = () => !!document.querySelector('dialog[open]') || $('stage-walk').hidden;
   walk = createWalkView($('walk-canvas'), {
     nameplates: $('designer-nameplates'),
+    onCanvasOpen: id => {
+      if (busy()) return;
+      const booth = findBoothIn(state.aisle, id);
+      const designer = booth && state.aisle.stores[booth.store];
+      if (!booth) return;
+      window.minicourseTrackAction?.({ label: '選取設計師攤位', item: designer?.name || id, placement: '設計師走道', destination: designer?.primaryHall === id[0] ? designerPath(booth.store) : designerSharePath(booth.store, id[0]) });
+    },
     onFirstDraw: () => $('stage-walk').removeAttribute('data-opening'),
     onNear: id => {
       state.nearBooth = id;
       const btn = $('btn-browse');
       btn.disabled = !id;
       btn.textContent = id ? `逛 ${id} 這攤` : '靠近即可認識設計師';
+      const booth = findBoothIn(state.aisle, id);
+      const designer = booth && state.aisle.stores[booth.store];
+      btn.dataset.clickLabel = '查看設計師';
+      btn.dataset.clickItem = designer?.name || id || '';
+      btn.dataset.clickPlacement = '設計師走道';
+      btn.dataset.clickDestination = booth ? (designer?.primaryHall === id[0] ? designerPath(booth.store) : designerSharePath(booth.store, id[0])) : '';
       emit('near', { boothId: id });
     },
     onOpen: id => { if (!busy()) openBooth(id); },

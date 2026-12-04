@@ -18,7 +18,7 @@ const aisles = hall?.aisles.filter(aisle => activeAisle === hall.aisles[0].code 
       {aisle.islands.flatMap(island => island.booths).map(booth => {
         const store = aisle.stores[booth.store];
         const link = store.primaryHall === hallCode ? designerPath(store.id) : designerSharePath(store.id, hallCode);
-        return <a href={link} data-booth={booth.id} data-side={portrait.get(booth.id).side}
+        return <a href={link} data-booth={booth.id} data-side={portrait.get(booth.id).side} data-click-label="查看設計師" data-click-item={store.name} data-click-placement="設計師走道"
           style={`--portrait-x:${portrait.get(booth.id).x};--landscape-x:${landscape.get(booth.id).x}`}
         >{store.name}</a>;
       })}

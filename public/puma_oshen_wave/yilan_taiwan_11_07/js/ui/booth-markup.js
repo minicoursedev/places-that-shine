@@ -108,7 +108,7 @@ export function boothHtml(booth, store, { hideOshenStores = false } = {}) {
       ${storeUrl ? `<a class="btn btn-primary" href="${esc(storeUrl)}" target="_blank" rel="noopener">看攤位</a>` : ''}
       <div class="bo-share">
         ${shopUrl ? `<a class="btn" href="${esc(shopUrl)}">看看地圖</a>` : ''}
-        <button type="button" class="btn" data-share-booth="${esc(designerBoothUrl(booth.store))}" aria-haspopup="dialog" aria-controls="booth-share-dialog">分享攤位</button>
+        <button type="button" class="btn" data-click-label="分享攤位" data-click-item="${esc(name)}" data-click-placement="宜蘭市集攤位" data-share-booth="${esc(designerBoothUrl(booth.store))}" aria-haspopup="dialog" aria-controls="booth-share-dialog">分享攤位</button>
         <span class="bo-share-status muted" role="status"></span>
       </div>
     </div>`;

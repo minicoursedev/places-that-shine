@@ -127,8 +127,8 @@ const structuredData = {
     <script is:inline type="application/ld+json" set:html={serializeStructuredData(structuredData)} />
   </Fragment>
 
-  <article class="store-profile page-width" aria-labelledby="shop-name">
-    <nav class="store-breadcrumb" aria-label="麵包屑導覽">
+  <article data-click-placement="store_profile" data-click-item={store.id} class="store-profile page-width" aria-labelledby="shop-name">
+    <nav data-click-placement="store_breadcrumb" class="store-breadcrumb" aria-label="麵包屑導覽">
       <a href={mapUrl}><span aria-hidden="true">←</span> 回到地圖</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{name}</span>
@@ -152,7 +152,7 @@ const structuredData = {
         <div class="store-social-links">
           {socialLinks.map(({ label, icon, url }) => (
             <a class="store-social-link" href={url.href} target="_blank" rel="noopener noreferrer"
-              aria-label={`${name}的${label}（在新分頁開啟）`} title={label}>
+              data-click-label={label} aria-label={`${name}的${label}（在新分頁開啟）`} title={label}>
               <img src={`/designers/assets/buttons/${icon}`} width="20" height="20" alt="" />
             </a>
           ))}

@@ -34,13 +34,13 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     <h1 id="stores-title" tabindex="-1">{title}</h1>
     {event && !compactControls && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
     {hasIntroduction && (
-      <details id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
+      <details data-click-placement="store_event_intro" id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
         <summary>{isWalk ? '活動詳細' : '活動資訊'}</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
         {event.introduction && (
           <p class="store-event-description">{Array.isArray(event.introduction)
             ? event.introduction.map(part => typeof part === 'string' ? part : (
-                <a href={storePath(part.storeId)} data-event-store={part.storeId}>{part.text}</a>
+                <a href={storePath(part.storeId)} data-event-store={part.storeId} data-click-item={part.storeId} data-click-label="查看店家">{part.text}</a>
               ))
             : event.introduction}</p>
         )}
@@ -49,7 +49,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
           <ol class="walk-stops" aria-label="原文散步紀錄">
             {event.itinerary.map(({ item, description, storeId }) => (
               <li>
-                {storeId ? <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId}>{item}</a> : item}
+                {storeId ? <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId} data-click-item={storeId} data-click-label="查看店家">{item}</a> : item}
                 <p>{description}</p>
               </li>
             ))}
@@ -68,12 +68,12 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
                 <tr>
                   <th scope="row">
                     {storeId ? (
-                      <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId}>{item}</a>
+                      <a class="store-itinerary-item" href={storePath(storeId)} data-event-store={storeId} data-click-item={storeId} data-click-label="查看店家">{item}</a>
                     ) : places?.length ? (
                       places.map(({ name }, placeIndex) => (
                         <>
                           {placeIndex > 0 && '、'}
-                          <button class="store-itinerary-item" type="button" aria-haspopup="dialog" aria-controls={itineraryPlaceId(rowIndex, placeIndex)}>{name}</button>
+                          <button data-click-label="查看行程景點" data-click-item={name} class="store-itinerary-item" type="button" aria-haspopup="dialog" aria-controls={itineraryPlaceId(rowIndex, placeIndex)}>{name}</button>
                         </>
                       ))
                     ) : item}
@@ -93,9 +93,9 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
         {hasGroups && (
           <label class="store-event-group">
             活動分組
-            <select class="store-input">
-              <option value="">全部分組</option>
-              {event.groups.map(group => <option value={group.name}>{group.name}</option>)}
+            <select class="store-input" data-click-label="選取活動分組">
+              <option value="" data-click-item="全部分組">全部分組</option>
+              {event.groups.map(group => <option value={group.name} data-click-item={group.name}>{group.name}</option>)}
             </select>
           </label>
         )}
@@ -126,11 +126,11 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     directions.searchParams.set('api', '1');
     directions.searchParams.set('destination', `${place.address} ${place.name}`);
     return (
-      <dialog id={id} class="store-info-dialog store-itinerary-place" aria-labelledby={`${id}-title`}>
+      <dialog id={id} data-click-placement="store_event_place" data-click-item={place.name} class="store-info-dialog store-itinerary-place" aria-labelledby={`${id}-title`}>
         <h2 id={`${id}-title`}>{place.name}</h2>
         <p class="store-itinerary-address">{place.address}</p>
         <p>{place.description}</p>
-        {place.phone && <p><a href={`tel:${place.phone}`}>{place.phone}</a></p>}
+        {place.phone && <p><a href={`tel:${place.phone}`} data-click-label="撥打電話">{place.phone}</a></p>}
         <div class="store-itinerary-actions">
           <a class="store-action" href={directions.href} target="_blank" rel="noopener noreferrer">導航 ↗</a>
           <a class="store-action" href={place.sourceUrl} target="_blank" rel="noopener noreferrer">更多資訊 ↗</a>
@@ -161,7 +161,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     <p>若網站已允許，請到裝置的「定位服務」允許瀏覽器使用位置。調整後回到地圖，再按「定位」。</p>
   </section>
   <StoreShareDialog />
-  <dialog id="store-photo-viewer" class="store-photo-viewer" aria-label="全螢幕店家照片">
+  <dialog data-click-placement="store_photos" id="store-photo-viewer" class="store-photo-viewer" aria-label="全螢幕店家照片">
     <div class="store-photo-track" aria-label="店家照片"></div>
     <button class="store-photo-control store-photo-close" type="button" aria-label="關閉照片" autofocus>×</button>
     <button class="store-photo-control store-photo-previous" type="button" aria-label="上一張照片" data-photo-previous>‹</button>
@@ -184,12 +184,12 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     </nav>
   </noscript>}
   {category && (
-    <details class="store-static-directory">
+    <details class="store-static-directory" data-click-placement="store_category_list">
       <summary>{category}清單（{categoryStores.length} 家）</summary>
       <ul class="store-results" aria-label={`${category}清單`}>
         {categoryStores.map(store => (
-          <li class="store-card" data-shop-id={store.id}>
-            <h2 class="store-name"><a href={storePath(store.id)}>{store.name}</a></h2>
+          <li class="store-card" data-shop-id={store.id} data-click-item={store.id}>
+            <h2 class="store-name"><a href={storePath(store.id)} data-click-label="查看店家">{store.name}</a></h2>
             <p class="store-address">{store.address}</p>
           </li>
         ))}

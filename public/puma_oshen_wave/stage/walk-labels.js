@@ -36,6 +36,9 @@ function buildLabel(stage, booth, centerX) {
     screen.tabIndex = -1;
     screen.setAttribute('aria-label', stage.title);
     screen.href = links.video;
+    screen.dataset.clickLabel = '開啟影片';
+    screen.dataset.clickItem = stage.title;
+    screen.dataset.clickPlacement = '舞台走道';
     screen.style.setProperty('--stage-poster', `url(${JSON.stringify(stage.video.poster)})`);
     wrapper.append(screen);
   }
@@ -43,11 +46,17 @@ function buildLabel(stage, booth, centerX) {
   const title = document.createElement('a');
   title.className = 'stage-scene-title';
   label(title, stage.title, links.video);
+  title.dataset.clickLabel = '開啟影片';
+  title.dataset.clickItem = stage.title;
+  title.dataset.clickPlacement = '舞台走道';
   wrapper.append(title);
   if (stage.creator) {
     const author = document.createElement('a');
     author.className = 'stage-scene-author';
     label(author, stage.creator, links.author);
+    author.dataset.clickLabel = '查看作者社群';
+    author.dataset.clickItem = stage.creator;
+    author.dataset.clickPlacement = '舞台走道';
     wrapper.append(author);
   }
   return wrapper;

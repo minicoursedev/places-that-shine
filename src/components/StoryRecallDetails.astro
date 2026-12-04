@@ -152,7 +152,7 @@ const stageColumns = [
             <tr class:list={['recall-case-summary', { 'party-start': index > 0 && affiliation.order !== recallCases[index - 1].affiliation.order }]}>
               <td>{affiliation.party}</td>
               <th scope="row">
-                <button class="recall-case-toggle" type="button" aria-controls={detailId} aria-expanded="false">
+                <button class="recall-case-toggle" type="button" aria-controls={detailId} aria-expanded="false" data-click-label="查看罷免案" data-click-item={name} data-click-placement="罷免案總覽">
                   {name}<span aria-hidden="true"></span>
                 </button>
               </th>

@@ -27,6 +27,8 @@ export function createStoreShare(dialog) {
   return async ({ id, name }, eventPath = '') => {
     const current = ++generation;
     const url = new URL(eventPath || storePath(id), location.origin);
+    dialog.dataset.clickPlacement = eventPath ? 'store_event_share' : 'store_share';
+    dialog.dataset.clickItem = id;
     subject = eventPath ? '活動' : '店家';
     title.textContent = `分享${subject}`;
     image.alt = `${subject}連結 QR Code`;
