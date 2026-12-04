@@ -15182,6 +15182,35 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "toy-for-fun-kaohsiung",
+      "name": "勵志書局玩具店",
+      "address": "高雄市三民區三民街173號",
+      "category": "選物雜貨",
+      "latlng": {
+        "lat": 22.6355766,
+        "lng": 120.2919453
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E5%8B%B5%E5%BF%97%E6%9B%B8%E5%B1%80/data=!4m6!3m5!1s0x346e046134299e73:0x62a64a313b0929d8!8m2!3d22.6355766!4d120.2919453!16s%2Fg%2F1pp2wzwjp",
+      "coordinateNote": "Google 地圖商家圖釘，高雄市三民區三民街173號",
+      "phone": "07-2215446",
+      "social": {
+        "instagram": "https://www.instagram.com/toy_for_fun",
+        "facebook": "https://www.facebook.com/toystore"
+      },
+      "visitNote": "販售玩具車，也可留車。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/toy-for-fun-kaohsiung/logo.webp?v=409189923dfcf580",
+        "source": "https://www.facebook.com/toystore",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；勵志書局 玩具店. A Toy Store | Kaohsiung ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 718。"
+      }
     }
   ]
 }
