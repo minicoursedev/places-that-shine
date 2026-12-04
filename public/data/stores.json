@@ -15054,6 +15054,33 @@
         "checkedAt": "2026-12-04",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；ELIZ 艾立思 | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 640 × 640。"
       }
+    },
+    {
+      "id": "bucciaratica-coffee-neihu",
+      "name": "布夏拉提咖啡",
+      "address": "臺北市內湖區紫星里康寧路一段76號",
+      "category": "咖啡廳",
+      "phone": "02 8792 9722",
+      "latlng": {
+        "lat": 25.0798622,
+        "lng": 121.5925028
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B8%83%E5%A4%8F%E6%8B%89%E6%8F%90%E5%92%96%E5%95%A1&query_place_id=ChIJlW9WvI2sQjQRGQKoJmNl_1s",
+      "coordinateNote": "Google 地圖商家圖釘：布夏拉提咖啡，臺北市內湖區紫星里康寧路一段76號",
+      "social": {
+        "facebook": "https://www.facebook.com/bucciaratica/?locale=zh_TW"
+      },
+      "shopPhoto": {
+        "url": "./media/library/bucciaratica-coffee-neihu/logo.webp?v=094ab33da5be8da9",
+        "source": "https://www.facebook.com/bucciaratica/?locale=zh_TW",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；布夏拉提；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-04"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
