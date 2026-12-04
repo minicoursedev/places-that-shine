@@ -14767,6 +14767,33 @@
         "checkedAt": "2026-12-04",
         "note": "官方帳號 toufa_maruko.5588 的 hd_profile_pic_versions；來源 320 × 320，本站頭像 256 × 256。"
       }
+    },
+    {
+      "id": "meitian-breakfast-hsinchu",
+      "name": "每天都要吃早餐",
+      "address": "新竹市東區東山里東山街85號",
+      "category": "小吃",
+      "phone": "03 575 0393",
+      "latlng": {
+        "lat": 24.7976983,
+        "lng": 120.9785576
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%AF%8F%E5%A4%A9%E9%83%BD%E8%A6%81%E5%90%83%E6%97%A9%E9%A4%90&query_place_id=ChIJGXRRUeY1aDQRSRZx8N61PWM",
+      "coordinateNote": "Google 地圖商家圖釘：每天都要吃早餐，新竹市東區東山里東山街85號",
+      "social": {
+        "facebook": "https://www.facebook.com/frogfishhouse/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/meitian-breakfast-hsinchu/logo.webp?v=4f698dd91f61f18b",
+        "source": "https://www.facebook.com/frogfishhouse/",
+        "platform": "facebook",
+        "status": "verified",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；每天都要吃早餐 | Hsinchu ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。",
+        "checkedAt": "2026-12-04"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
