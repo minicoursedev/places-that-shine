@@ -15351,6 +15351,29 @@
       "social": {
         "website": "https://www.ohsnow.com.tw/"
       }
+    },
+    {
+      "id": "gaoxing-red-bean-soup-chiayi",
+      "name": "高興紅豆湯",
+      "address": "嘉義市西區文化里中央第一商場82號",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 23.4792161,
+        "lng": 120.4492285
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E8%88%88%E7%B4%85%E8%B1%86%E6%B9%AF&query_place_id=ChIJ779jY4SVbjQRKx5hht1DP_c",
+      "coordinateNote": "Google 地圖商家圖釘：高興紅豆湯，嘉義市西區文化里中央第一商場82號",
+      "social": {},
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/%E9%AB%98%E8%88%88%E7%B4%85%E8%B1%86%E6%B9%AF-1871745009606800/?modal=admin_todo_tour",
+        "platform": "facebook",
+        "status": "unverified",
+        "note": "Google 地圖的高興紅豆湯商家頁將此 Facebook 頁面列為官方網站；尚未取得可驗證的個人檔案頭像。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
