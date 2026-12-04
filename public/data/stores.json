@@ -15081,6 +15081,31 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "shoe-repair-king-donghu",
+      "name": "修鞋王 東湖店",
+      "address": "臺北市內湖區東湖里東湖路119巷49弄6號1樓",
+      "category": "日常生活",
+      "serviceType": "修鞋",
+      "phone": "0918 015 855",
+      "latlng": {
+        "lat": 25.069967,
+        "lng": 121.6172277
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%BF%AE%E9%9E%8B%E7%8E%8B+%E6%9D%B1%E6%B9%96%E5%BA%97&query_place_id=ChIJj4KQJy-tQjQR74cGA1u0tsM",
+      "coordinateNote": "Google 地圖商家圖釘：修鞋王 東湖店，臺北市內湖區東湖里東湖路119巷49弄6號1樓",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "note": "本次來源未提供可查證的官方社群頭像。"
+      }
     }
   ]
 }
