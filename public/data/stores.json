@@ -15428,6 +15428,35 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E5%85%89%E6%98%8E%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：新北市三重區菜寮里9鄰光明路36號"
+    },
+    {
+      "id": "milestone-sc-tainan",
+      "name": "Bella ｜邁進肌力體能空間｜台南教練",
+      "address": "台南市東區東興路145號",
+      "category": "日常生活",
+      "serviceType": "肌力體能訓練",
+      "social": {
+        "instagram": "https://www.instagram.com/milestone_bella/",
+        "threads": "https://www.threads.com/@milestone_bella"
+      },
+      "verification": true,
+      "disabled": false,
+      "giftStatus": "可能有小物",
+      "visitNote": "做一個善良強壯ê Tâi-oân lâng\ngóa ê tiàm 🫶\n邁進肌力體能空間",
+      "shopPhoto": {
+        "url": "./media/library/milestone-sc-tainan/logo.webp?v=b53c2cbcfa939b2b",
+        "source": "https://www.threads.com/@milestone_bella",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 milestone_bella 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "latlng": {
+        "lat": 22.993063944759,
+        "lng": 120.22911633772
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E6%9D%B1%E8%88%88%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺南市東區東明里11鄰東興路145號"
     }
   ]
 }
