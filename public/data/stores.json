@@ -15276,6 +15276,34 @@
         "note": "官方帳號 hianlaubookstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
         "checkedAt": "2026-12-04"
       }
+    },
+    {
+      "id": "kngbookstore",
+      "name": "書房有光",
+      "address": "臺北市大同區重慶北路三段25巷26號",
+      "category": "書店",
+      "latlng": {
+        "lat": 25.0644969,
+        "lng": 121.5148021
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E6%9B%B8%E6%88%BF%E6%9C%89%E5%85%89/data=!4m6!3m5!1s0x3442a929f055f9ff:0xf4c96fd0c668feb6!8m2!3d25.0644969!4d121.5148021!16s%2Fg%2F11yg0097cr",
+      "coordinateNote": "Google 地圖商家圖釘，臺北市大同區重慶北路三段25巷26號",
+      "social": {
+        "facebook": "https://www.facebook.com/p/%E6%9B%B8%E6%88%BF%E6%9C%89%E5%85%89-Kng-Bookstore-61578237282822/",
+        "instagram": "https://www.instagram.com/kngbookstore/",
+        "threads": "https://www.threads.com/@kngbookstore"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/kngbookstore/logo.webp?v=1dbf6b0a5209cd8c",
+        "source": "https://www.threads.com/@kngbookstore",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 kngbookstore 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
     }
   ]
 }
