@@ -15022,6 +15022,34 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "eliz-tainan-chongren",
+      "name": "王乃蓉Alice",
+      "address": "台南市東區崇仁街8號",
+      "category": "日常生活",
+      "phone": "06-2692299",
+      "social": {
+        "threads": "https://www.threads.com/@niu_niu_mom"
+      },
+      "visitNote": "訂製傢俱｜軟裝佈置",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/eliz-tainan-chongren/logo.webp?v=3550ba11c7bcb877",
+        "source": "https://www.threads.com/@niu_niu_mom",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 niu_niu_mom 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-04"
+      },
+      "latlng": {
+        "lat": 22.984389856567,
+        "lng": 120.22233951085
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E5%B4%87%E4%BB%81%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺南市東區龍山里5鄰崇仁街8號"
     }
   ]
 }
