@@ -14822,6 +14822,206 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%97%8F%E4%B9%85%E6%89%8B%E5%B7%A5%E8%9B%8B%E9%A4%85&query_place_id=ChIJ1XJeYAA9aTQRk4NiIH8U13M",
       "coordinateNote": "Google 地圖門牌座標（圖釘標示）：藏久手工蛋餅，404臺中市北區育德里大德街82巷2號"
+    },
+    {
+      "id": "lee-taiwan-yatai-honten",
+      "name": "李さんの台湾名物屋台 本店",
+      "address": "日本愛知県名古屋市中区大須３丁目３５−１０",
+      "addressCountry": "JP",
+      "category": "小吃",
+      "latlng": {
+        "lat": 35.1584318,
+        "lng": 136.9038132
+      },
+      "addressSource": "https://shop.lees-taiwan-kitchen.com/p/00001",
+      "coordinateSource": "https://www.google.com/maps?cid=16458392111315984638",
+      "coordinateNote": "Google 地圖商家「李さんの台湾名物屋台」的圖釘。",
+      "phone": "+81 52-251-8992",
+      "social": {
+        "website": "https://shop.lees-taiwan-kitchen.com/",
+        "instagram": "https://www.instagram.com/leestaiwankitchen/",
+        "threads": "https://www.threads.com/@leestaiwankitchen"
+      },
+      "visitNote": "我是李承泰，一個過氣演員，25年前來日本不小心開了這一家鹹酥雞店，我愛台灣，我是台灣雞光🇹🇼",
+      "shopPhoto": {
+        "url": "./media/library/lee-taiwan-yatai-honten/logo.webp?v=454017a735a59866",
+        "status": "verified",
+        "source": "https://www.threads.com/@leestaiwankitchen",
+        "platform": "threads",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 leestaiwankitchen 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "lee-taiwan-yatai-banshoji",
+      "name": "李さんの台湾名物屋台 万松寺通り店",
+      "address": "日本愛知県名古屋市中区大須３丁目２９−２２",
+      "addressCountry": "JP",
+      "category": "小吃",
+      "latlng": {
+        "lat": 35.1588851,
+        "lng": 136.9046755
+      },
+      "addressSource": "https://shop.lees-taiwan-kitchen.com/p/00001",
+      "coordinateSource": "https://www.google.com/maps?cid=8824456964422415651",
+      "coordinateNote": "Google 地圖商家「李さんの台湾名物屋台 万松寺通り店」的圖釘。",
+      "phone": "+81 52-228-6007",
+      "social": {
+        "website": "https://shop.lees-taiwan-kitchen.com/",
+        "instagram": "https://www.instagram.com/leestaiwankitchen/",
+        "threads": "https://www.threads.com/@leestaiwankitchen"
+      },
+      "visitNote": "我是李承泰，一個過氣演員，25年前來日本不小心開了這一家鹹酥雞店，我愛台灣，我是台灣雞光🇹🇼",
+      "shopPhoto": {
+        "url": "./media/library/lee-taiwan-yatai-banshoji/logo.webp?v=454017a735a59866",
+        "status": "verified",
+        "source": "https://www.threads.com/@leestaiwankitchen",
+        "platform": "threads",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 leestaiwankitchen 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "lee-taiwan-yatai-shintenchi",
+      "name": "李さんの台湾名物屋台 新天地通店",
+      "address": "日本愛知県名古屋市中区大須３丁目３０−９３",
+      "addressCountry": "JP",
+      "category": "小吃",
+      "latlng": {
+        "lat": 35.1601487,
+        "lng": 136.9052237
+      },
+      "addressSource": "https://shop.lees-taiwan-kitchen.com/p/00001",
+      "coordinateSource": "https://www.google.com/maps?cid=7081069068557580443",
+      "coordinateNote": "Google 地圖商家「李さんの台湾名物屋台 新天地通店」的圖釘。",
+      "phone": "+81 52-242-6889",
+      "social": {
+        "website": "https://shop.lees-taiwan-kitchen.com/",
+        "instagram": "https://www.instagram.com/leestaiwankitchen/",
+        "threads": "https://www.threads.com/@leestaiwankitchen"
+      },
+      "visitNote": "我是李承泰，一個過氣演員，25年前來日本不小心開了這一家鹹酥雞店，我愛台灣，我是台灣雞光🇹🇼",
+      "shopPhoto": {
+        "url": "./media/library/lee-taiwan-yatai-shintenchi/logo.webp?v=454017a735a59866",
+        "status": "verified",
+        "source": "https://www.threads.com/@leestaiwankitchen",
+        "platform": "threads",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 leestaiwankitchen 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "chuka-seitaigo-higashinakano",
+      "name": "中華 西太后",
+      "address": "日本東京都中野区東中野１丁目５８−８ タキカワ東中野ビル",
+      "addressCountry": "JP",
+      "category": "正餐",
+      "latlng": {
+        "lat": 35.7059795,
+        "lng": 139.6833846
+      },
+      "addressSource": "https://tabelog.com/tokyo/A1319/A131901/13099096/",
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF+%E8%A5%BF%E5%A4%AA%E5%90%8E&query_place_id=ChIJzdu8qkjzGGARtNtuH7TI88Q",
+      "coordinateNote": "Google Maps 商家卡內的商家圖釘，已核對店名及街道門牌。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "shinchinmi-ikebukuro",
+      "name": "新珍味",
+      "address": "日本東京都豊島区西池袋１丁目２３−４ １F",
+      "addressCountry": "JP",
+      "category": "正餐",
+      "latlng": {
+        "lat": 35.7320332,
+        "lng": 139.7099917
+      },
+      "addressSource": "https://tabelog.com/tokyo/A1305/A130501/13062526/",
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%8F%8D%E5%91%B3&query_place_id=ChIJzXqs3l2NGGAR1osvft2TPKE",
+      "coordinateNote": "Google Maps 商家卡內的商家圖釘，已核對店名及街道門牌。",
+      "phone": "+81-3-3985-0734",
+      "social": {
+        "website": "https://tabelog.com/tokyo/A1305/A130501/13062526/"
+      },
+      "visitNote": "台獨教父-史明 所創始的店\n不定期會舉辦關於台灣獨立的論壇等。\n台灣獨立愛好者之聖地巡禮。\n本棟頂樓已變成史明文物館，紀念著台獨教父畢生在新珍味頂樓撰寫\"台灣四百年史\"的出版歷程。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "iff-coffee-roastery-aoyama",
+      "name": "iff coffee roastery aoyama",
+      "address": "日本東京都港区南青山４丁目５−８",
+      "addressCountry": "JP",
+      "category": "咖啡廳",
+      "latlng": {
+        "lat": 35.6653988,
+        "lng": 139.7201432
+      },
+      "addressSource": "https://iffcoffee.com/ja",
+      "coordinateSource": "https://maps.app.goo.gl/kQf3XVBGvFHeFFC68",
+      "coordinateNote": "官網提供的 Google Maps 連結指向 iff coffee roastery aoyama。核對南青山4-5-8 與商家卡的圖釘，Google Place ID 為 ChIJDXuh-sKLGGAR9MCPWmSLpIw。",
+      "social": {
+        "website": "https://iffcoffee.com/",
+        "instagram": "https://www.instagram.com/iff.coffee/",
+        "threads": "https://www.threads.com/@iff.coffee"
+      },
+      "visitNote": "在東京南青山自家烘焙咖啡，提供台灣阿里山與其他產地的咖啡豆、手沖咖啡和義式特調。",
+      "shopPhoto": {
+        "url": "./media/library/iff-coffee-roastery-aoyama/logo.webp?v=da9ab61453d9b026",
+        "status": "verified",
+        "source": "https://www.threads.com/@iff.coffee",
+        "platform": "threads",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 iff.coffee 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "the-arte-clinic",
+      "name": "The Arte Clinic（ジ・アルテクリニック）",
+      "address": "日本東京都新宿区西新宿５丁目５−１ ザ・パークハウス西新宿タワー60 2階",
+      "addressCountry": "JP",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 35.6937642,
+        "lng": 139.6865111
+      },
+      "addressSource": "https://arte-clinic.com/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9",
+      "coordinateSource": "https://www.google.com/maps?cid=3496307618267011942",
+      "coordinateNote": "Google Maps 的 The Arte Clinic 商家卡列出西新宿5-5-1 大樓二樓，與院方交通頁一致。採用商家圖釘，Google Place ID 為 ChIJK192dBjzGGARZhtMLEFhhTA。",
+      "phone": "+81 3-6300-4551",
+      "email": "info@arte-clinic.com",
+      "social": {
+        "website": "https://arte-clinic.com/",
+        "instagram": "https://www.instagram.com/thearteclinic/",
+        "threads": "https://www.threads.com/@thearteclinic"
+      },
+      "visitNote": "東京西新宿的美容皮膚科、皮膚科及美容內科診所，設於西新宿塔樓 60 的二樓。",
+      "serviceType": "診所",
+      "shopPhoto": {
+        "url": "./media/library/the-arte-clinic/logo.webp?v=b752cd083749ad7d",
+        "status": "verified",
+        "source": "https://www.threads.com/@thearteclinic",
+        "platform": "threads",
+        "checkedAt": "2026-12-04",
+        "note": "官方帳號 thearteclinic 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
