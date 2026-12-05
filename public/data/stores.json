@@ -11479,7 +11479,20 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E9%9B%AA%E7%8F%88%E7%90%B2%E5%BA%97+Shira+Yuki&query_place_id=ChIJ-fZVq491bjQRWdCRKMOxs_A",
       "coordinateNote": "Google 地圖商家圖釘：白雪珈琲店 Shira Yuki，700臺南市中西區赤嵌街31之1號",
-      "addressSource": "使用者指定"
+      "addressSource": "使用者指定",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "recordedAt": "2026-12-05T09:57:21Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgkAY0-kr5R",
+          "excerpt": "台南-白雪咖啡 \n在市區又不是市區的巷子裡\n開闊乾淨的老宅咖啡\n在落地窗把陽光撒進進來\n\n讓海綿寶寶陪著你吃飯\n\n就舊城區市中心的超棒地理\n很適合辦10~20人的小活動\n\n來啊，來咖啡廰吃咖哩飯\n在配一口焙茶牛乳",
+          "photo": {
+            "url": "/media/library/shirayuki-coffee/visit-dgkay0-kr5r.webp",
+            "alt": "夜間白雪珈琲店的黃色發光招牌。"
+          }
+        }
+      ]
     },
     {
       "id": "rockonelong-rw",
