@@ -15608,6 +15608,31 @@
         "checkedAt": "2026-12-05",
         "note": "官方帳號 ladyscat.cat 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
       }
+    },
+    {
+      "id": "lulalei-tw",
+      "name": "🎵滷啦咧🫧",
+      "address": "新北市新莊區新豐街29號",
+      "addressSource": "https://www.threads.com/@lulalei.tw",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.034118147869,
+        "lng": 121.44800130747
+      },
+      "coordinateSource": "https://github.com/zhengda/taiwan-address-data/blob/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E6%96%B0%E8%B1%90%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新北市新莊區全安里16鄰新豐街29號。",
+      "openingHours": {
+        "status": "verified",
+        "text": "12:00–14:15、16:30–21:30；週六店休。"
+      },
+      "social": {
+        "threads": "https://www.threads.com/@lulalei.tw",
+        "instagram": "https://www.instagram.com/lulalei.tw/"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "漢方香料 × 台式加熱滷味\n偶爾搞烏龍，滷味絕不馬虎！",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
