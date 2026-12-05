@@ -13,6 +13,7 @@
  * @property {string[]} [sharedStoreIds] Existing directory stores included alongside an independent catalogue.
  * @property {{ name: string, links: { label: string, href: string }[] }} [person]
  * @property {{ storeId: string, scale: number }[]} [standaloneMarkers] Store pins that remain outside clusters.
+ * @property {{ storeId: string, scale: number }[]} [portraitMarkers] Store pins with a scaled portrait that can participate in clusters.
  * @property {boolean} [connectMarkers]
  * @property {number} [disableClusteringAtZoom] Use 0 to show individual markers at every zoom.
  * @property {boolean} [compactControls] Put the introduction toggle by the groups and the return link in the bottom toolbar.

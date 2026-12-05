@@ -359,17 +359,17 @@ function loadAsset(tag, url) {
   });
 }
 
-function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, standaloneScale) {
+function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, portraitScale) {
   const artwork = shop.mapMarker;
-  const photo = (largeServiceMarkers || standaloneScale) && !stopNumber ? localPhotoUrl(artwork?.image) : null;
+  const photo = (largeServiceMarkers || portraitScale) && !stopNumber ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
-  const badgeClass = photo ? (isArtwork && !standaloneScale ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
+  const badgeClass = photo ? (isArtwork && !portraitScale ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
   badge.classList.toggle('is-unverified', shop.verification === false);
 
-  const width = standaloneScale ? 34 * standaloneScale : photo ? artwork.width : 34;
-  const height = standaloneScale ? width : photo ? artwork.height : 40;
-  const scale = isArtwork && !standaloneScale ? .56 : 1;
+  const width = portraitScale ? 34 * portraitScale : photo ? artwork.width : 34;
+  const height = portraitScale ? width : photo ? artwork.height : 40;
+  const scale = isArtwork && !portraitScale ? .56 : 1;
   const size = [width * scale, height * scale];
   badge.style.width = `${size[0]}px`;
   badge.style.height = `${size[1]}px`;
@@ -813,8 +813,12 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
   actions.addTo(map);
   if (areas.size) map.on('moveend resize', scheduleAreaLabels);
 
-  const markers = L.markerClusterGroup({
+  // Keep service-office pins and clusters below ordinary store markers.
+  const serviceMarkerPane = 'store-service-marker-pane';
+  map.createPane(serviceMarkerPane).style.zIndex = '590';
+  const createMarkerCluster = (labelText, clusterPane = 'markerPane') => L.markerClusterGroup({
     maxClusterRadius: 45,
+    clusterPane,
     disableClusteringAtZoom: event?.disableClusteringAtZoom ?? (connections ? 17 : null),
     removeOutsideVisibleBounds: event?.disableClusteringAtZoom !== 0,
     showCoverageOnHover: false,
@@ -822,18 +826,22 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     iconCreateFunction(cluster) {
       const count = cluster.getChildCount();
       const label = element('span', '', String(count));
-      label.setAttribute('aria-label', `${count} 間店家，點擊展開`);
-      label.title = `${count} 間店家，點擊展開`;
+      label.setAttribute('aria-label', `${count} ${labelText}，點擊展開`);
+      label.title = `${count} ${labelText}，點擊展開`;
       return new ClickIcon({
-        clickLabel: '展開店家群組',
+        clickLabel: labelText === '個服務處' ? '展開服務處群組' : '展開店家群組',
         className: 'store-cluster',
         html: label,
         iconSize: [44, 44],
       });
     },
   }).addTo(map);
+  const markers = createMarkerCluster('間店家');
+  // Service-office portraits share a separate cluster, never with store pins.
+  const serviceMarkers = createMarkerCluster('個服務處', serviceMarkerPane);
   const standaloneMarkers = L.featureGroup().addTo(map);
   const standaloneOptions = new Map((event?.standaloneMarkers ?? []).map(({ storeId, scale }) => [storeId, scale]));
+  const portraitOptions = new Map((event?.portraitMarkers ?? []).map(({ storeId, scale }) => [storeId, scale]));
 
   return {
     closeDetails,
@@ -891,7 +899,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (areas.size) scheduleAreaLabels();
     },
     focusStore(id, trigger, { centerOnly = false, visitsReady } = {}) {
-      const marker = [...markers.getLayers(), ...standaloneMarkers.getLayers()].find(pin => pin.options.storeId === id);
+      const marker = [...markers.getLayers(), ...serviceMarkers.getLayers(), ...standaloneMarkers.getLayers()].find(pin => pin.options.storeId === id);
       if (!marker) return false;
       const center = marker.getLatLng();
       if (centerOnly) {
@@ -902,7 +910,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           const initialCenter = map.getCenter();
           void visitsReady.then(() => {
             if (container.offsetWidth && !container.classList.contains('has-store-sheet') &&
-                (markers.hasLayer(marker) || standaloneMarkers.hasLayer(marker)) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
+                (markers.hasLayer(marker) || serviceMarkers.hasLayer(marker) || standaloneMarkers.hasLayer(marker)) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
               centerView(center, 16, true);
             }
           });
@@ -916,10 +924,11 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         if (container.offsetWidth) marker.fire('click', { trigger, center });
         return true;
       }
-      markers.zoomToShowLayer(marker, () => {
+      const clusterGroup = serviceMarkers.hasLayer(marker) ? serviceMarkers : markers;
+      clusterGroup.zoomToShowLayer(marker, () => {
         if (pendingFocus !== selection) return;
         pendingFocus = null;
-        if (container.offsetWidth && markers.hasLayer(marker)) marker.fire('click', { trigger, center });
+        if (container.offsetWidth && clusterGroup.hasLayer(marker)) marker.fire('click', { trigger, center });
       });
       return true;
     },
@@ -929,19 +938,27 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         : null;
       map.invalidateSize({ pan: false });
       map.removeLayer(markers);
+      map.removeLayer(serviceMarkers);
       markers.clearLayers();
+      serviceMarkers.clearLayers();
       standaloneMarkers.clearLayers();
       const pins = [];
       const clusteredPins = [];
+      const servicePins = [];
       let center;
       for (const shop of stores) {
         const position = storeCoordinates(shop);
         if (!position) continue;
         const stopNumber = walkStops?.get(shop.id)?.number;
         const label = stopNumber ? `第 ${stopNumber} 站・${shop.name}` : shop.name;
-        const standaloneScale = standaloneOptions.get(shop.id) ?? (!event ? shop.mapMarker?.standaloneScale : undefined);
-        const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber, standaloneScale);
-        const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id, zIndexOffset: standaloneScale ? 1000 : 0 });
+        const standaloneScale = standaloneOptions.get(shop.id);
+        const portraitScale = standaloneScale ?? portraitOptions.get(shop.id) ?? (!event ? shop.mapMarker?.portraitScale : undefined);
+        const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber, portraitScale);
+        const marker = L.marker(position, {
+          title: label, alt: label, icon, storeId: shop.id,
+          pane: portraitScale && !standaloneScale ? serviceMarkerPane : 'markerPane',
+          zIndexOffset: standaloneScale ? 1000 : 0,
+        });
         if (shop.id === focusId) center = marker.getLatLng();
         marker.on('add', () => {
           const button = marker.getElement();
@@ -977,6 +994,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         });
         pins.push(marker);
         if (standaloneScale) standaloneMarkers.addLayer(marker);
+        else if (portraitScale) servicePins.push(marker);
         else clusteredPins.push(marker);
       }
       if (connections && !hasMapRoute) {
@@ -996,6 +1014,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       else if (!previousView) fitMapBounds(overviewBounds, connections ? 19 : 15);
       markers.addLayers(clusteredPins);
       markers.addTo(map);
+      serviceMarkers.addLayers(servicePins);
+      serviceMarkers.addTo(map);
       if (previousView) map.setView(previousView.center, previousView.zoom, { animate: false });
     },
   };

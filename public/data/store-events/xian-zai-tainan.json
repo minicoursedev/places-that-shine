@@ -203,7 +203,7 @@
   "generatedShareImage": true,
   "shareImageHeader": "發光的店家｜文創之旅",
   "shareImageCaption": "台派兇派系列",
-  "standaloneMarkers": [
+  "portraitMarkers": [
     {
       "storeId": "letsgolin-service-office",
       "scale": 1.5
