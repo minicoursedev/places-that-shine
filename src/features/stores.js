@@ -1,6 +1,7 @@
 import { readStores } from '../lib/oshen-store-data';
 import { threadsPostPermalink } from '../lib/threads-post.mjs';
 import './threads-visit-embed.js';
+import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
 import { storeEventPath } from '../lib/store-events.js';
 import { setFullscreenScroll } from '../../public/js/fullscreen-scroll.js';
@@ -822,6 +823,11 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
 
   return {
     closeDetails,
+    currentView() {
+      if (!Number.isFinite(map.getZoom())) return null;
+      const { lat, lng } = map.getCenter();
+      return { lat, lng, zoom: map.getZoom() };
+    },
     finishSheetClose(focusTarget) {
       const previousView = viewBeforeSheet;
       viewBeforeSheet = null;
@@ -841,9 +847,9 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       const { lat, lng } = map.containerPointToLatLng(center);
       return { latitude: lat, longitude: lng };
     },
-    locate({ latitude, longitude }, nearby) {
+    locate({ latitude, longitude }, nearby, keepView) {
       const position = [latitude, longitude];
-      closeDetails();
+      if (!keepView) closeDetails();
       map.invalidateSize({ pan: false });
       if (userMarker) userMarker.setLatLng(position);
       else {
@@ -852,6 +858,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           className: 'store-user-location',
         }).addTo(map).bindTooltip('我的位置');
       }
+      if (keepView) return;
       if (nearby?.length) {
         fitMapBounds(L.latLngBounds([position, ...nearby.map(storeCoordinates)]), 16, true);
       } else {
@@ -882,8 +889,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       });
       return true;
     },
-    refresh(stores, category, focusId, preserveView = false) {
-      const previousView = preserveView && !focusId && Number.isFinite(map.getZoom())
+    refresh(stores, category, focusId, preserveView = false, returnView = null) {
+      const previousView = preserveView && !focusId && !returnView && Number.isFinite(map.getZoom())
         ? { center: map.getCenter(), zoom: map.getZoom() }
         : null;
       map.invalidateSize({ pan: false });
@@ -946,6 +953,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (hasMapRoute && connections) bounds.extend(connections.getBounds());
       overviewBounds = bounds.isValid() ? bounds : TAIWAN_BOUNDS;
       if (center) centerView(center, 16);
+      else if (returnView) map.setView([returnView.lat, returnView.lng], returnView.zoom, { animate: false });
       else if (!previousView) fitMapBounds(overviewBounds, connections ? 19 : 15);
       markers.addLayers(pins);
       markers.addTo(map);
@@ -978,6 +986,8 @@ export async function mountStores(root) {
     return new URLSearchParams(location.search).get(storeMapCenterParam) || storeMapId(location.hash);
   }
   let pendingStoreId = linkedStoreId();
+  const returnView = !pendingStoreId && location.pathname === '/stores/' ? takeMapView() : null;
+  let pendingReturnView = returnView;
 
   function addWalkRecord(card, shop, open) {
     const stop = walkStops?.get(shop.id);
@@ -1133,6 +1143,8 @@ export async function mountStores(root) {
   let locationPermission;
   let permissionCheck = 0;
   let firstMobileStoreSelected = false;
+  rememberMapViewOnClick(directory, 'a[href]', link =>
+    showingMap && /^\/stores\/[a-z0-9-]+\/$/.test(link.pathname) ? map?.currentView() : null);
   const eventFilter = createStoreEventFilter(directory, pageEventId, () => {
     cancelAutomaticLocation();
     if (!search.disabled) filterStores();
@@ -1167,14 +1179,15 @@ export async function mountStores(root) {
   function updateMap() {
     if (!map || !showingMap || !mapElement.offsetWidth) return;
     if (mapNeedsRefresh) {
-      map.refresh(matches, category.value, pendingStoreId, preserveMapViewOnRefresh);
+      map.refresh(matches, category.value, pendingStoreId, preserveMapViewOnRefresh, pendingReturnView);
+      pendingReturnView = null;
       mapNeedsRefresh = false;
       preserveMapViewOnRefresh = false;
     } else {
       map.resize();
     }
     if (pendingLocation) {
-      map.locate(pendingLocation.position, pendingLocation.nearby);
+      map.locate(pendingLocation.position, pendingLocation.nearby, pendingLocation.keepView);
       pendingLocation = null;
     }
     if (pendingStoreId) {
@@ -1323,6 +1336,7 @@ export async function mountStores(root) {
           }
           pendingLocation = {
             position: userPosition,
+            keepView: automatic && Boolean(returnView),
             nearby: automatic && nearbyHome ? nearestStores() : undefined,
           };
           updateMap();

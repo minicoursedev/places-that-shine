@@ -3,7 +3,6 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
-import { storeMapPath } from '../../../lib/oshen-store-links.mjs';
 import { threadsPostPermalink } from '../../../lib/threads-post.mjs';
 import { stores, storePath, storeCategoryPath } from '../../../lib/oshen-stores';
 import { serializeStructuredData } from '../../../../public/designers/js/profile-seo.js';
@@ -18,7 +17,6 @@ export function getStaticPaths() {
 const { store } = Astro.props;
 const { name, address, category, serviceType, openingHours, visitNote, socialLinks, latlng } = store;
 const directoryUrl = new URL('/stores/', Astro.site);
-const mapUrl = storeMapPath(store.id);
 const canonical = new URL(storePath(store.id), Astro.site);
 const type = category === '洋流服務站' && serviceType ? `${category}・${serviceType}` : category;
 const [, postalCode, region, localAddress] = address.match(/^(?:(\d{3,6})\s*)?([\p{Script=Han}]{2}[縣市])(.+)$/u) ?? [];
@@ -132,7 +130,7 @@ const structuredData = {
 
   <article data-click-placement="store_profile" data-click-item={store.id} class="store-profile page-width" aria-labelledby="shop-name">
     <nav data-click-placement="store_breadcrumb" class="store-breadcrumb" aria-label="麵包屑導覽">
-      <a href={mapUrl}><span aria-hidden="true">←</span> 回到地圖</a>
+      <a href="/stores/" data-return-to-map><span aria-hidden="true">←</span> 回到地圖</a>
       <span aria-hidden="true">/</span>
       <span aria-current="page">{name}</span>
     </nav>
@@ -147,7 +145,7 @@ const structuredData = {
     </header>
 
     <nav class="store-actions" aria-label="店家連結">
-      <a href={mapUrl}>回到地圖</a>
+      <a href="/stores/" data-return-to-map>回到地圖</a>
       <button class="store-share-button" type="button" aria-haspopup="dialog" aria-controls="store-share-dialog"
         data-store-share-id={store.id} data-store-share-name={name} hidden>分享店家</button>
       <a class="store-directions" href={directions.href} target="_blank" rel="noopener noreferrer">開啟導航</a>
@@ -219,11 +217,19 @@ const structuredData = {
 
 <script>
   import '../../../features/threads-visit-embed.js';
+  import { rememberMapViewOnClick, takeMapView } from '../../../features/store-map-return.js';
   import { createStoreShare } from '../../../features/store-share.js';
   import { appendStoreWorkPreview } from '../../../features/store-work-preview.js';
 
   const profile = document.querySelector<HTMLElement>('.store-profile');
-  if (profile) void appendStoreWorkPreview(profile);
+  if (profile) {
+    const view = takeMapView() ?? history.state?.storeMapReturnView;
+    if (view) {
+      history.replaceState({ ...history.state, storeMapReturnView: view }, '');
+      rememberMapViewOnClick(profile, 'a[data-return-to-map]', () => view);
+    }
+    void appendStoreWorkPreview(profile);
+  }
 
   const button = document.querySelector<HTMLButtonElement>('[data-store-share-id]');
   const dialog = document.querySelector<HTMLDialogElement>('#store-share-dialog');
