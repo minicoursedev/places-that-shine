@@ -11479,7 +11479,20 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E9%9B%AA%E7%8F%88%E7%90%B2%E5%BA%97+Shira+Yuki&query_place_id=ChIJ-fZVq491bjQRWdCRKMOxs_A",
       "coordinateNote": "Google 地圖商家圖釘：白雪珈琲店 Shira Yuki，700臺南市中西區赤嵌街31之1號",
-      "addressSource": "使用者指定"
+      "addressSource": "使用者指定",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "recordedAt": "2026-12-05T09:57:21Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgkAY0-kr5R",
+          "excerpt": "台南-白雪咖啡 \n在市區又不是市區的巷子裡\n開闊乾淨的老宅咖啡\n在落地窗把陽光撒進進來\n\n讓海綿寶寶陪著你吃飯\n\n就舊城區市中心的超棒地理\n很適合辦10~20人的小活動\n\n來啊，來咖啡廰吃咖哩飯\n在配一口焙茶牛乳",
+          "photo": {
+            "url": "/media/library/shirayuki-coffee/visit-dgkay0-kr5r.webp",
+            "alt": "夜間白雪珈琲店的黃色發光招牌。"
+          }
+        }
+      ]
     },
     {
       "id": "rockonelong-rw",
@@ -15562,6 +15575,62 @@
         "checkedAt": "2026-12-05",
         "note": "取自使用者提供的店家 Facebook 粉專頭像。"
       },
+      "verification": true,
+      "disabled": false
+    },
+    {
+      "id": "ladyicats-zhubei",
+      "name": "來地喵喵",
+      "address": "新竹縣竹北市東興路一段420號",
+      "category": "寵物",
+      "serviceType": "貓科動物醫院",
+      "phone": "03-5503206",
+      "latlng": {
+        "lat": 24.8143462,
+        "lng": 121.0361174
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E5%9C%B0%E5%96%B5%E5%96%B5&query_place_id=ChIJs1YUzuk3aDQRYjRExCqhVHo",
+      "coordinateNote": "Google 地圖商家圖釘：來地喵喵，新竹縣竹北市東興路一段420號",
+      "social": {
+        "website": "https://ladyicats.tw/healthcare/",
+        "instagram": "https://www.instagram.com/ladyscat.cat",
+        "threads": "https://www.threads.com/@ladyscat.cat"
+      },
+      "visitNote": "來地喵喵不只是一家專屬於貓咪的家庭診所，更是一間專屬於貓的家。除了貓咪的醫療健檢諮詢之外，我們歡迎認同我們理念的好朋友預約來我家玩。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/ladyicats-zhubei/logo.webp?v=91338068881e7520",
+        "source": "https://www.threads.com/@ladyscat.cat?xmt=AQG0fzOsowQ2rilSdZTsaFGZ2LjDbRbftalyMDHS55qjeuo",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-05",
+        "note": "官方帳號 ladyscat.cat 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
+    },
+    {
+      "id": "lulalei-tw",
+      "name": "🎵滷啦咧🫧",
+      "address": "新北市新莊區新豐街29號",
+      "addressSource": "https://www.threads.com/@lulalei.tw",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.034118147869,
+        "lng": 121.44800130747
+      },
+      "coordinateSource": "https://github.com/zhengda/taiwan-address-data/blob/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E6%96%B0%E8%B1%90%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新北市新莊區全安里16鄰新豐街29號。",
+      "openingHours": {
+        "status": "verified",
+        "text": "12:00–14:15、16:30–21:30；週六店休。"
+      },
+      "social": {
+        "threads": "https://www.threads.com/@lulalei.tw",
+        "instagram": "https://www.instagram.com/lulalei.tw/"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "漢方香料 × 台式加熱滷味\n偶爾搞烏龍，滷味絕不馬虎！",
       "verification": true,
       "disabled": false
     }
