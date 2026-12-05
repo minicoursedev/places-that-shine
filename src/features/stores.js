@@ -580,11 +580,24 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     map.setView(map.unproject(center, zoom), zoom, { animate: false });
   }
 
-  function fitMapBounds(bounds, maxZoom) {
+  function fitMapBounds(bounds, maxZoom, nearbyView = false) {
+    const topLeft = overlayPadding().add([28, 28]);
+    const bottomRight = L.point(28, 28);
+    if (nearbyView) {
+      const viewport = container.getBoundingClientRect();
+      const list = layout.querySelector('.store-list-panel').getBoundingClientRect();
+      if (mobile.matches) topLeft.y = Math.max(topLeft.y, list.bottom - viewport.top + 28);
+      const visits = layout.querySelector('.store-latest-visits')?.getBoundingClientRect();
+      if (visits?.height) {
+        // Leave room for pins above the visit panel without consuming a short viewport.
+        const available = Math.max(0, viewport.height - topLeft.y);
+        bottomRight.y = Math.max(28, Math.min(viewport.bottom - visits.top + 28, available * .65));
+      }
+    }
     map.fitBounds(bounds, {
       animate: false,
-      paddingTopLeft: overlayPadding().add([28, 28]),
-      paddingBottomRight: [28, 28],
+      paddingTopLeft: topLeft,
+      paddingBottomRight: bottomRight,
       maxZoom,
     });
   }
@@ -794,7 +807,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       const { lat, lng } = map.containerPointToLatLng(center);
       return { latitude: lat, longitude: lng };
     },
-    locate({ latitude, longitude }) {
+    locate({ latitude, longitude }, nearby) {
       const position = [latitude, longitude];
       closeDetails();
       map.invalidateSize({ pan: false });
@@ -805,7 +818,11 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           className: 'store-user-location',
         }).addTo(map).bindTooltip('我的位置');
       }
-      centerView(position, 16);
+      if (nearby?.length) {
+        fitMapBounds(L.latLngBounds([position, ...nearby.map(storeCoordinates)]), 16, true);
+      } else {
+        centerView(position, 16);
+      }
     },
     sortByDistance(stores, { latitude, longitude }) {
       const origin = L.latLng(latitude, longitude);
@@ -1039,7 +1056,10 @@ export async function mountStores(root) {
   list.setAttribute('role', 'list');
   const listPanel = element('div', 'store-list-panel');
   listPanel.dataset.clickPlacement = 'store_list';
-  listPanel.append(list, more);
+  const nearbyHeading = element('strong', 'store-nearby-heading', '附近店家 · 由近到遠');
+  const nearbyLinks = element('ol', 'store-nearby-links');
+  nearbyLinks.setAttribute('aria-label', '最近的店家');
+  listPanel.append(nearbyHeading, nearbyLinks, list, more);
   const mapPanel = element('div', 'store-map-panel');
   const sortCenterButton = element('button', 'store-action store-sort-center', '依地圖中心排序');
   sortCenterButton.type = 'button';
@@ -1068,7 +1088,7 @@ export async function mountStores(root) {
   let matches = [];
   let listMatches = [];
   let userPosition = null;
-  let userPositionNeedsUpdate = false;
+  let pendingLocation = null;
   let sortPosition = null;
   let shown = 0;
   let map = null;
@@ -1121,9 +1141,9 @@ export async function mountStores(root) {
     } else {
       map.resize();
     }
-    if (userPositionNeedsUpdate) {
-      map.locate(userPosition);
-      userPositionNeedsUpdate = false;
+    if (pendingLocation) {
+      map.locate(pendingLocation.position, pendingLocation.nearby);
+      pendingLocation = null;
     }
     if (pendingStoreId) {
       const id = pendingStoreId;
@@ -1261,12 +1281,16 @@ export async function mountStores(root) {
         try {
           const { latitude, longitude } = coords;
           userPosition = { latitude, longitude };
-          if (!automatic) {
-            cancelAutomaticLocation();
+          const nearbyHome = !activeCategory && !pageEventId && !linkedStoreId();
+          if (!automatic) cancelAutomaticLocation();
+          if (!automatic || nearbyHome) {
             if (sortPosition === sortPositionAtRequest) sortPosition = userPosition;
             renderList();
           }
-          userPositionNeedsUpdate = true;
+          pendingLocation = {
+            position: userPosition,
+            nearby: automatic && nearbyHome ? nearestStores() : undefined,
+          };
           updateMap();
           finish();
         } catch {
@@ -1331,6 +1355,10 @@ export async function mountStores(root) {
     return batch;
   }
 
+  function nearestStores() {
+    return listMatches.slice(0, 3).filter(shop => shop.latlng);
+  }
+
   function renderList() {
     if (walkStops) {
       const order = shop => walkStops.get(shop.id)?.number ?? Infinity;
@@ -1338,6 +1366,16 @@ export async function mountStores(root) {
     } else {
       listMatches = sortPosition ? map.sortByDistance(matches, sortPosition) : matches;
     }
+    const nearby = userPosition && sortPosition === userPosition && !pageEventId && !activeCategory
+      ? nearestStores() : [];
+    listPanel.classList.toggle('has-nearby-stores', nearby.length > 0);
+    nearbyLinks.replaceChildren(...nearby.map(shop => {
+      const item = element('li');
+      const link = element('a', '', shop.name);
+      link.href = storePath(shop.id);
+      item.append(link);
+      return item;
+    }));
     list.replaceChildren();
     listPanel.scrollTop = 0;
     shown = 0;
