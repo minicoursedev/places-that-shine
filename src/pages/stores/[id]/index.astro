@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
+import { storeLocatePath } from '../../../lib/oshen-store-links.mjs';
 import { threadsPostPermalink } from '../../../lib/threads-post.mjs';
 import { stores, storePath, storeCategoryPath } from '../../../lib/oshen-stores';
 import { serializeStructuredData } from '../../../../public/designers/js/profile-seo.js';
@@ -146,6 +147,7 @@ const structuredData = {
 
     <nav class="store-actions" aria-label="店家連結">
       <a href="/stores/" data-return-to-map>回到地圖</a>
+      {latlng && <a href={storeLocatePath(store.id)}>定位</a>}
       <button class="store-share-button" type="button" aria-haspopup="dialog" aria-controls="store-share-dialog"
         data-store-share-id={store.id} data-store-share-name={name} hidden>分享店家</button>
       <a class="store-directions" href={directions.href} target="_blank" rel="noopener noreferrer">開啟導航</a>

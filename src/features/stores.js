@@ -2,7 +2,7 @@ import { readStores } from '../lib/oshen-store-data';
 import { threadsPostPermalink } from '../lib/threads-post.mjs';
 import './threads-visit-embed.js';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
-import { storeCategoryPath, storeCity, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
+import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
 import { storeEventPath } from '../lib/store-events.js';
 import { setFullscreenScroll } from '../../public/js/fullscreen-scroll.js';
 import { createStoreCategoryNavigation, storeCategoryFromPath } from './store-category-navigation.js';
@@ -612,8 +612,18 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       : L.point(controls.right - viewport.left, 0);
   }
 
-  function centerView(position, zoom) {
-    const center = map.project(position, zoom).subtract(overlayPadding().divideBy(2));
+  function centerView(position, zoom, avoidVisitPanel = false) {
+    const padding = overlayPadding();
+    if (avoidVisitPanel) {
+      const view = container.getBoundingClientRect();
+      const panel = layout.querySelector('.store-latest-visits')?.getBoundingClientRect();
+      const x = view.left + (view.width + padding.x) / 2;
+      const y = view.top + (view.height + padding.y) / 2;
+      // Leave the pin, including its icon above the point, clear of the visit list.
+      if (panel?.height && x >= panel.left - 20 && x <= panel.right + 20 &&
+          y >= panel.top - 12 && y <= panel.bottom + 40) padding.y -= view.bottom - panel.top;
+    }
+    const center = map.project(position, zoom).subtract(padding.divideBy(2));
     map.setView(map.unproject(center, zoom), zoom, { animate: false });
   }
 
@@ -876,11 +886,26 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       map.invalidateSize({ pan: false });
       if (areas.size) scheduleAreaLabels();
     },
-    focusStore(id, trigger) {
+    focusStore(id, trigger, { centerOnly = false, visitsReady } = {}) {
       const marker = markers.getLayers().find(pin => pin.options.storeId === id);
       if (!marker) return false;
-      const selection = pendingFocus = { marker };
       const center = marker.getLatLng();
+      if (centerOnly) {
+        closeDetails();
+        map.invalidateSize({ pan: false });
+        centerView(center, 16, true);
+        if (visitsReady && !layout.querySelector('.store-latest-visits')) {
+          const initialCenter = map.getCenter();
+          void visitsReady.then(() => {
+            if (container.offsetWidth && !container.classList.contains('has-store-sheet') &&
+                markers.hasLayer(marker) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
+              centerView(center, 16, true);
+            }
+          });
+        }
+        return true;
+      }
+      const selection = pendingFocus = { marker };
       centerView(center, 16);
       markers.zoomToShowLayer(marker, () => {
         if (pendingFocus !== selection) return;
@@ -983,7 +1008,7 @@ export async function mountStores(root) {
     }
   });
   function linkedStoreId() {
-    return new URLSearchParams(location.search).get(storeMapCenterParam) || storeMapId(location.hash);
+    return storeLocateId(location.hash) || new URLSearchParams(location.search).get(storeMapCenterParam) || storeMapId(location.hash);
   }
   let pendingStoreId = linkedStoreId();
   const returnView = !pendingStoreId && location.pathname === '/stores/' ? takeMapView() : null;
@@ -1125,6 +1150,7 @@ export async function mountStores(root) {
   });
   mapLayout.append(mapPanel);
   root.replaceChildren(tools, feedback, retry, mapStatus, mapLayout);
+  const visitsReady = latestVisits?.load();
 
   let stores = [];
   let matches = [];
@@ -1193,7 +1219,7 @@ export async function mountStores(root) {
     if (pendingStoreId) {
       const id = pendingStoreId;
       pendingStoreId = null;
-      map.focusStore(id);
+      map.focusStore(id, undefined, { centerOnly: storeLocateId(location.hash) === id, visitsReady });
     }
   }
 
@@ -1625,6 +1651,5 @@ export async function mountStores(root) {
 
   setToolsExpanded(false);
   void refreshLocationPermission();
-  void latestVisits?.load();
   await loadStores();
 }
