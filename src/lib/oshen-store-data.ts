@@ -22,6 +22,15 @@ function readText(value: unknown) {
   return hasText(value) ? value : undefined;
 }
 
+function readRecordedAt(value: unknown) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{3})?Z$/.test(value)) return;
+  const timestamp = Date.parse(value);
+  if (!Number.isFinite(timestamp)) return;
+  const iso = new Date(timestamp).toISOString();
+  // Reject impossible dates that Date.parse normalizes into a different day.
+  return iso === value || iso.replace('.000Z', 'Z') === value ? iso : undefined;
+}
+
 function readHttpsUrl(value: unknown) {
   if (!hasText(value)) return;
   try {
@@ -101,6 +110,7 @@ function readStore(value: unknown, base: URL) {
       if (!record || !hasText(record.excerpt)) return [];
       return [{
         excerpt: record.excerpt,
+        recordedAt: readRecordedAt(record.recordedAt),
         author: readText(record.author),
         source: readText(record.source),
         url: readHttpsUrl(record.url),

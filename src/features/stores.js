@@ -176,6 +176,31 @@ function renderVisitRecords(records, name) {
   return details;
 }
 
+function latestVisitPanel(stores) {
+  const latest = stores.flatMap(store => store.visitRecords.flatMap((visit, index) =>
+    visit.recordedAt ? [{ store, visit, index }] : []
+  )).sort((a, b) => b.visit.recordedAt.localeCompare(a.visit.recordedAt)).slice(0, 3);
+  if (!latest.length) return;
+
+  const panel = element('details', 'store-latest-visits');
+  panel.open = true;
+  panel.append(element('summary', '', '最新收錄的探店'));
+  const list = element('ol');
+  for (const { store, visit, index } of latest) {
+    const item = element('li');
+    const link = element('a');
+    link.href = `${storePath(store.id)}#store-record-${index + 1}`;
+    const heading = element('span', 'store-latest-visit-heading');
+    heading.append(element('strong', '', store.name));
+    if (visit.author) heading.append(element('small', '', visit.author));
+    link.append(heading, element('span', 'store-latest-visit-excerpt', visit.excerpt));
+    item.append(link);
+    list.append(item);
+  }
+  panel.append(list);
+  return panel;
+}
+
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos } = shop;
   const card = element(tag, 'store-card');
@@ -1369,6 +1394,11 @@ export async function mountStores(root) {
           searchText: `${normalize(shop.name)} ${address}`,
         };
       });
+      if (!pageEventId) {
+        mapPanel.querySelector('.store-latest-visits')?.remove();
+        const panel = latestVisitPanel(stores);
+        if (panel) mapPanel.append(panel);
+      }
       for (const link of introduction?.querySelectorAll('a[data-event-store]') ?? []) {
         if (stores.some(shop => shop.id === link.dataset.eventStore)) link.dataset.clickDestination = '';
         else delete link.dataset.clickDestination;

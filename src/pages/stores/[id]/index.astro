@@ -191,8 +191,8 @@ const structuredData = {
     {visits.length > 0 && (
       <section class="store-section" aria-labelledby="store-records">
         <h2 id="store-records">探店紀錄</h2>
-        {visits.map(visit => (
-          <div class:list={['store-record', { 'store-record-photo-first': visit.photoFirst }]}>
+        {visits.map((visit, index) => (
+          <div id={`store-record-${index + 1}`} class:list={['store-record', { 'store-record-photo-first': visit.photoFirst }]}>
             {visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
             <div>
               <p class="store-byline">{[visit.author, visit.source].filter(Boolean).join('・')}</p>
