@@ -73,12 +73,13 @@ function readCoordinates(value: unknown) {
   return { lat, lng };
 }
 
-function readStore(value: unknown, base: URL) {
+function readStore(value: unknown, base: URL, independent: boolean) {
   const store = asRecord(value);
   if (!store || store.disabled === true) return;
 
   const { id, name, address, category } = store;
-  if (typeof id !== 'string' || !STORE_ID.test(id) || !hasText(name) || !hasText(address) || !hasText(category)) return;
+  if (typeof id !== 'string' || !STORE_ID.test(id) || !hasText(name)) return;
+  if (!independent && (!hasText(address) || !hasText(category))) return;
 
   const shopPhoto = asRecord(store.shopPhoto);
   const social = asRecord(store.social);
@@ -86,7 +87,7 @@ function readStore(value: unknown, base: URL) {
   const visitRecords = Array.isArray(store.visitRecords) ? store.visitRecords : [];
 
   return {
-    id, name, address, category,
+    id, name, address: readText(address) ?? '', category: readText(category) ?? '', independent,
     addressCountry: typeof store.addressCountry === 'string' && /^[A-Z]{2}$/.test(store.addressCountry)
       ? store.addressCountry : 'TW',
     serviceType: readText(store.serviceType),
@@ -96,6 +97,15 @@ function readStore(value: unknown, base: URL) {
     openingHours: readHours(store.openingHours),
     visitNote: readText(store.visitNote),
     visitUrl: readHttpsUrl(store.visitUrl),
+    sourceAddress: independent ? readText(asRecord(store.sourceAddress)?.text) : undefined,
+    businessStatusNote: independent ? readText(store.businessStatusNote) : undefined,
+    sourceEpisodeLabels: independent ? asRecord(store.sourceEpisodeLabels) : undefined,
+    sourceEpisodes: independent && Array.isArray(store.sourceEpisodes) ? store.sourceEpisodes.flatMap(value => {
+      const url = readHttpsUrl(value);
+      return url && (url.hostname === 'www.youtube.com' || url.hostname === 'youtube.com')
+        && url.pathname === '/watch' && /^[A-Za-z0-9_-]{11}$/.test(url.searchParams.get('v') ?? '')
+        ? [url] : [];
+    }) : [],
     socialLinks: SOCIALS.flatMap(({ key, label, icon }) => {
       const url = readHttpsUrl(social?.[key]);
       return url ? [{ label, icon, url }] : [];
@@ -121,13 +131,13 @@ function readStore(value: unknown, base: URL) {
   };
 }
 
-export function readStores(value: unknown, site: string) {
+export function readStores(value: unknown, site: string, options: { independent?: boolean } = {}) {
   const entries = asRecord(value)?.stores;
   if (!Array.isArray(entries)) throw new Error('店家資料格式不正確');
 
   const base = new URL('/', site);
   return entries.flatMap(entry => {
-    const store = readStore(entry, base);
+    const store = readStore(entry, base, options.independent === true);
     return store ? [store] : [];
   });
 }

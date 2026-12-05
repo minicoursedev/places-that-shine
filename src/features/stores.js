@@ -227,7 +227,7 @@ function createLatestVisitsPanel(mapPanel) {
 }
 
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
-  const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos } = shop;
+  const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
   const card = element(tag, 'store-card');
   card.dataset.clickItem = id;
   const summary = element('div', 'store-summary');
@@ -236,13 +236,15 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
     ? `${category}・${serviceType}`
     : category;
   const heading = element('h3', 'store-name');
-  const profile = element('a', '', name);
-  profile.href = storePath(id);
+  const profile = element(independent && !onSelect ? 'span' : independent ? 'button' : 'a', '', name);
+  if (independent && onSelect) profile.type = 'button';
+  if (!independent) profile.href = storePath(id);
   profile.dataset.clickLabel = '查看店家';
   if (onSelect) profile.addEventListener('click', onSelect);
   heading.append(profile);
-  text.append(element('p', 'store-category', type), heading);
-  text.append(element('p', 'store-address', address));
+  if (type) text.append(element('p', 'store-category', type));
+  text.append(heading);
+  text.append(element('p', 'store-address', address || (sourceAddress ? `影片所列地址（待確認）：${sourceAddress}` : '地址待確認')));
   summary.append(text);
 
   if (logo) {
@@ -258,13 +260,8 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
     summary.append(img);
   }
 
-  const directions = new URL('https://www.google.com/maps/dir/');
-  directions.searchParams.set('api', '1');
-  directions.searchParams.set('destination', `${address} ${name}`);
-  const navigation = externalLink('導航', directions, name);
-  navigation.className = 'store-navigation';
   const actions = element('div', 'store-card-actions');
-  if (typeof id === 'string' && id) {
+  if (!independent && typeof id === 'string' && id) {
     const share = element('button', 'store-action', '分享');
     share.type = 'button';
     share.setAttribute('aria-label', '分享店家');
@@ -278,7 +275,14 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
     link.className = 'store-action store-visit';
     actions.append(link);
   }
-  actions.append(navigation);
+  if (address) {
+    const directions = new URL('https://www.google.com/maps/dir/');
+    directions.searchParams.set('api', '1');
+    directions.searchParams.set('destination', `${address} ${name}`);
+    const navigation = externalLink('導航', directions, name);
+    navigation.className = 'store-navigation';
+    actions.append(navigation);
+  }
   const links = element('div', 'store-links');
   for (const { label, icon: file, url } of socialLinks) {
     const link = externalLink(label, url, name);
@@ -294,7 +298,8 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   }
 
   card.append(summary, actions);
-  if (openingHours || visitNote) {
+  if (businessStatusNote) card.append(element('p', 'store-visit-note', businessStatusNote));
+  if (openingHours || visitNote || (independent && sourceEpisodes.length)) {
     const details = element('details', 'store-details store-introduction');
     details.open = true;
     details.append(element('summary', '', '店家簡介'));
@@ -303,6 +308,15 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
       if (openingHours.note) details.append(element('p', 'store-visit-note', openingHours.note));
     }
     if (visitNote) details.append(element('p', 'store-visit-note', visitNote));
+    if (independent) sourceEpisodes.forEach(url => {
+      const episodeLabel = sourceEpisodeLabels?.[url.searchParams.get('v')];
+      const label = typeof episodeLabel === 'string' && episodeLabel.trim() ? episodeLabel : '觀看影片';
+      const link = externalLink(label, url, name);
+      link.className = 'store-visit-source';
+      const paragraph = element('p', 'store-visit-note');
+      paragraph.append(link);
+      details.append(paragraph);
+    });
     card.append(details);
   }
   if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name));
@@ -345,17 +359,17 @@ function loadAsset(tag, url) {
   });
 }
 
-function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber) {
+function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, standaloneScale) {
   const artwork = shop.mapMarker;
-  const photo = largeServiceMarkers && !stopNumber ? localPhotoUrl(artwork?.image) : null;
+  const photo = (largeServiceMarkers || standaloneScale) && !stopNumber ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
-  const badgeClass = photo ? (isArtwork ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
+  const badgeClass = photo ? (standaloneScale ? 'store-featured-portrait' : isArtwork ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
   badge.classList.toggle('is-unverified', shop.verification === false);
 
-  const width = photo ? artwork.width : 34;
-  const height = photo ? artwork.height : 40;
-  const scale = isArtwork ? .56 : 1;
+  const width = standaloneScale ? 34 * standaloneScale : photo ? artwork.width : 34;
+  const height = standaloneScale ? 40 * standaloneScale : photo ? artwork.height : 40;
+  const scale = isArtwork && !standaloneScale ? .56 : 1;
   const size = [width * scale, height * scale];
   badge.style.width = `${size[0]}px`;
   badge.style.height = `${size[1]}px`;
@@ -818,6 +832,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       });
     },
   }).addTo(map);
+  const standaloneMarkers = L.featureGroup().addTo(map);
+  const standaloneOptions = new Map((event?.standaloneMarkers ?? []).map(({ storeId, scale }) => [storeId, scale]));
 
   return {
     closeDetails,
@@ -875,7 +891,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (areas.size) scheduleAreaLabels();
     },
     focusStore(id, trigger, { centerOnly = false, visitsReady } = {}) {
-      const marker = markers.getLayers().find(pin => pin.options.storeId === id);
+      const marker = [...markers.getLayers(), ...standaloneMarkers.getLayers()].find(pin => pin.options.storeId === id);
       if (!marker) return false;
       const center = marker.getLatLng();
       if (centerOnly) {
@@ -886,7 +902,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           const initialCenter = map.getCenter();
           void visitsReady.then(() => {
             if (container.offsetWidth && !container.classList.contains('has-store-sheet') &&
-                markers.hasLayer(marker) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
+                (markers.hasLayer(marker) || standaloneMarkers.hasLayer(marker)) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
               centerView(center, 16, true);
             }
           });
@@ -895,6 +911,11 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       }
       const selection = pendingFocus = { marker };
       centerView(center, 16);
+      if (standaloneMarkers.hasLayer(marker)) {
+        pendingFocus = null;
+        if (container.offsetWidth) marker.fire('click', { trigger, center });
+        return true;
+      }
       markers.zoomToShowLayer(marker, () => {
         if (pendingFocus !== selection) return;
         pendingFocus = null;
@@ -909,15 +930,18 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       map.invalidateSize({ pan: false });
       map.removeLayer(markers);
       markers.clearLayers();
+      standaloneMarkers.clearLayers();
       const pins = [];
+      const clusteredPins = [];
       let center;
       for (const shop of stores) {
         const position = storeCoordinates(shop);
         if (!position) continue;
         const stopNumber = walkStops?.get(shop.id)?.number;
         const label = stopNumber ? `第 ${stopNumber} 站・${shop.name}` : shop.name;
-        const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber);
-        const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id });
+        const standaloneScale = standaloneOptions.get(shop.id);
+        const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber, standaloneScale);
+        const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id, zIndexOffset: standaloneScale ? 1000 : 0 });
         if (shop.id === focusId) center = marker.getLatLng();
         marker.on('add', () => {
           const button = marker.getElement();
@@ -952,6 +976,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           viewBeforeSheet = previousView;
         });
         pins.push(marker);
+        if (standaloneScale) standaloneMarkers.addLayer(marker);
+        else clusteredPins.push(marker);
       }
       if (connections && !hasMapRoute) {
         const positions = new Map(pins.map(pin => [pin.options.storeId, pin.getLatLng()]));
@@ -968,7 +994,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (center) centerView(center, 16);
       else if (returnView) map.setView([returnView.lat, returnView.lng], returnView.zoom, { animate: false });
       else if (!previousView) fitMapBounds(overviewBounds, connections ? 19 : 15);
-      markers.addLayers(pins);
+      markers.addLayers(clusteredPins);
       markers.addTo(map);
       if (previousView) map.setView(previousView.center, previousView.zoom, { animate: false });
     },
@@ -1018,7 +1044,7 @@ export async function mountStores(root) {
 
   function renderStoreDetails(shop) {
     const card = addWalkRecord(renderStore(shop, openShare, openPhotos, 'article'), shop, true);
-    void appendStoreWorkPreview(card);
+    if (!shop.independent) void appendStoreWorkPreview(card);
     return card;
   }
 
@@ -1164,6 +1190,13 @@ export async function mountStores(root) {
     if (!search.disabled) filterStores();
   });
   const walk = eventFilter.selected;
+  const independentMode = walk?.storeFeed ? element('button', 'store-independent-mode-toggle', '店家清單') : null;
+  if (independentMode) {
+    independentMode.type = 'button';
+    independentMode.disabled = true;
+    toolbar.classList.add('has-independent-store-feed');
+    toolbar.append(independentMode);
+  }
   const walkStops = walk?.itineraryFormat === 'walk-records' && walk.itinerary?.length
     ? new Map(walk.itinerary.map(({ storeId, description }, index) => [storeId, { number: index + 1, description }]))
     : null;
@@ -1213,6 +1246,10 @@ export async function mountStores(root) {
 
   async function showMap() {
     showingMap = true;
+    if (independentMode) {
+      independentMode.textContent = '店家清單';
+      if (mobile.matches) setToolsExpanded(false);
+    }
     listMode.setAttribute('aria-pressed', 'false');
     mapMode.setAttribute('aria-pressed', 'true');
     mapLayout.classList.add('is-showing-map');
@@ -1289,7 +1326,7 @@ export async function mountStores(root) {
 
   function maybeLocateAutomatically() {
     if (automaticLocation !== 'waiting' || locating || !map || !showingMap || mapElement.hidden || document.hidden
-      || pageEventId || linkedStoreId() || locationPermission?.state !== 'granted') return;
+      || (pageEventId && pageEventId !== 'xian-zai-tainan') || linkedStoreId() || locationPermission?.state !== 'granted') return;
     automaticLocation = 'pending';
     locateMe(true);
   }
@@ -1385,6 +1422,10 @@ export async function mountStores(root) {
   function showList() {
     cancelAutomaticLocation();
     showingMap = false;
+    if (independentMode) {
+      independentMode.textContent = '店家地圖';
+      if (mobile.matches) setToolsExpanded(true);
+    }
     map?.closeDetails();
     listMode.setAttribute('aria-pressed', 'true');
     mapMode.setAttribute('aria-pressed', 'false');
@@ -1394,6 +1435,7 @@ export async function mountStores(root) {
   }
 
   function syncListDestination(profile) {
+    if (!profile) return;
     if (mobile.matches) delete profile.dataset.clickDestination;
     else profile.dataset.clickDestination = ''; // A normal desktop click opens the sheet in place.
   }
@@ -1401,10 +1443,16 @@ export async function mountStores(root) {
   function showMore() {
     const batch = listMatches.slice(shown, shown + PAGE_SIZE).map(shop => {
       const card = renderStore(shop, openShare, openPhotos, 'li', event => {
-        if (mobile.matches || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if ((!shop.independent && mobile.matches) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         cancelAutomaticLocation();
         const trigger = event.currentTarget;
+        if (shop.independent && !showingMap) {
+          void showMap().then(() => {
+            if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
+          });
+          return;
+        }
         if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
       });
       syncListDestination(card.querySelector('.store-name a'));
@@ -1470,13 +1518,27 @@ export async function mountStores(root) {
 
   async function loadStores() {
     search.disabled = city.disabled = category.disabled = listMode.disabled = mapMode.disabled = true;
+    if (independentMode) independentMode.disabled = true;
     filterToggle.disabled = true;
     retry.hidden = true;
     feedback.textContent = '正在載入店家資料…';
     try {
-      const response = await fetch(STORE_FEED, { cache: 'no-cache' });
+      const feed = eventFilter.selected?.storeFeed;
+      const independent = typeof feed === 'string' && /^\/data\/[a-z0-9-]+-stores\.json$/.test(feed);
+      if (feed && !independent) throw new Error('獨立店家資料路徑不正確');
+      const response = await fetch(independent ? feed : STORE_FEED, { cache: 'no-cache' });
       if (!response.ok) throw new Error(`店家資料回傳 ${response.status}`);
-      stores = readStores(await response.json(), location.origin).map(shop => {
+      const catalogueStores = readStores(await response.json(), location.origin, { independent });
+      const sharedIds = independent ? new Set(eventFilter.selected?.sharedStoreIds ?? []) : new Set();
+      let sharedStores = [];
+      if (sharedIds.size) {
+        const sharedResponse = await fetch(STORE_FEED, { cache: 'no-cache' });
+        if (!sharedResponse.ok) throw new Error(`店家資料回傳 ${sharedResponse.status}`);
+        const existingIds = new Set(catalogueStores.map(shop => shop.id));
+        sharedStores = readStores(await sharedResponse.json(), location.origin)
+          .filter(shop => sharedIds.has(shop.id) && !existingIds.has(shop.id));
+      }
+      stores = [...catalogueStores, ...sharedStores].map(shop => {
         const address = normalize(shop.address);
         return {
           ...shop,
@@ -1493,6 +1555,7 @@ export async function mountStores(root) {
         pageEventId ? undefined : value => value ? storeCategoryPath(value) : '/stores/');
       category.value = activeCategory;
       search.disabled = city.disabled = category.disabled = listMode.disabled = mapMode.disabled = false;
+      if (independentMode) independentMode.disabled = false;
       filterToggle.disabled = false;
       filterStores();
       if (showingMap) await showMap();
@@ -1593,6 +1656,10 @@ export async function mountStores(root) {
   });
   listMode.addEventListener('click', showList);
   mapMode.addEventListener('click', showMap);
+  independentMode?.addEventListener('click', () => {
+    if (showingMap) showList();
+    else void showMap();
+  });
   sortCenterButton.addEventListener('click', () => {
     cancelAutomaticLocation();
     sortPosition = map.centerPosition();

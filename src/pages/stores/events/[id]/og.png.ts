@@ -17,7 +17,13 @@ export function getStaticPaths() {
     const ids = new Set(event.groups.flatMap(group => group.storeIds));
     return {
       params: { id: event.id },
-      props: { name: event.name, count: stores.filter(store => ids.has(store.id)).length },
+      props: {
+        name: event.name,
+        count: stores.filter(store => ids.has(store.id)).length,
+        generatedShareImage: event.generatedShareImage,
+        shareImageHeader: event.shareImageHeader,
+        shareImageCaption: event.shareImageCaption,
+      },
     };
   });
 }
@@ -46,7 +52,7 @@ function drawTitle(ctx: SKRSContext2D, title: string) {
 export const GET: APIRoute = async ({ params, props }) => {
   const headers = { 'Content-Type': 'image/png' };
   const poster = resolve('src/assets/store-events', `${params.id}.png`);
-  if (existsSync(poster)) return new Response(new Uint8Array(await readFile(poster)), { headers });
+  if (existsSync(poster) && !props.generatedShareImage) return new Response(new Uint8Array(await readFile(poster)), { headers });
 
   const canvas = createCanvas(width, height);
   const ctx = canvas.getContext('2d');
@@ -63,11 +69,11 @@ export const GET: APIRoute = async ({ params, props }) => {
   ctx.textBaseline = 'middle';
   ctx.font = 'bold 36px "Store Event"';
   ctx.fillStyle = '#ffd390';
-  ctx.fillText('發光的店家', inset, 116);
+  ctx.fillText(props.shareImageHeader || '發光的店家', inset, 116);
   drawTitle(ctx, props.name);
   ctx.font = 'bold 38px "Store Event"';
   ctx.fillStyle = '#fff8e8';
-  ctx.fillText(`${props.count} 間參與店家`, inset, 514);
+  ctx.fillText(props.shareImageCaption || `${props.count} 間參與店家`, inset, 514);
 
   return new Response(new Uint8Array(await canvas.encode('png')), { headers });
 };

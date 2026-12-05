@@ -30,8 +30,9 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
     }
     if (legacyId !== null) history.replaceState(history.state, '', url);
     selected = nextSelected;
-    if (tripList && (next.length !== available.length || next.some((event, i) => event !== available[i]))) {
-      available = next;
+    const listed = next.filter(event => event.showInTrips !== false);
+    if (tripList && (listed.length !== available.length || listed.some((event, i) => event !== available[i]))) {
+      available = listed;
       tripList.replaceChildren(...available.map(event => {
         const row = document.createElement('li');
         const link = document.createElement('a');

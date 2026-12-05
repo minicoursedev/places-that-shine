@@ -1,0 +1,3169 @@
+{
+  "title": "憲在台南店家清單",
+  "createdAt": "2026-12-05",
+  "sourcePlaylist": "https://www.youtube.com/playlist?list=PLmkTbJff0yq_iWNLp7wsnJ0iwWF4GY9ST",
+  "notes": [
+    "依既有獨立清單整理；排除已查得歇業依據的店家，同店跨集數合併。",
+    "營業狀態未逐家確認；影片說明地址為歷史資料，並非已核實現址。",
+    "EP21、EP24、EP28、EP29、EP69及憨川特輯的說明未列具體店名，仍有資料缺漏。",
+    "已查證的現址與座標逐步補入，未確認位置的店家仍待查證。"
+  ],
+  "unresolvedVideos": [
+    {
+      "episode": "EP21",
+      "url": "https://www.youtube.com/watch?v=AzjnEyEvHTo"
+    },
+    {
+      "episode": "EP24",
+      "url": "https://www.youtube.com/watch?v=Mot5UVYq1HY"
+    },
+    {
+      "episode": "EP28",
+      "url": "https://www.youtube.com/watch?v=oYTgrUYOdhg"
+    },
+    {
+      "episode": "EP29",
+      "url": "https://www.youtube.com/watch?v=xlI52hz-TMQ"
+    },
+    {
+      "episode": "EP69",
+      "url": "https://www.youtube.com/watch?v=QUZihou8Ntg"
+    },
+    {
+      "episode": "憨川特輯",
+      "url": "https://www.youtube.com/watch?v=h9V5anAyNVE"
+    }
+  ],
+  "stores": [
+    {
+      "id": "xian-3377dd9779ee",
+      "name": "阿銘牛肉麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=rx08Kh3ORiw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "rx08Kh3ORiw": "EP1"
+      },
+      "address": "台南市南區健康路二段252巷17號",
+      "latlng": {
+        "lat": 22.9825,
+        "lng": 120.1905556
+      },
+      "locationSource": {
+        "url": "https://boylondon.tw/2012-10-10-3482/",
+        "note": "影片說明明確指出位於南區健康路；此處為南區本店，與民權路同名親屬店區分；食記座標度分秒換算。 現況佐證：https://www.findglocal.com/TW/Tainan/160746203942685/%E9%98%BF%E9%8A%98%E7%89%9B%E8%82%89%E9%BA%B5；查證日期：2026-12-05。",
+        "type": "published-coordinates"
+      }
+    },
+    {
+      "id": "xian-387771fe6df0",
+      "name": "元圓飲食店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=VwNmYfkGB-Q"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "VwNmYfkGB-Q": "EP2"
+      },
+      "address": "台南市安平區漁光路146號",
+      "latlng": {
+        "lat": 22.9850825,
+        "lng": 120.1538093
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/漁光島元圓餐飲店/@22.9850825,120.1538093,17z/data=!3m1!4b1!4m6!3m5!1s0x346ddf5402c87abb:0x9124d43c36609e27!8m2!3d22.9850825!4d120.1538093!16s%2Fg%2F11dfgsylsd",
+        "note": "Google 地圖店名、門牌、營業時段及近期評論核對；影片及其他依據：https://ifoodie.tw/restaurant/5a4bcb122756dd47076130ae；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-784e74d9e4c4",
+      "name": "羊城油雞",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=sRMJjLaIJa8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "sRMJjLaIJa8": "EP4"
+      },
+      "address": "台南市中西區中正路199巷5號",
+      "latlng": {
+        "lat": 22.9925629,
+        "lng": 120.1979426
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/羊城小食店/@22.9925629,120.1979426,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7686332e0171:0xd9b556f8783984dd!8m2!3d22.9925629!4d120.1979426!16s%2Fg%2F1tfmfkbm",
+        "note": "影片所指中正路羊城小食；2026 年臺南市政府資料列同址。開山路 121 號為不同店家。 現況佐證：https://www.twtainan.net/file/32312/#page=5；查證日期：2026-12-05。 同址及近期營業另經 Google 地圖核對；早期座標來源：https://www.tainanlohas.cc/2014/09/blog-post_11.html。"
+      }
+    },
+    {
+      "id": "xian-40febc2c42ca",
+      "name": "正德街22號飯桌仔菜",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=t0IeDjjT6bo"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區正德街22號",
+      "latlng": {
+        "lat": 22.9940833,
+        "lng": 120.1955278
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2018/05/22.html",
+        "note": "食記所列地址與影片標題相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "t0IeDjjT6bo": "EP5"
+      }
+    },
+    {
+      "id": "xian-8d968be61d78",
+      "name": "戽斗米糕",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=DftHjWcNbOY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "DftHjWcNbOY": "EP6"
+      },
+      "address": "台南市中西區金華路四段98號",
+      "latlng": {
+        "lat": 22.9985,
+        "lng": 120.1949444
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2015/01/blog-post_24.html",
+        "note": "原文座標度分秒換算；2026 年食記同名同址。 現況佐證：https://momoblog.tw/hdmg/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-4bfe5f60ac12",
+      "name": "鬍鬚忠牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=XKRcc1mYeSM"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "XKRcc1mYeSM": "EP8"
+      },
+      "address": "台南市中西區民族路三段91號",
+      "latlng": {
+        "lat": 22.998374,
+        "lng": 120.196903
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%AC%8D%E9%AC%9A%E5%BF%A0%E7%89%9B%E8%82%89%E6%B9%AF&query_place_id=ChIJ7f-bjmZ2bjQRZXmwL_jWvpQ",
+        "note": "同名同址地圖近兩週實訪評論及營業資訊，支持店家仍營業；商業登記異動不等於同址店面已歇業。 Google 地圖商家圖釘與門牌核對；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-41e4a025023d",
+      "name": "阿明豬心",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=6mHlZkRH3Do"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "6mHlZkRH3Do": "EP9"
+      },
+      "address": "台南市中西區保安路72號",
+      "latlng": {
+        "lat": 22.9904542,
+        "lng": 120.1961378
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/阿明豬心冬粉/@22.9904542,120.1961378,17z/data=!3m1!4b1!4m6!3m5!1s0x346e767ae3f1404d:0xb5f72c47ecac29ed!8m2!3d22.9904542!4d120.1961378!16s%2Fg%2F11bcdx1gdp",
+        "note": "Google 地圖同址及店家點位；2026-11-04 實際復業報導：https://news.ebc.net.tw/news/living/579115；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-198d62f88cbe",
+      "name": "阿卿杏仁茶",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=2GJcHeAG1BE"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "2GJcHeAG1BE": "EP10"
+      },
+      "address": "台南市中西區保安路82號",
+      "latlng": {
+        "lat": 22.990458,
+        "lng": 120.195933
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20130618121728",
+        "note": "店家座標與近期報導同名同址，店名亦稱阿卿傳統飲品冰品。 現況佐證：https://www.youtube.com/watch?v=Js06r80yKxo；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-a7184946c0a7",
+      "name": "順天肉燥飯（海安路一段97號無名肉燥飯）",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=aNLm0OcBPzU"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "aNLm0OcBPzU": "EP11"
+      },
+      "address": "台南市中西區海安路一段97號",
+      "latlng": {
+        "lat": 22.989992,
+        "lng": 120.195072
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://khc.twagoda.com/entry/93350712.html",
+        "note": "店名與海安路97號相符，公開資料列同址座標；2025 年臺南市政府設立登記與同址店名吻合。 現況佐證：https://w3fs.tainan.gov.tw/Download.ashx?n=MTE0MDjllYbmpa3moLjlh4boqK3nq4vmuIXlhooucGRm&u=LzAwMS9VcGxvYWQvMjIvcmVsZmlsZS8xMDEwMi84NzY4MjIxLzg4NGI5YTRlLWE5MzQtNGEzNy04NjU3LTkzYzE5ZDAyMTlhZi5wZGY%3D#page=11；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-970f29e9da0f",
+      "name": "泰成水果店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=3LakcyeOAX0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "3LakcyeOAX0": "EP12"
+      },
+      "address": "台南市中西區正興街80號",
+      "latlng": {
+        "lat": 22.9944661,
+        "lng": 120.1971469
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com.tw/maps/place/%E6%B3%B0%E6%88%90%E6%B0%B4%E6%9E%9C%E5%86%B0%E5%BA%97/%4022.994471%2C120.1949529%2C17z/data%3D%213m1%214b1%214m5%213m4%211s0x346e7664f786d38d%3A0xf4dc109552f8fa31%218m2%213d22.9944661%214d120.1971469?hl=zh-TW&shorturl=1",
+        "note": "Google 地圖店家網址所列座標與正興街 80 號吻合。 現況佐證：https://tours.tainanoutlook.com/food/tai-cheng-fruit-melon-ice；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d663085a4208",
+      "name": "火城麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=eEAAr86KkcY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "eEAAr86KkcY": "EP13"
+      },
+      "address": "台南市南區灣裡路404號",
+      "latlng": {
+        "lat": 22.9244167,
+        "lng": 120.1829444
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/07/blog-post_30.html",
+        "note": "原文座標度分秒換算；市府旅遊網同名同址。 現況佐證：https://www.twtainan.net/zh-tw/shop/consume/7961/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-1739b36687c9",
+      "name": "筑馨居",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=PMQjHJfqamk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "PMQjHJfqamk": "EP17"
+      },
+      "address": "台南市中西區信義街69號",
+      "latlng": {
+        "lat": 23.000392,
+        "lng": 120.195061
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20130118031952&view=pc",
+        "note": "公開店家資料直接提供座標；米其林指南同名同址。 現況佐證：https://guide.michelin.com/tw/zh_TW/tainan-region/tainan/restaurant/zhu-xin-ju；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-8e0653376c3f",
+      "name": "國棟麵店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=GrM79tdv5Ho"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市南區國民路14號",
+      "latlng": {
+        "lat": 22.9675556,
+        "lng": 120.2151944
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2026/03/guodong-noodles.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "GrM79tdv5Ho": "EP18"
+      }
+    },
+    {
+      "id": "xian-7c2e4abe9404",
+      "name": "南興鱔魚意麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=2EDg2vctcVU"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區康樂街92號",
+      "latlng": {
+        "lat": 22.99275,
+        "lng": 120.1945278
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2021/08/Nan-Xing-Eel-Noodles.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "2EDg2vctcVU": "EP19"
+      }
+    },
+    {
+      "id": "xian-250b88e10565",
+      "name": "芳仔香腸熟肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=mCKzAxaV76E"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "mCKzAxaV76E": "EP20"
+      },
+      "address": "台南市南區賢南街67號",
+      "latlng": {
+        "lat": 22.9808486,
+        "lng": 120.1879413
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B3%E4%BB%94%E9%A6%99%E8%85%B8%E7%86%9F%E8%82%89&query_place_id=ChIJg51a1Nh1bjQR2gWHHN2jd_8",
+        "note": "Google 地圖商家圖釘：芳仔香腸熟肉，702臺南市南區金華里賢南街67號。營業與影片店家依據：https://rankedfood.com/restaurant/%E8%8A%B3%E4%BB%94%E9%A6%99%E8%85%B8%E7%86%9F%E8%82%89/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-7c104cfb88af",
+      "name": "磨磨 茶",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=DlFwI6d2AYA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "DlFwI6d2AYA": "EP22"
+      },
+      "address": "台南市中西區北門路一段161巷2號",
+      "latlng": {
+        "lat": 22.9957137,
+        "lng": 120.2116743
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/磨磨茶飲店/@22.9957137,120.2116743,17z/data=!3m1!4b1!4m6!3m5!1s0x346e768c6d411607:0x7b71790c05e19cd6!8m2!3d22.9957137!4d120.2116743!16s%2Fg%2F11cp5s9f56",
+        "note": "影片介紹石磨茶和火車站附近位置；Google 地圖同址有營業時段及近期評論。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6ed3bbabb2b0",
+      "name": "梅鑫海產店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=J94xlTPU1GA"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區海安路二段330巷1號",
+      "latlng": {
+        "lat": 22.9995278,
+        "lng": 120.1985278
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2025/07/mei-xin-seafood-40-years-popular-taiwanese-restaurant.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "J94xlTPU1GA": "EP23"
+      }
+    },
+    {
+      "id": "xian-cdf28b993a64",
+      "name": "大同路古早味鍋燒意麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=y1S0ywTeW_g"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市東區大同路一段211號",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "y1S0ywTeW_g": "EP25"
+      },
+      "address": "台南市東區大同路一段211號",
+      "latlng": {
+        "lat": 22.9837377,
+        "lng": 120.2112701
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%90%8C%E8%B7%AF%E5%8F%A4%E6%97%A9%E5%91%B3%E9%8D%8B%E7%87%92%E6%84%8F%E9%BA%B5&query_place_id=ChIJg11ZB4R2bjQRIWzXYHXLd5g",
+        "note": "Google 地圖商家圖釘：大同路古早味鍋燒意麵，701臺南市東區大同里大同路一段211號。營業與影片店家依據：https://www.iceo.tw/2026/06/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-5206cf28bd14",
+      "name": "小茂屋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=y1S0ywTeW_g"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市東區長榮路三段40號",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "y1S0ywTeW_g": "EP25"
+      },
+      "address": "台南市東區長榮路三段40號",
+      "latlng": {
+        "lat": 22.993076,
+        "lng": 120.221774
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-item.aspx?pid=G20160919093627",
+        "note": "影片 EP25 指明長榮路三段 40 號，此座標來源與 2026 食記同址。 現況佐證：https://uptogo.com.tw/%E6%97%85%E9%81%8A/%E5%8F%B0%E5%8D%97%E5%B0%8F%E8%8C%82%E5%B1%8B/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-bcbaa3e29013",
+      "name": "民族鍋燒老店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "https://www.youtube.com/watch?v=zTmCqKccTfo"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市中西區忠義路二段197號",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "y1S0ywTeW_g": "EP25",
+        "zTmCqKccTfo": "EP85"
+      },
+      "address": "台南市中西區忠義路二段197號",
+      "latlng": {
+        "lat": 22.9972025,
+        "lng": 120.2042819
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%8E%E5%AA%BD%E5%AA%BD%E6%B0%91%E6%97%8F%E9%8D%8B%E7%87%92%E8%80%81%E5%BA%97&query_place_id=ChIJv4DxkWF2bjQRbgq0utUR2gc",
+        "note": "影片 EP25 即列忠義路197號；近期報導及 Google 地圖近期評論確認同址營業。 https://woman.udn.com/woman/story/123162/9327109 Google 地圖商家圖釘與門牌核對；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-e77979038c05",
+      "name": "醇涎坊古早味鍋燒意麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "https://www.youtube.com/watch?v=s6KBFNGMQuA"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市中西區保安路53號",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "address": "台南市中西區保安路53號",
+      "latlng": {
+        "lat": 22.9902778,
+        "lng": 120.1964167
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/05/blog-post_24.html",
+        "note": "公開食記的店址與影片說明一致；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "y1S0ywTeW_g": "EP25",
+        "s6KBFNGMQuA": "EP154"
+      }
+    },
+    {
+      "id": "xian-3be8eb38d3e8",
+      "name": "閒情茗品屋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "https://www.youtube.com/watch?v=nA0Gpo_UU4Q"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市南區金華路二段57巷97號",
+        "sourceUrl": "https://www.youtube.com/watch?v=y1S0ywTeW_g",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "y1S0ywTeW_g": "EP25",
+        "nA0Gpo_UU4Q": "EP84"
+      },
+      "address": "台南市南區金華路二段57巷97號",
+      "latlng": {
+        "lat": 22.9785264,
+        "lng": 120.1876895
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%96%92%E6%83%85%E8%8C%97%E5%93%81%E5%B1%8B&query_place_id=ChIJE1obrd51bjQRPpJoXlo2RCI",
+        "note": "Google 地圖商家圖釘：閒情茗品屋，702臺南市南區金華里金華路二段57巷97號。營業與影片店家依據：https://sunsjourney.com/%E3%80%90%E4%B8%8D%E5%B0%88%E6%A5%AD%E9%A3%9F%E8%A8%98%E3%80%91%E5%8F%B0%E5%8D%97%E5%8D%97%E5%8D%80%EF%BD%9C%E9%96%92%E6%83%85%E8%8C%97%E5%93%81%E5%B1%8B%EF%BD%9C%E4%BE%86%E8%B7%9F%E8%91%97%E5%9C%AD/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-30c259f9358e",
+      "name": "再發號百年肉粽",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=HnMEbq8Lp0w"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市民權路二段71號",
+        "sourceUrl": "https://www.youtube.com/watch?v=HnMEbq8Lp0w",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "HnMEbq8Lp0w": "EP26"
+      },
+      "address": "台南市中西區民權路二段71號",
+      "latlng": {
+        "lat": 22.994254,
+        "lng": 120.2050103
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tcmb.culture.tw/zh-tw/detail?id=608706&indexCode=Culture_Place",
+        "note": "文化部國家文化記憶庫列地址座標；2026 年資料核對同址。 現況佐證：https://www.travelers-guide.net/taiwan/tainan/shop-zaifahao/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-c7a1bb8062ff",
+      "name": "劉家肉粽（西門路二段439號）",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=HnMEbq8Lp0w"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市西門路二段439號",
+        "sourceUrl": "https://www.youtube.com/watch?v=HnMEbq8Lp0w",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "HnMEbq8Lp0w": "EP26"
+      },
+      "address": "台南市中西區西門路二段439號",
+      "latlng": {
+        "lat": 22.9995841,
+        "lng": 120.2010273
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/劉家粽子+西門店/@22.9995841,120.2010273,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7660e6b1dd5b:0xedaaf456a5d013dc!8m2!3d22.9995841!4d120.2010273!16s%2Fg%2F1v3_0f5n",
+        "note": "公開座標來源與 2026 年實際造訪記錄均為西門店。 現況佐證：https://tabelog.com/taiwan/A5411/A541101/54001654/；查證日期：2026-12-05。 同址及近期營業另經 Google 地圖核對；早期座標來源：https://tainan.fun-taiwan.com/fnf-item.aspx?pid=G20170817021006。"
+      }
+    },
+    {
+      "id": "xian-7e6bd94df248",
+      "name": "安平古早味肉粽",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=HnMEbq8Lp0w"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市運河路13巷6弄3-1號",
+        "sourceUrl": "https://www.youtube.com/watch?v=HnMEbq8Lp0w",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "sourceEpisodeLabels": {
+        "HnMEbq8Lp0w": "EP26"
+      },
+      "address": "台南市安平區運河路13巷6弄3-1號",
+      "latlng": {
+        "lat": 22.999317,
+        "lng": 120.163209
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/安平老店+古早味肉粽/@22.999317,120.163209,17z/data=!3m1!4b1!4m6!3m5!1s0x346e761ccb05bd45:0x82edfe69c99e85dd!8m2!3d22.999317!4d120.163209!16s%2Fg%2F11cny1g1cq",
+        "note": "Google 地圖店名、門牌、營業時段及近期評論核對；影片及其他依據：https://haohui2017.com/lifestyle/anping-allfood/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-3b29d2872792",
+      "name": "海龍肉粽",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=HnMEbq8Lp0w"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市金華路四段134號",
+        "sourceUrl": "https://www.youtube.com/watch?v=HnMEbq8Lp0w",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "address": "台南市中西區金華路四段134號",
+      "latlng": {
+        "lat": 22.9992222,
+        "lng": 120.19525
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2023/05/hailong-zongzi.html",
+        "note": "公開食記的店址與影片說明一致；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "HnMEbq8Lp0w": "EP26"
+      }
+    },
+    {
+      "id": "xian-7ddb43830b6b",
+      "name": "上海味香小吃店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ayncOEuAaYc"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市民權路一段273號",
+        "sourceUrl": "https://www.youtube.com/watch?v=ayncOEuAaYc",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "address": "台南市中西區民權路一段273號",
+      "latlng": {
+        "lat": 22.9932778,
+        "lng": 120.2066944
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2024/02/shanghai-flavor-dumplings.html",
+        "note": "公開食記的店址與影片說明一致；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "ayncOEuAaYc": "EP27"
+      }
+    },
+    {
+      "id": "xian-2ca62308f9ac",
+      "name": "上海好味道小籠湯包",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ayncOEuAaYc",
+        "https://www.youtube.com/watch?v=T6QVC_Fm-tI"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市東區東安路26號",
+        "sourceUrl": "https://www.youtube.com/watch?v=ayncOEuAaYc",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "address": "台南市東區東安路26號",
+      "latlng": {
+        "lat": 22.9915556,
+        "lng": 120.2262778
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2025/05/xiaolongbao-east-tainan.html",
+        "note": "公開食記的店址與影片說明一致；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "ayncOEuAaYc": "EP27",
+        "T6QVC_Fm-tI": "EP102"
+      }
+    },
+    {
+      "id": "xian-cb33ea0ce7fc",
+      "name": "上海華都小吃",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ayncOEuAaYc"
+      ],
+      "businessStatus": "unverified",
+      "sourceAddress": {
+        "text": "台南市民權路二段28號",
+        "sourceUrl": "https://www.youtube.com/watch?v=ayncOEuAaYc",
+        "note": "2021 年影片說明所列地址，尚未核實為現址。"
+      },
+      "address": "台南市中西區民權路二段28號",
+      "latlng": {
+        "lat": 22.9941389,
+        "lng": 120.2061667
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2022/06/Shanghai-Huadu-Restaurant.html",
+        "note": "公開食記的店址與影片說明一致；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "ayncOEuAaYc": "EP27"
+      }
+    },
+    {
+      "id": "xian-8b905a6b445e",
+      "name": "白木11古著店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=3XbHOIdWKwA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "3XbHOIdWKwA": "EP31"
+      },
+      "address": "台南市南區五妃街394號",
+      "latlng": {
+        "lat": 22.9827834,
+        "lng": 120.1959603
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/白木11/@22.9827834,120.1959603,17z/data=!3m1!4b1!4m6!3m5!1s0x346e773e3177d04d:0xc5b392c5bf897591!8m2!3d22.9827834!4d120.1959603!16s%2Fg%2F11fm_lxrgr",
+        "note": "地圖近期評論提及自國華街搬遷至五妃街；舊址及品牌參考：https://www.beams.tw/news/MAP02/ 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-629c6db126d8",
+      "name": "眼鏡仔鱔魚意麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=h1jIIpfFsG0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "h1jIIpfFsG0": "EP32"
+      },
+      "address": "台南市南區新和東路8號",
+      "latlng": {
+        "lat": 22.9674087,
+        "lng": 120.1883189
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8E%9F%E7%9C%BC%E9%8F%A1%E9%B1%94%E9%AD%9A%E6%84%8F%E9%BA%B5&query_place_id=ChIJ5xbTJMN1bjQRsfPTWSJfGUs",
+        "note": "市府資料及地圖近期評論顯示由新建路搬至新和東路8號。 https://tnsouth.tainan.gov.tw/News_Photo_Content.aspx?n=16963&s=8174839 Google 地圖商家圖釘與門牌核對；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-b717d1b17ac8",
+      "name": "唐家泡菜館",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=biDVfS82nPU"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市東區裕農路18號",
+      "latlng": {
+        "lat": 22.985022,
+        "lng": 120.2249937
+      },
+      "category": "正餐",
+      "locationSource": {
+        "type": "existing-store-record",
+        "id": "tang-jia-kimchi",
+        "note": "影片說明的店址與既有店家資料相符；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "biDVfS82nPU": "EP33"
+      }
+    },
+    {
+      "id": "xian-03b44e310fa1",
+      "name": "大菜市包仔王",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=_JYmeH8FGd8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "_JYmeH8FGd8": "EP34"
+      },
+      "address": "台南市中西區西門路一段468號",
+      "latlng": {
+        "lat": 22.9832629,
+        "lng": 120.1977256
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/大菜市包仔王/@22.9832629,120.1977256,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7678e63474a5:0xf439d83da33f2734!8m2!3d22.9832629!4d120.1977256!16s%2Fg%2F1tgqg4tz",
+        "note": "Google 地圖店名、門牌、營業時段及近期評論核對；影片及其他依據：https://www.youtube.com/watch?v=xkeecem6Opg；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-ba8f4f812e0d",
+      "name": "榮盛米糕",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=nminZWh0sNw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "nminZWh0sNw": "EP35"
+      },
+      "address": "台南市中西區中正路271巷康樂市場106、107號",
+      "latlng": {
+        "lat": 22.9922778,
+        "lng": 120.1962222
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2018/04/2018_39.html",
+        "note": "原文座標由度分秒換算；2026 年 11 月實訪同一家榮盛點心。 現況佐證：https://thiskp.com/2026/11/01/tainan-shakariba-rice-cake/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9dedb55635f2",
+      "name": "溪仔香腸熟肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=x7NOtxNLZPs"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區金華路四段110號",
+      "latlng": {
+        "lat": 22.9986944,
+        "lng": 120.1951111
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/12/blog-post_24.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "x7NOtxNLZPs": "EP36"
+      }
+    },
+    {
+      "id": "xian-8defc049706d",
+      "name": "赤崁棺材板",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=BQsNZ_5lAi8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "BQsNZ_5lAi8": "EP37"
+      },
+      "address": "台南市中西區中正路康樂市場180號攤位",
+      "latlng": {
+        "lat": 22.9924444,
+        "lng": 120.1961667
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/05/blog-post_9.html",
+        "note": "原文座標由度分秒換算；旅遊指南 2026 年 11 月核對同址。 現況佐證：https://www.travelers-guide.net/taiwan/tainan/shop-chihkan-coffin/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-1179060e35dd",
+      "name": "福記肉圓",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=WEYvd-L_fbU"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "WEYvd-L_fbU": "EP38"
+      },
+      "address": "台南市中西區府前路一段215號",
+      "latlng": {
+        "lat": 22.9890954,
+        "lng": 120.2037757
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E8%A8%98%E8%82%89%E5%9C%93%E7%B8%BD%E5%BA%97&query_place_id=ChIJvUM2an12bjQRErjaF_ijiyg",
+        "note": "影片 EP38 約 00:30 的紅色半自助告示、磁磚柱及上方軌道與總店地圖相片相符；作者同系列書目亦列福記肉圓總店。影片未直接顯示門牌，依室內影像與書目交叉辨識； Google 地圖同址有營業時段。總店照片：https://www.google.com/maps/place/%E7%A6%8F%E8%A8%98%E8%82%89%E5%9C%93%E7%B8%BD%E5%BA%97/@22.9890954,120.2037757,3a,75y,90t/data=!3m8!1e2!3m6!1sCIHM0ogKEICAgICy5s6hYg!2e10!3e12!7i4032!8i3024!4m9!3m8!1s0x346e767d6a3643bd:0x288ba3f817dab812!8m2!3d22.9890954!4d120.2037757!10e5!16s%2Fg%2F11cntlzfvw；作者書目：https://www.kingstone.com.tw/basic/2017330348359/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-f0315619e56f",
+      "name": "錕羊肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=QeXwCm_IPVI"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區府前路一段341號",
+      "latlng": {
+        "lat": 22.9899167,
+        "lng": 120.1995278
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2015/01/blog-post_31.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "QeXwCm_IPVI": "EP39"
+      }
+    },
+    {
+      "id": "xian-75be692d0309",
+      "name": "阿財點心攤",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=U3kftfh6QIU"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區友愛街206巷6號康樂市場102號",
+      "latlng": {
+        "lat": 22.9923333,
+        "lng": 120.1961667
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2023/11/tainan-style-a-cai-dim-sum.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "U3kftfh6QIU": "EP40"
+      }
+    },
+    {
+      "id": "xian-8d95f562c966",
+      "name": "窄門咖啡",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=uox-qfM9boA"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區南門路67號2樓",
+      "latlng": {
+        "lat": 22.9897222,
+        "lng": 120.2049167
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/05/blog-post_48.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "uox-qfM9boA": "EP42"
+      }
+    },
+    {
+      "id": "xian-d747480084a8",
+      "name": "台灣番薯丸",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=lR5zyl9qrvk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "lR5zyl9qrvk": "EP43"
+      },
+      "address": "台南市中西區北門路一段7號",
+      "latlng": {
+        "lat": 22.9894263,
+        "lng": 120.2112355
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/台灣番薯丸（台南北門總店）/@22.9894263,120.2112355,17z/data=!3m1!4b1!4m6!3m5!1s0x346e768d851e9a9f:0x212668d73f20fce4!8m2!3d22.9894263!4d120.2112355!16s%2Fg%2F11f121lwy_",
+        "note": "影片列3號；舊食記與現址7號徵才資料電話相同，確認同一北門總店。 https://www.walkerland.com.tw/article/view/245249 https://www.chickpt.com.tw/company/Ov2m7b4LP0Xw 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-4bdbb27846b8",
+      "name": "Walking Su 藥膳麻油雞",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=xY6n2SotXwY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "xY6n2SotXwY": "EP44"
+      },
+      "address": "台南市東區東平路260號",
+      "latlng": {
+        "lat": 22.9955597,
+        "lng": 120.2265222
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=Walking+Su+%E8%97%A5%E8%86%B3%E9%BA%BB%E6%B2%B9%E9%9B%9E&query_place_id=ChIJt_GO-MF2bjQRz0Pr0B59Amo",
+        "note": "Google 地圖商家圖釘：Walking Su 藥膳麻油雞，701臺南市東區東光里東平路260號。營業與影片店家依據：https://www.youtube.com/watch?v=CugtPd1SjK8；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6d70ae4446b7",
+      "name": "阿龍意麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=cGIWMoooQh4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "cGIWMoooQh4": "EP45"
+      },
+      "address": "台南市中西區府前路一段60號",
+      "latlng": {
+        "lat": 22.9890789,
+        "lng": 120.2094375
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E9%BE%8D%E6%84%8F%E9%BA%B5&query_place_id=ChIJzRi9GIZ2bjQRr3TCs7oQlyM",
+        "note": "Google 地圖商家圖釘：阿龍意麵，700臺南市中西區開山里府前路一段60號；Google 地圖營業時段及近期評論核對。其他來源：https://www.twtainan.net/zh-tw/shop/consume/1460/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-2d99314104ae",
+      "name": "老黃陽春麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=w-58qb-UGJg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "w-58qb-UGJg": "EP46"
+      },
+      "address": "台南市中西區府前路一段38號",
+      "latlng": {
+        "lat": 22.9890574,
+        "lng": 120.2099891
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%80%81%E9%BB%83%E9%99%BD%E6%98%A5%E9%BA%B5&query_place_id=ChIJGRn0HIZ2bjQRKBtJReOjnEg",
+        "note": "Google 地圖商家圖釘：老黃陽春麵，700臺南市中西區開山里府前路一段38號。營業與影片店家依據：https://www.ifoodie.tw/restaurant/55982fd740b5e30894d72121；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-0444d2dd5d28",
+      "name": "日銘手作リ寿司",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=J_TelrC96sM"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "J_TelrC96sM": "EP47"
+      },
+      "address": "台南市安平區文平路441號",
+      "latlng": {
+        "lat": 22.993655,
+        "lng": 120.1786625
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/日銘鮨/@22.993655,120.1786625,17z/data=!3m1!4b1!4m6!3m5!1s0x346e760dae60d683:0x174f3b785e040a5!8m2!3d22.993655!4d120.1786625!16s%2Fg%2F11dyxl20rr",
+        "note": "Google 地圖店名、門牌、營業時段及近期評論核對；影片及其他依據：https://findbiz.nat.gov.tw/fts/business/47810987/62100000000014286122；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6d74234d3ae9",
+      "name": "莞固和食",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=5yTtA_SxWK4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "5yTtA_SxWK4": "EP48"
+      },
+      "address": "台南市安平區健康四街3號",
+      "latlng": {
+        "lat": 22.9854923,
+        "lng": 120.1630115
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%8E%9E%E5%9B%BA%E5%92%8C%E9%A3%9F+%E3%81%8C%E3%82%93%E3%81%93+%E5%AE%89%E5%B9%B3%E6%9C%83%E9%A4%A8&query_place_id=ChIJCWq7bgp1bjQR1W5qjO7mnxg",
+        "note": "Google 地圖商家圖釘：莞固和食 がんこ 安平會館，708016臺南市安平區億載里健康四街3號；Google 地圖營業時段及近期評論核對。其他來源：https://www.104.com.tw/company/1a2x6bl0wy；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-106a27c88690",
+      "name": "光明街無名肉燥飯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=8swwNy3Akzo"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "8swwNy3Akzo": "EP49"
+      },
+      "address": "台南市東區東興路193號",
+      "latlng": {
+        "lat": 22.9941807,
+        "lng": 120.229316
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%89%E6%98%8E%E8%A1%97%E7%84%A1%E5%90%8D%E8%82%89%E7%87%A5%E9%A3%AF&query_place_id=ChIJo29H1sF2bjQR9nv2bhNKMLs",
+        "note": "影片 EP49 已列東興路193號；地圖近期評論同址。 https://supertaste.tvbs.com.tw/infocard/19840 Google 地圖商家圖釘與門牌核對；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-04ecb0c84d0a",
+      "name": "安哥台菜海產",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=pKh_HOeK1lg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "pKh_HOeK1lg": "EP50"
+      },
+      "address": "台南市東區崇善路665-1號",
+      "latlng": {
+        "lat": 22.9705437,
+        "lng": 120.2306189
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%93%A5%E5%8F%B0%E8%8F%9C%E6%96%99%E7%90%86%EF%BC%88%E5%B4%87%E5%96%84%E5%BA%97%EF%BC%89&query_place_id=ChIJB4MJqD11bjQRhT9QdwPf3hA",
+        "note": "影片指定崇善店；地圖同址顯示營業。 https://www.isfoodlife.com/2025/09/tainan-ango-taiwanese-restaurant.html 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d6bbd8e755b3",
+      "name": "國榮肉燥飯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=VQ2h52ZxJ9Y"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區大同路一段142號",
+      "latlng": {
+        "lat": 22.9843889,
+        "lng": 120.2109722
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2017/06/blog-post_26.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "VQ2h52ZxJ9Y": "EP52"
+      }
+    },
+    {
+      "id": "xian-db2eb9262010",
+      "name": "945夯海鮮燒烤",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=8tC0XUf9Tzw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "8tC0XUf9Tzw": "EP53"
+      },
+      "address": "台南市永康區崑大路3號",
+      "latlng": {
+        "lat": 22.9977263,
+        "lng": 120.2576452
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/945夯（崑大店）/@22.9977263,120.2576452,17z/data=!3m1!4b1!4m6!3m5!1s0x346e713178fea4b7:0x279a19c2d899f460!8m2!3d22.9977263!4d120.2576452!16s%2Fg%2F11c6tskxy4",
+        "note": "影片指定崑大路3號；地圖同址顯示營業並有近期評論。 https://blog.pinecone.tw/kids-restaurant/1680/ 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-68b9bc73d2d2",
+      "name": "太陽牌冰店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=xn_1jzcPYgo"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "xn_1jzcPYgo": "EP55"
+      },
+      "address": "台南市中西區民權路一段41號",
+      "latlng": {
+        "lat": 22.9895458,
+        "lng": 120.2103119
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/太陽牌冰品/@22.9895458,120.2103119,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7688a925f451:0x45f8d0bc52083634!8m2!3d22.9895458!4d120.2103119!16s%2Fg%2F11b7wngdfq",
+        "note": "影片說明同址，文化部記錄提供座標；2026 食藥署稽查清冊列此址。 現況佐證：https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639251770356472220&type=4#page=22；查證日期：2026-12-05。 同址及近期營業另經 Google 地圖核對；早期座標來源：https://tcmb.culture.tw/zh-tw/detail?id=298574&indexCode=Culture_Place。"
+      }
+    },
+    {
+      "id": "xian-0d7eb2a271f8",
+      "name": "冰ㄉ• かき氷",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=3TiW8-DPG5o"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "3TiW8-DPG5o": "EP56"
+      },
+      "address": "台南市東區崇善路20號",
+      "latlng": {
+        "lat": 22.9817406,
+        "lng": 120.2214117
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/冰ㄉ•+かき氷/@22.9817406,120.2214117,17z/data=!3m1!4b1!4m6!3m5!1s0x346e769eace76ae5:0x5d281eeb91e67985!8m2!3d22.9817406!4d120.2214117",
+        "note": "影片 EP56 原址崇善路155號；舊食記與新址 Google 地圖電話相同，現址顯示營業及近期照片。 舊址佐證：https://www.ptt.cc/man/Tainan/D222/DE49/M.1463859423.A.4E7.html 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-b0abd97080cc",
+      "name": "七海魚皮",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=qQheT9VPjQ8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "qQheT9VPjQ8": "EP57"
+      },
+      "address": "臺南市東區東門路三段177號",
+      "latlng": {
+        "lat": 22.97757,
+        "lng": 120.23449
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/2208/",
+        "note": "影片 EP57 列東門路三段177號；台南旅遊網同址，地址連結明示座標；Google 地圖顯示有營業時間。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-035c23696860",
+      "name": "南保牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=yHwajOkiDqk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "yHwajOkiDqk": "EP58"
+      },
+      "address": "臺南市歸仁區中山路三段262號",
+      "latlng": {
+        "lat": 22.9683335,
+        "lng": 120.2816508
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E4%BF%9D%E7%89%9B%E8%82%89%E6%B9%AF&query_place_id=ChIJt8IbjmNxbjQRZNdaSb3wWWw",
+        "note": "Google 地圖商家圖釘：南保牛肉湯，711臺南市歸仁區南興里中山路三段262號；Google 地圖營業時段及近期評論核對。其他來源：https://ifoodie.tw/restaurant/63d08c15e94eda7a99da4884-%E5%8D%97%E4%BF%9D%E7%89%9B%E8%82%89%E6%B9%AF；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9708f4270681",
+      "name": "竹香園甕仔雞",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=yigIJisRov8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "yigIJisRov8": "EP59"
+      },
+      "address": "臺南市安平區建平十七街3號",
+      "latlng": {
+        "lat": 22.9969874,
+        "lng": 120.1852237
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E9%A6%99%E5%9C%92%E7%94%95%E7%BC%B8%E9%9B%9E-%E5%AE%89%E5%B9%B3%E5%BA%97&query_place_id=ChIJm8WI6uZ3bjQRMtjEB11doNo",
+        "note": "Google 地圖商家圖釘：竹香園甕缸雞-安平店，708臺南市安平區建平里建平十七街3號；影片店址及 Google 地圖營業時段已核對。影片 EP59 同址（安平店），2026-12-05 Google 地圖顯示同名同址與營業時間，未標示永久歇業；待補座標。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6773b89303b3",
+      "name": "鮮蒸蝦仁肉圓",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=I119zrxArlw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "I119zrxArlw": "EP60"
+      },
+      "address": "臺南市東區裕農路609號",
+      "latlng": {
+        "lat": 22.9887509,
+        "lng": 120.2352251
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%AE%AE%E8%92%B8%E8%9D%A6%E4%BB%81%E8%82%89%E5%9C%93&query_place_id=ChIJhYfE77t2bjQRHmuOLTYwWVc",
+        "note": "Google 地圖商家圖釘：鮮蒸蝦仁肉圓，701臺南市東區後甲里裕農路609號；影片店址及 Google 地圖營業時段已核對。其他來源：https://www.google.com/maps/search/鮮蒸蝦仁肉圓 臺南市東區裕農路609號；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-3200a1e98777",
+      "name": "上濱小吃店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=P8TsWuhU2Wg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "P8TsWuhU2Wg": "EP62"
+      },
+      "address": "臺南市安南區北安路二段169號",
+      "latlng": {
+        "lat": 23.0284363,
+        "lng": 120.204524
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%BF%B1%E5%B0%8F%E5%90%83%E5%BA%97&query_place_id=ChIJwfov-ql3bjQRaDlAAYvs3Rg",
+        "note": "Google 地圖商家圖釘：上濱小吃店，709臺南市安南區溪東里北安路二段169號；影片 EP62 寫北安路709號有誤或格式不完整；2026 美食文章列169號並直接嵌入本集影片，Google 地圖同址有營業時間。原 709 為該地郵遞區號，不能視為搬遷。 其他佐證：https://uptogo.com.tw/%E7%BE%8E%E9%A3%9F/%E4%B8%8A%E6%BF%B1%E5%B0%8F%E5%90%83%E5%BA%97/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-80cc3b6ff7a1",
+      "name": "牛五藏",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=EcxU7TC7SRk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "EcxU7TC7SRk": "EP63"
+      },
+      "address": "台南市安平區建平路577號",
+      "latlng": {
+        "lat": 22.9948173,
+        "lng": 120.183539
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/劉家莊牛肉爐牛五蔵/@22.9948173,120.183539,17z/data=!3m1!4b1!4m6!3m5!1s0x346e777001b3032f:0x9ad05093b06b9878!8m2!3d22.9948173!4d120.183539!16s%2Fg%2F11f87z6txm",
+        "note": "影片指店主為劉家莊牛肉爐第二代；商業資料及 Google 地圖核對同店，近期業主貼文列同址營業。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-adb700477ea2",
+      "name": "茶大餐飲",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=8EO7i_LofW0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "8EO7i_LofW0": "EP64"
+      },
+      "address": "臺南市東區崇明路379號",
+      "latlng": {
+        "lat": 22.9748927,
+        "lng": 120.2227111
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E5%A4%A7%E9%A4%90%E9%A3%B2%E6%96%87%E5%8C%96%E4%BA%8B%E6%A5%AD&query_place_id=ChIJ-_GHtCB0bjQRjSALXO_fbfs",
+        "note": "Google 地圖商家圖釘：茶大餐飲文化事業，701臺南市東區崇學里崇明路379號；影片店址及 Google 地圖營業時段已核對。影片 EP64 同址，2026-12-05 Google 地圖顯示同名同址與營業時段，未標示永久歇業；待補座標。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-dd98b3606265",
+      "name": "Yakiniku SHOJO",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=MI7mku6C_90"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "MI7mku6C_90": "EP65"
+      },
+      "address": "台南市東區育樂街250號1樓",
+      "latlng": {
+        "lat": 22.9919658,
+        "lng": 120.2144159
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%84%BC%E8%82%89%E3%82%B7%E3%83%A7%E3%82%B8%E3%83%A7&query_place_id=ChIJR6ImW452bjQRaNxfsRX2CAw",
+        "note": "影片 EP65 列東區育樂街250號；Google 地圖同址有營業時段，是台南旗艦店，不可混淆安平分店。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d40921ec8313",
+      "name": "老泰羊肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=W0aTPMOkxwU"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "W0aTPMOkxwU": "EP66"
+      },
+      "address": "臺南市中西區青年路206號",
+      "latlng": {
+        "lat": 22.99152777777778,
+        "lng": 120.21069444444444
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/12/blog-post_12.html",
+        "note": "樂活台南明列同名店青年路206號與度分秒座標；Google 地圖同地址與營業時間。 現況佐證：https://www.google.com/maps/search/老泰羊肉+台南；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-0d461578dc53",
+      "name": "王氏魚皮",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=cuBMI_BtLJM"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市安平區安平路612號",
+      "latlng": {
+        "lat": 22.9989167,
+        "lng": 120.1689167
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2024/04/wang-milkfish-skin.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "cuBMI_BtLJM": "EP67"
+      }
+    },
+    {
+      "id": "xian-2fea30e5a599",
+      "name": "二空村長涼麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=aRF4QG_VWcA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "aRF4QG_VWcA": "EP68"
+      },
+      "address": "臺南市中西區永華路一段94號",
+      "latlng": {
+        "lat": 22.9877739,
+        "lng": 120.1943645
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%8C%E7%A9%BA%E6%9D%91%E9%95%B7%E6%B6%BC%E9%BA%B5%28%E6%B0%B8%E8%8F%AF%E5%BA%97%29&query_place_id=ChIJifa39_J3bjQRG4p9ymgOCmk",
+        "note": "Google 地圖商家圖釘：二空村長涼麵(永華店)，700臺南市中西區南廠里永華路一段94號；Google 地圖顯示營業時段；其他依據：https://www.twtainan.net/zh-tw/shop/consume/1804/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-7c0c149955ff",
+      "name": "下港阿宏牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=uGRRwvSJ0t4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "uGRRwvSJ0t4": "EP70"
+      },
+      "address": "臺南市安平區安平路392號",
+      "latlng": {
+        "lat": 22.998232,
+        "lng": 120.175232
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E6%B8%AF%E9%98%BF%E5%AE%8F%E7%89%9B%E8%82%89%E6%B9%AF&query_place_id=ChIJZTWAkRF2bjQR4negeaCDQI4",
+        "note": "影片 EP70 原址386號；2026 文章明列2024年11月由386號搬至392號；Google 地圖同名392號有營業時間。 其他佐證：https://www.iyp.com.tw/063581478；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-0871788328b6",
+      "name": "廚房有雞",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=OsOzIckVRJ8"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市北區北安路一段161號",
+      "latlng": {
+        "lat": 23.0174167,
+        "lng": 120.2086944
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2022/08/chicken-kitchen.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "OsOzIckVRJ8": "EP71"
+      }
+    },
+    {
+      "id": "xian-1af43b8cd08c",
+      "name": "小南米糕",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=U3KYMCbaOvc"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市東區大同路一段189號",
+      "latlng": {
+        "lat": 22.9841667,
+        "lng": 120.2112222
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2016/11/blog-post_7.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "U3KYMCbaOvc": "EP72"
+      }
+    },
+    {
+      "id": "xian-11a03a4661e1",
+      "name": "精忠三村米糕店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=nFnXPFVk3N0"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市東區建東街63巷17號",
+      "latlng": {
+        "lat": 22.9906389,
+        "lng": 120.2361667
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2025/08/houjia-rice-cake-tainan.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "nFnXPFVk3N0": "EP73"
+      }
+    },
+    {
+      "id": "xian-e261696b8bf8",
+      "name": "阿棠牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=fTkpkDwvXg0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "fTkpkDwvXg0": "EP74"
+      },
+      "address": "臺南市中西區府前路二段180號",
+      "latlng": {
+        "lat": 22.9914938,
+        "lng": 120.1933784
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%A3%A0%E7%89%9B%E8%82%89%E6%B9%AF&query_place_id=ChIJvQzvxXp2bjQRq7b74SXEkFU",
+        "note": "Google 地圖商家圖釘：阿棠牛肉湯，700臺南市中西區府前里府前路二段180號；EP74 列尊王路93號；舊食記內文為93號，頁面現更新同店地址至府前路二段180號；Google 用93號搜尋導向180號同店且顯示營業時段。 其他佐證：https://ifoodie.tw/post/624e49cca62728258e377d7c；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-b0e1ed62bd82",
+      "name": "璞味綿綿冰",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=dHe6ZorjqJA"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市東區東安路172-1號",
+      "latlng": {
+        "lat": 22.9949722,
+        "lng": 120.2270278
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2025/09/tainan-rongshu-ice.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "dHe6ZorjqJA": "EP75"
+      }
+    },
+    {
+      "id": "xian-daf4342572a5",
+      "name": "山記魚仔店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=veqGAU44-m4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "veqGAU44-m4": "EP76"
+      },
+      "address": "臺南市中西區府前路一段120號",
+      "latlng": {
+        "lat": 22.989088,
+        "lng": 120.208043
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20111206100420",
+        "note": "瘋台灣明列同名店座標；Google 地圖同名店地址及營業時間。 現況佐證：https://www.google.com/maps/search/山記魚仔店+台南；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-993fa0a2606c",
+      "name": "大菜市無名羊肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=lUCinR2vX5I"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "lUCinR2vX5I": "EP77"
+      },
+      "address": "臺南市中西區府前路二段144號",
+      "latlng": {
+        "lat": 22.99134,
+        "lng": 120.19446
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/8815/",
+        "note": "影片 EP77、台南旅遊網均列府前路二段144號，旅遊網地址連結明示座標。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-2740888a1d24",
+      "name": "昌仔虱目魚",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=AF5zZL-YOSM"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "AF5zZL-YOSM": "EP78"
+      },
+      "address": "臺南市南區中華西路一段210號",
+      "latlng": {
+        "lat": 22.9797947,
+        "lng": 120.1853388
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%98%8C%E4%BB%94%E8%99%B1%E7%9B%AE%E9%AD%9A%E5%B0%88%E8%B3%A3%E5%BA%97&query_place_id=ChIJMfpr8951bjQR0pLf_GcsDG4",
+        "note": "Google 地圖商家圖釘：昌仔虱目魚專賣店，702臺南市南區金華里中華西路一段210號；Google 地圖營業時段及近期評論核對。其他來源：https://4a8f0042.wixsite.com/my-site；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-1b9f73e8c2e7",
+      "name": "體育場阿輝黑輪",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=tMnCxhRiR_A"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "tMnCxhRiR_A": "EP79"
+      },
+      "address": "臺南市南區大林路121號",
+      "latlng": {
+        "lat": 22.9753561,
+        "lng": 120.2111632
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%BC%9D%E9%BB%91%E8%BC%AA&query_place_id=ChIJHR5qYil0bjQRfrY8IMFW0Rc",
+        "note": "Google 地圖商家圖釘：阿輝黑輪，702臺南市南區大林里大林路121號；影片店址及 Google 地圖營業時段已核對。影片 EP79 同址，2026-12-05 Google 地圖顯示同名同址與營業時段，未標示永久歇業；待補座標。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6cd31b38b151",
+      "name": "集品蝦仁飯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ZkBE4YwR-CA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "ZkBE4YwR-CA": "EP81"
+      },
+      "address": "臺南市中西區海安路一段107號",
+      "latlng": {
+        "lat": 22.990276,
+        "lng": 120.195128
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20130611124555",
+        "note": "瘋台灣明列同名店座標；Google 地圖同名店地址與營業時間。 現況佐證：https://www.google.com/maps/search/集品蝦仁飯；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d1aa6c238cdd",
+      "name": "觀光城雪乳冰",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=_iN_tWcNoEw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "_iN_tWcNoEw": "EP83"
+      },
+      "address": "臺南市南區新孝路102巷67號",
+      "latlng": {
+        "lat": 22.9784681,
+        "lng": 120.1873777
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%8F%B0%E5%8D%97%E8%A7%80%E5%85%89%E5%9F%8E%E9%9B%AA%E4%B9%B3%E5%86%B0&query_place_id=ChIJW86EnL1yBxQRcPO4m8-uOKc",
+        "note": "影片 EP83 地址觀光城愛區67號；2012食記同時列出新孝路102巷67號（大台南觀光城愛區）；Google 同名新孝路102巷67號有營業時間。 其他佐證：https://ifoodie.tw/restaurant/55982c4740b5e30894d71f9a；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-2cd75c14224c",
+      "name": "你聽我說COFFEE HOLLOW",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Z3RM1FusP1Y"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Z3RM1FusP1Y": "EP86"
+      },
+      "address": "台南市中西區民生路一段148號",
+      "latlng": {
+        "lat": 22.9942125,
+        "lng": 120.200557
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/你聽我說COFFEE+HOLLOW/@22.9942125,120.200557,17z/data=!3m1!4b1!4m6!3m5!1s0x346e77f8b545c569:0x796a993d49b1cd8a!8m2!3d22.9942125!4d120.200557!16s%2Fg%2F11pclgnkfy",
+        "note": "影片 EP86 同址，Google 地圖同址有營業時段及近期評論。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-3a887755ef95",
+      "name": "阿元羊肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=zNfCwtPZn1U"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "zNfCwtPZn1U": "EP87"
+      },
+      "address": "臺南市永康區中華路659-3號",
+      "latlng": {
+        "lat": 23.0155242,
+        "lng": 120.2292388
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E5%85%83%E7%BE%8A%E8%82%89%E5%BA%97&query_place_id=ChIJQ-10xt92bjQRYix8yvtMji0",
+        "note": "Google 地圖商家圖釘：阿元羊肉店，710臺南市永康區安康里中華路659-3號；影片店址及 Google 地圖營業時段已核對。影片 EP87 同址（），2026-12-05 Google 地圖顯示同名同址與營業時間，未標示永久歇業；待補座標。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-a1e434872630",
+      "name": "鹽鄉民宿餐廳",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=9FGKKXbbU-E"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "9FGKKXbbU-E": "EP88"
+      },
+      "address": "臺南市北門區井子脚57號",
+      "latlng": {
+        "lat": 23.260481,
+        "lng": 120.110439
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20140528102500",
+        "note": "瘋台灣明列同名店座標；Google 地圖同名店地址。 現況佐證：https://www.google.com/maps/search/鹽鄉民宿餐廳；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-19e1eda2e370",
+      "name": "知味台菜料理",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=M7EEXF7WUx0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "M7EEXF7WUx0": "EP89"
+      },
+      "address": "臺南市中西區中成路28號",
+      "latlng": {
+        "lat": 22.9972782,
+        "lng": 120.2052305
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E7%9F%A5%E5%91%B3%E6%96%99%E7%90%86%E9%A4%A8&query_place_id=ChIJyX31rGh2bjQR6KldfOS4MsI",
+        "note": "Google 地圖商家圖釘：知味料理館，700臺南市中西區赤嵌里中成路28號；影片內容與店家資訊相符，Google 地圖顯示營業時段。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-f8778783d3f7",
+      "name": "武廟肉圓",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ZSrzdVd_XbE"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "ZSrzdVd_XbE": "EP90"
+      },
+      "address": "臺南市中西區永福路二段225號",
+      "latlng": {
+        "lat": 22.996239,
+        "lng": 120.201997
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://tainan.fun-taiwan.com/fnf-Item.aspx?pid=G20110822094415",
+        "note": "瘋台灣明列同名店座標；Google 地圖同名店地址與營業時間。 現況佐證：https://www.google.com/maps/search/武廟肉圓+台南；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-3cc5c952494f",
+      "name": "府東街147號無名蔥油餅",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=6MK3Y_AejrU"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "6MK3Y_AejrU": "EP91"
+      },
+      "address": "臺南市東區府東街147號",
+      "latlng": {
+        "lat": 22.9864504,
+        "lng": 120.2164546
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%BA%9C%E6%9D%B1%E8%A1%97147%E8%99%9F%E8%94%A5%E6%B2%B9%E9%A4%85&query_place_id=ChIJwcKoNYV2bjQRhZuv03osRBs",
+        "note": "影片 EP91 同址，其他食記同址；現況及座標待查。 2026-12-05 Google 地圖同址有營業時段。 其他佐證：https://13shaniu.tw/fudong-street/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d4967fbfb62c",
+      "name": "西羅殿牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=XXoPU155a80"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "XXoPU155a80": "EP92"
+      },
+      "address": "臺南市北區公園南路98號",
+      "latlng": {
+        "lat": 23.00102,
+        "lng": 120.20841
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/6479/",
+        "note": "台南旅遊網同名同址，地址連結明示座標。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-7dd39be9d522",
+      "name": "復興羊肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=oRrv6YrY37M"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "oRrv6YrY37M": "EP93"
+      },
+      "address": "臺南市東區大同路一段39號",
+      "latlng": {
+        "lat": 22.9882338,
+        "lng": 120.2115322
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A9%E8%88%88%E7%BE%8A%E8%82%89&query_place_id=ChIJj6wi5YV2bjQR4gRsKOkcdPI",
+        "note": "Google 地圖商家圖釘：復興羊肉，701臺南市東區大同里大同路一段39號；影片店址及 Google 地圖營業時段已核對。其他來源：https://www.google.com/maps/search/復興羊肉 臺南市東區大同路一段39號；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6735c9445e14",
+      "name": "悅津鹹粥",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=MQFMBdO2MmA"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區西門路二段332號",
+      "latlng": {
+        "lat": 22.9975833,
+        "lng": 120.2008056
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2024/04/yuejin-salty-congee-24hr-open-local-meals-all-in-one.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "MQFMBdO2MmA": "EP94"
+      }
+    },
+    {
+      "id": "xian-8364480b99e3",
+      "name": "豆漿嫂早餐店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=3CnMlbykCs8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "3CnMlbykCs8": "EP95"
+      },
+      "address": "台南市永康區中山南路498號",
+      "latlng": {
+        "lat": 23.0179974,
+        "lng": 120.2398314
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/@23.0179952,120.2397258,3a,75y,114.4h,90t/data=!3m7!1e1!3m5!1sy5YlRtvPHzBHEogzEIH06A!2e0!7i16384!8i8192",
+        "note": "影片 EP95 開頭與總店街景的紅雨棚、白色方格窗、攤車、鄰店及地坪特徵相符；永中店照片的外觀及相鄰郵局不同。影片未列門牌，依街景和店家地址交叉辨識；Google 地圖顯示同址營業時段。永中店對照：https://pboss.tw/soy-milk/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-a93d00737b3f",
+      "name": "保安路米糕",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=FZJARtagjBg"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區保安路16號",
+      "latlng": {
+        "lat": 22.9902778,
+        "lng": 120.1971944
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2020/03/Bao-an-Rd-Rice-cake.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "FZJARtagjBg": "EP96"
+      }
+    },
+    {
+      "id": "xian-104286290451",
+      "name": "阿文米粿",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=V6i0bhjWwjQ"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區保安路74號",
+      "latlng": {
+        "lat": 22.9904722,
+        "lng": 120.1960833
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2026/02/ar-wen-rice-cakes.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "V6i0bhjWwjQ": "EP97"
+      }
+    },
+    {
+      "id": "xian-9b4f4863c651",
+      "name": "安可榨菜肉絲麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Q1lgoJdFnMI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Q1lgoJdFnMI": "EP98"
+      },
+      "address": "台南市仁德區太子路181號",
+      "latlng": {
+        "lat": 22.9911528,
+        "lng": 120.2629387
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%AE%89%E5%8F%AF%E6%A6%A8%E8%8F%9C%E8%82%89%E7%B5%B2%E9%BA%B5&query_place_id=ChIJG9nnNDhxbjQRtwwgktwSSME",
+        "note": "影片 EP98 列仁德區太子路181號；Google 地圖同名同址有營業時間。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-2ca0f61db302",
+      "name": "卡西法No.46廚房",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=-bsRZaCIGig"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "-bsRZaCIGig": "EP99"
+      },
+      "address": "臺南市歸仁區中正六街32號",
+      "latlng": {
+        "lat": 22.9658417,
+        "lng": 120.29351
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%A1%E8%A5%BF%E6%B3%95No.46%E5%BB%9A%E6%88%BF-%E6%AD%B8%E4%BB%81%E5%89%B5%E5%A7%8B%E5%BA%97&query_place_id=ChIJSVYXMolxbjQRUcjdA9AjAbc",
+        "note": "Google 地圖商家圖釘：卡西法No.46廚房-歸仁創始店，711臺南市歸仁區辜厝里中正六街32號；影片店址及 Google 地圖營業時段已核對。其他來源：https://www.google.com/maps/search/卡西法No.46廚房 臺南市歸仁區中正六街32號；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-dc80e5567e15",
+      "name": "旭海安溯水產公司",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=jECckmSu6RA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "jECckmSu6RA": "EP100"
+      },
+      "address": "台南市北門區慈安里380之30號",
+      "latlng": {
+        "lat": 23.2371033,
+        "lng": 120.1057438
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/旭海安溯水產有限公司/@23.2371033,120.1057438,17z/data=!3m1!4b1!4m6!3m5!1s0x346dd4ddf47a6119:0x8fece6c78a98513a!8m2!3d23.2371033!4d120.1057438!16s%2Fg%2F11g9qfcm0n",
+        "note": "公司官網客服中心及 Google 地圖同名同址，定位為公司客服中心，並非影片魚塭；過去參訪資料顯示魚塭需另搭車前往。官網：https://apollo-aquatic.com/apollo/index.php?action=contact；參訪紀錄：https://www.hn.thu.edu.tw/web/announcement/detail.php?cid=9&id=7382；查證日期：2026-12-05。"
+      },
+      "businessStatusNote": "此位置為公司客服中心，非影片魚塭；是否開放參訪及實際地點請先聯繫確認。"
+    },
+    {
+      "id": "xian-63e15740a206",
+      "name": "林家肉燥飯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=WB4GDNeAKKg"
+      ],
+      "businessStatus": "unverified",
+      "address": "臺南市安南區安和路一段106號",
+      "latlng": {
+        "lat": 23.0280112,
+        "lng": 120.2147377
+      },
+      "category": "小吃",
+      "locationSource": {
+        "type": "existing-store-record",
+        "id": "linjia-braised-pork-rice-annan",
+        "note": "影片說明的店址與既有店家資料相符；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "WB4GDNeAKKg": "EP101"
+      }
+    },
+    {
+      "id": "xian-ee627f41f84c",
+      "name": "牛苑溫體牛肉火鍋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=slBr8U_OC5c"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "slBr8U_OC5c": "EP103"
+      },
+      "address": "臺南市中西區中正路140號",
+      "latlng": {
+        "lat": 22.9928,
+        "lng": 120.19936
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/8796/",
+        "note": "影片 EP103 與台南旅遊網、Google 地圖同址，旅遊網地址連結明示座標。其他國旅卡資料庫的座標錯誤，勿用。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9c0a801d63b3",
+      "name": "佑師絕鼎炒飯專門店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=DKZ5_Qtfat0"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市永康區大仁街207-4號",
+      "latlng": {
+        "lat": 23.0055556,
+        "lng": 120.258
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2020/07/Excellent-Fried-Rice-Specialty-Store.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "DKZ5_Qtfat0": "EP105"
+      }
+    },
+    {
+      "id": "xian-47be7b06bffb",
+      "name": "新化街役場",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=oo50SuvAeT8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "oo50SuvAeT8": "EP106"
+      },
+      "address": "臺南市新化區中正路500號",
+      "latlng": {
+        "lat": 23.0382,
+        "lng": 120.30745
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/1788/",
+        "note": "影片 EP106 與台南旅遊網餐廳同址，旅遊網地址連結明示座標。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-29f17f4b86ba",
+      "name": "鬍鬚豬頭飯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Wa0uFZMiRAI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Wa0uFZMiRAI": "EP107"
+      },
+      "address": "臺南市鹽水區南門路89號",
+      "latlng": {
+        "lat": 23.31369,
+        "lng": 120.26902
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/2269/",
+        "note": "影片 EP107 與台南旅遊網同址，旅遊網地址連結明示座標。 2026-12-05 查 Google 地圖同址店家有營業時段，未標示永久歇業。；Google 地圖顯示同址營業時段；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6e941a096771",
+      "name": "158咖啡館",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=9NY26ZKV2PI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "9NY26ZKV2PI": "EP108"
+      },
+      "address": "臺南市佳里區鎮山街158號",
+      "latlng": {
+        "lat": 23.1487147,
+        "lng": 120.1823571
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=158+%E5%92%96%E5%95%A1&query_place_id=ChIJy5vT0Ml4bjQR2pxMeQcM64E",
+        "note": "Google 地圖商家圖釘：158 咖啡，722臺南市佳里區鎮山里鎮山街158號；影片店址及 Google 地圖營業時段已核對。其他來源：https://www.google.com/maps/search/158咖啡館 臺南市佳里區鎮山街158號；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-55a7800fa580",
+      "name": "嘉昌土雞肉飯鋪",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=foe0DpLCdQo"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "foe0DpLCdQo": "EP109"
+      },
+      "address": "臺南市東區崇德路263號",
+      "latlng": {
+        "lat": 22.9784106,
+        "lng": 120.2214868
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%98%89%E6%98%8C%E5%9C%9F%E9%9B%9E%E8%82%89%E9%A3%AF%E8%88%96+%E5%B4%87%E5%BE%B7%E5%BA%97&query_place_id=ChIJxzK4zp12bjQRItedj7IODn4",
+        "note": "Google 地圖商家圖釘：嘉昌土雞肉飯舖 崇德店，701臺南市東區德光里崇德路263號；影片店址及 Google 地圖營業時段已核對。影片 EP109 同址（崇德店），2026-12-05 Google 地圖顯示同名同址與營業時間，未標示永久歇業；待補座標。；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-c66e50945c9e",
+      "name": "南恩咖啡 Minamin Coffee",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=CfuR8OGUHFY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "CfuR8OGUHFY": "EP110"
+      },
+      "address": "台南市永康區忠孝一路185號",
+      "latlng": {
+        "lat": 22.9999352,
+        "lng": 120.2420512
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E6%81%A9%E5%92%96%E5%95%A1Minamin+Coffee&query_place_id=ChIJfcUbyMh2bjQRBdYj-qcULZQ",
+        "note": "影片 EP110 直接列忠孝一路185號；Google 地圖同名同址有營業時間，採預約制。；查證日期：2026-12-05。"
+      },
+      "businessStatusNote": "採預約制，前往前請先確認。"
+    },
+    {
+      "id": "xian-85ef44f2b900",
+      "name": "劉哥麵店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=WklZrb6S_MM"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "WklZrb6S_MM": "EP111"
+      },
+      "address": "臺南市新營區民治路28號",
+      "latlng": {
+        "lat": 23.3110854,
+        "lng": 120.3173897
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8A%89%E5%93%A5%E9%BA%B5%E5%BA%97-%E6%96%B0%E7%87%9F%E5%BA%97&query_place_id=ChIJ-eYXJsOFbjQRXHm6wInIy_I",
+        "note": "Google 地圖商家圖釘：劉哥麵店-新營店，73001臺南市新營區王公里民治路28號；Google 地圖營業時段及近期評論核對。其他來源：https://www.findcompany.com.tw/%E5%8A%89%E5%93%A5%E9%BA%B5%E5%BA%97/37580085；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-97bc2f150be9",
+      "name": "文珍麵館",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=pmt2iEjMi8Y"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "pmt2iEjMi8Y": "EP112"
+      },
+      "address": "臺南市東山區中興路78號",
+      "latlng": {
+        "lat": 23.3231443,
+        "lng": 120.4036024
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%96%87%E7%8F%8D%E9%BA%B5%E9%A4%A8&query_place_id=ChIJRxm_XrmPbjQR-hLGv147PS4",
+        "note": "Google 地圖商家圖釘：文珍麵館，733臺南市東山區東中里中興路78號；影片說明同址，Google 地圖顯示營業時段及近期評論。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d173f8e227a2",
+      "name": "春院子",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=ksax8c9BEKY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "ksax8c9BEKY": "EP113"
+      },
+      "address": "臺南市將軍區將軍里2鄰將富50之8號",
+      "latlng": {
+        "lat": 23.214677,
+        "lng": 120.134376
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://media.taiwan.net.tw/zh-tw/portal/travel/json/hotel_a15010000h_032401",
+        "note": "EP113 是將軍同名民宿餐廳及50-8號；交通部 2026-06 資料含完整地址、座標與正常營運。 現況佐證：https://media.taiwan.net.tw/zh-tw/portal/travel/json/hotel_a15010000h_032401；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-ba1e5f36bd92",
+      "name": "慈味布丁豆花",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=8pzwUekU3Lo"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "8pzwUekU3Lo": "EP114"
+      },
+      "address": "台南市新營區民權路88號",
+      "latlng": {
+        "lat": 23.3067796,
+        "lng": 120.3127296
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%85%88%E5%91%B3%E5%B8%83%E4%B8%81%E8%B1%86%E8%8A%B1&query_place_id=ChIJI4P7MZyFbjQRFRjWdEE0X7w",
+        "note": "Google 地圖商家圖釘：慈味布丁豆花，730臺南市新營區民權里民權路88號；Google 地圖顯示營業時段，影片與其他來源：https://supertaste.tvbs.com.tw/infocard/28378；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-da98340858a9",
+      "name": "民權水煎包",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=8pzwUekU3Lo"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "8pzwUekU3Lo": "EP114"
+      },
+      "address": "台南市新營區民權路88號",
+      "latlng": {
+        "lat": 23.3068545,
+        "lng": 120.3125702
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%B0%91%E6%AC%8A%E6%B0%B4%E7%85%8E%E5%8C%85&query_place_id=ChIJj8HxxduFbjQRRu4FWcEpMJ8",
+        "note": "Google 地圖商家圖釘：民權水煎包，730臺南市新營區民權里民權路88號；Google 地圖顯示營業時段，影片與其他來源：https://www.findcompany.com.tw/%E6%B0%91%E6%AC%8A%E6%B0%B4%E7%85%8E%E5%8C%85；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6c01b73d75cc",
+      "name": "六百番砂鍋鹽焗鴨",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=vMsoDzsWB6k"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "vMsoDzsWB6k": "EP115"
+      },
+      "address": "臺南市南區永成路二段1號",
+      "latlng": {
+        "lat": 22.9392829,
+        "lng": 120.1953375
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AD%E7%99%BE%E7%95%AA%E7%A0%82%E9%8D%8B%E9%B9%BD%E7%84%97%E9%B4%A8&query_place_id=ChIJ7XbJTml1bjQRMJp1tt0rACU",
+        "note": "Google 地圖商家圖釘：六百番砂鍋鹽焗鴨，702臺南市南區喜東里永成路二段1號；Google 地圖顯示營業時段，影片與其他來源：https://www.iyp.com.tw/tax/90394666；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-70c75b89945d",
+      "name": "上品素食",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=IXsXy5oDxIA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "IXsXy5oDxIA": "EP116"
+      },
+      "address": "台南市新營區復興路1-77號",
+      "latlng": {
+        "lat": 23.302544,
+        "lng": 120.31294
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/上品素食/@23.302544,120.31294,17z/data=!3m1!4b1!4m6!3m5!1s0x346e85dde9fbddd1:0x3704d9204781ba83!8m2!3d23.302544!4d120.31294!16s%2Fg%2F11cn2_gm8c",
+        "note": "影片 EP116 指新營第一公有市場此址，地圖有營業時段。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-5a803cb0683b",
+      "name": "關與腸古早味大腸包小腸",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=B65I3r9Gew0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "B65I3r9Gew0": "EP117"
+      },
+      "address": "台南市安南區長和路三段129號",
+      "latlng": {
+        "lat": 23.0633023,
+        "lng": 120.2161266
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/關與腸古早味大腸包小腸/@23.0633023,120.2161266,17z/data=!3m1!4b1!4m6!3m5!1s0x346e79db9593ad5f:0xc74b94690691bc9a!8m2!3d23.0633023!4d120.2161266!16s%2Fg%2F11svrhsvj2",
+        "note": "影片 EP117 指保安宮廟口，地圖有營業時段。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-60fe9350f2f3",
+      "name": "阿華手工魚麵",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=uD--UG0H8D4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "uD--UG0H8D4": "EP118"
+      },
+      "address": "台南市安南區安中路三段241號",
+      "latlng": {
+        "lat": 23.0482515,
+        "lng": 120.178206
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/阿華魚麵/@23.0482515,120.178206,17z/data=!3m1!4b1!4m6!3m5!1s0x346e77c1b868d94d:0xf142b74dec1f2f61!8m2!3d23.0482515!4d120.178206!16s%2Fg%2F1thy_d_v",
+        "note": "影片 EP118 同址，地圖有營業時段。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-1dcd1de4e2c0",
+      "name": "山米咖啡所",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=GrPOd8mOuHU"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市東區長榮路三段50巷4號1樓",
+      "latlng": {
+        "lat": 22.9933835,
+        "lng": 120.2222007
+      },
+      "category": "咖啡廳",
+      "locationSource": {
+        "type": "existing-store-record",
+        "id": "sammi-fine-coffee",
+        "note": "影片說明的店址與既有店家資料相符；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "GrPOd8mOuHU": "EP119"
+      }
+    },
+    {
+      "id": "xian-23c6077d716b",
+      "name": "耐人鱘味",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=nXbbrUZ3pKk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "nXbbrUZ3pKk": "EP120"
+      },
+      "address": "台南市安南區城西街一段223號",
+      "latlng": {
+        "lat": 23.0601869,
+        "lng": 120.1257872
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=台南土城螃蟹專賣店（耐人蟳味）",
+        "note": "影片 EP120 同址，Google 地圖有營業時段；影片說明以食材販售為主，須先電話預約取貨。查證日期：2026-12-05。"
+      },
+      "businessStatusNote": "食材販售與取貨請先電話預約。"
+    },
+    {
+      "id": "xian-d4d232ee622d",
+      "name": "八寶閣御廚房",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Jf7N466f1bg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Jf7N466f1bg": "EP121"
+      },
+      "address": "台南市安平區安億路360號",
+      "latlng": {
+        "lat": 22.9941085,
+        "lng": 120.1607637
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E5%AF%B6%E9%96%A3%E5%BE%A1%E5%BB%9A%E6%88%BF&query_place_id=ChIJ6x7BHhINbjQRX7ssCD8uYFo",
+        "note": "Google 地圖商家圖釘：八寶閣御廚房，708臺南市安平區億載里安億路360號；影片說明同址，Google 地圖顯示營業時段及近期評論。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-21ddd4c4c9b8",
+      "name": "木漢堡",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Cw56njrkrzo"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市安南區安富街21巷98號",
+      "latlng": {
+        "lat": 23.0259167,
+        "lng": 120.2013889
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2023/07/wood-burger-reopening.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "Cw56njrkrzo": "EP122"
+      }
+    },
+    {
+      "id": "xian-c8fbacccc919",
+      "name": "歐家蚵仔煎",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=oK8JDwlCPx0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "oK8JDwlCPx0": "EP123"
+      },
+      "address": "臺南市安平區延平街160號",
+      "latlng": {
+        "lat": 23.0005,
+        "lng": 120.16119
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.twtainan.net/zh-tw/shop/consume/8611/",
+        "note": "臺南旅遊網 2026 年更新同名、地址和營業時間，地圖導覽連結 daddr 提供座標。 現況佐證：https://www.twtainan.net/zh-tw/shop/consume/8611/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-0a84a344cec2",
+      "name": "牛園火鍋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Ui9KHPuujnI"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市安平區平豐路435號",
+      "latlng": {
+        "lat": 22.9944444,
+        "lng": 120.1636111
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2022/10/niuyuen.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "Ui9KHPuujnI": "EP124"
+      }
+    },
+    {
+      "id": "xian-87e6f36d2ec6",
+      "name": "文川梅子雞",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=-zU6Cf84h4w"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "-zU6Cf84h4w": "EP125"
+      },
+      "address": "台南市楠西區灣丘里香蕉山29之2號",
+      "latlng": {
+        "lat": 23.1813837,
+        "lng": 120.5586614
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/文川梅子雞城(楠西)/@23.1813837,120.5586614,17z/data=!3m1!4b1!4m6!3m5!1s0x346e8aafed4f4a15:0xf3820e4ebb75ae7!8m2!3d23.1813837!4d120.5586614!16s%2Fg%2F11b63vx4hc",
+        "note": "樂活台南提供同名店家地址及度分秒座標，座標經換算；近期來源支持同址營業。 現況佐證：https://as660707.com/%E6%96%87%E5%B7%9D%E6%A2%85%E5%AD%90%E9%9B%9E/；查證日期：2026-12-05。 Google 地圖同店標示香蕉山29-2號與近期評論，座標以地圖店家點位為準。"
+      }
+    },
+    {
+      "id": "xian-0a43d8a0aaf0",
+      "name": "阿財土雞屋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Sszos75LM98"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Sszos75LM98": "EP126"
+      },
+      "address": "台南市關廟區中正路547號",
+      "latlng": {
+        "lat": 22.9640805,
+        "lng": 120.3400183
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E8%B2%A1%E5%9C%9F%E9%9B%9E%E5%B1%8B&query_place_id=ChIJEURcBeNxbjQR8YuCnvejCA0",
+        "note": "Google 地圖商家圖釘：阿財土雞屋，718臺南市關廟區花園里中正路547號；影片說明同址，Google 地圖顯示營業時段及近期評論。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-88df10857e56",
+      "name": "鬍鬚麵店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=iu5lUoNmk7g"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "iu5lUoNmk7g": "EP127"
+      },
+      "address": "台南市下營區中正南路5號",
+      "latlng": {
+        "lat": 23.235027,
+        "lng": 120.2629087
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E7%87%9F%E9%AC%8D%E9%AC%9A%E9%BA%B5%E5%BA%97&query_place_id=ChIJd7B_12iHbjQR8cbOhtT5ONM",
+        "note": "Google 地圖商家圖釘：下營鬍鬚麵店，735臺南市下營區中正南路5號；Google 地圖顯示營業時段；其他依據：https://blog.footinder.app/%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%8B%E7%87%9F%E5%8D%80-2/66457400bf36ee6cb6ac41d3/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-c620b538077b",
+      "name": "崛日初食",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=OV3eBH9EaBw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "OV3eBH9EaBw": "EP128"
+      },
+      "address": "台南市善化區中正路352號",
+      "latlng": {
+        "lat": 23.1278478,
+        "lng": 120.2941217
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/崛日餐廳/@23.1278478,120.2941217,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7bfab3b116eb:0xbde984e56ffde8b7!8m2!3d23.1278478!4d120.2941217!16s%2Fg%2F11fcvckh6n",
+        "note": "影片 EP128 同址；地圖及近期業主回覆顯示店面營業。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-e4fa8fbf5b6e",
+      "name": "簡單生活健康伙食",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=uva2Ti4u0Gk"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "uva2Ti4u0Gk": "EP129"
+      },
+      "address": "台南市善化區青年路104號",
+      "latlng": {
+        "lat": 23.1289989,
+        "lng": 120.2957922
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/簡單生活/@23.1289989,120.2957922,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7b81c8257f43:0xfd1bbc9c875c5dc1!8m2!3d23.1289989!4d120.2957922!16s%2Fg%2F1tg_76wt",
+        "note": "影片 EP129 同址，地圖有營業時段。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-ad8a764d0c72",
+      "name": "銀樂日式手創料理",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=yH7SSIkZcYI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "yH7SSIkZcYI": "EP130"
+      },
+      "address": "台南市東區裕農路446巷6號",
+      "latlng": {
+        "lat": 22.9878653,
+        "lng": 120.2316298
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%8A%80%E6%A8%82%E6%97%A5%E5%BC%8F%E6%89%8B%E5%89%B5%E6%96%99%E7%90%86&query_place_id=ChIJWy-eVrx2bjQRr4fxpKP9uK8",
+        "note": "Google 地圖商家圖釘：銀樂日式手創料理，701臺南市東區富強里裕農路446巷6號；Google 地圖顯示營業時段，影片與其他來源：https://www.youtube.com/watch?v=yH7SSIkZcYI；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-b8f8d0311968",
+      "name": "福生小食店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=xiTjZQlhhZw"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區海安路一段100號",
+      "latlng": {
+        "lat": 22.9895833,
+        "lng": 120.1954167
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2014/05/blog-post_14.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "xiTjZQlhhZw": "EP132"
+      }
+    },
+    {
+      "id": "xian-05f608135069",
+      "name": "小燕子蝶豆花",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Onwr9QrGDrI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "Onwr9QrGDrI": "EP133"
+      },
+      "address": "台南市龍崎區龍船里苦苓湖21號",
+      "latlng": {
+        "lat": 22.9439306,
+        "lng": 120.4181569
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/蝶豆花+小燕子自種自銷/@22.9439306,120.4181569,17z/data=!3m1!4b1!4m6!3m5!1s0x346e6ea3199b9f07:0xeca8b6aad46b7437!8m2!3d22.9439306!4d120.4181569",
+        "note": "影片 EP133 明列地址與預約電話，地圖電話相同；2026-01 旅遊資料載同址採預約制：https://tainanroam.com/longci-one-day/。現時可預約狀態需向店家確認；查證日期：2026-12-05。"
+      },
+      "businessStatusNote": "採預約制，請先電話確認是否開放參訪。"
+    },
+    {
+      "id": "xian-fc7933cc4699",
+      "name": "阿昌牛肉湯",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=JKTbBmPET7E"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市關廟區巡府路73號",
+      "latlng": {
+        "lat": 22.9604744,
+        "lng": 120.32746
+      },
+      "category": "小吃",
+      "locationSource": {
+        "type": "existing-store-record",
+        "id": "56song",
+        "note": "影片說明的店址與既有店家資料相符；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "JKTbBmPET7E": "EP134"
+      }
+    },
+    {
+      "id": "xian-9a3ee2900cc3",
+      "name": "關廟無名麵店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=f5DZHlMQnuQ"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "f5DZHlMQnuQ": "EP135"
+      },
+      "address": "台南市關廟區成功路52號",
+      "latlng": {
+        "lat": 22.9636712,
+        "lng": 120.3344895
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%97%9C%E5%BB%9F%E5%8C%97%E5%8B%A2%E7%84%A1%E5%90%8D%E9%BA%B5%E5%BA%97&query_place_id=ChIJCc3hONhxbjQRLWWFH-J8L78",
+        "note": "Google 地圖商家圖釘：關廟北勢無名麵店，718臺南市關廟區北勢里成功路52號；Google 地圖顯示營業時段，影片與其他來源：https://www.youtube.com/watch?v=f5DZHlMQnuQ；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-caf979096338",
+      "name": "那個年代杏仁豆腐冰",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=qq0oJ4yiTKY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "qq0oJ4yiTKY": "EP136"
+      },
+      "address": "台南市中西區保安路49號",
+      "latlng": {
+        "lat": 22.9902231,
+        "lng": 120.1965542
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/%E9%82%A3%E5%80%8B%E5%B9%B4%E4%BB%A3%E6%9D%8F%E4%BB%81%E8%B1%86%E8%85%90%7C%E4%BF%9D%E5%AE%89%E5%BA%97/@22.9902231,120.1965542,17z/data=!3m1!4b1!4m6!3m5!1s0x346e767b1d852fc7:0x40d81dd76318d944!8m2!3d22.9902231!4d120.1965542",
+        "note": "EP136 指定保安路49號；Google 地圖顯示保安店營業且有近兩個月評論，座標來自地圖。 現況佐證：https://www.google.com/maps/place/%E9%82%A3%E5%80%8B%E5%B9%B4%E4%BB%A3%E6%9D%8F%E4%BB%81%E8%B1%86%E8%85%90%7C%E4%BF%9D%E5%AE%89%E5%BA%97/@22.9902231,120.1965542,17z/data=!3m1!4b1!4m6!3m5!1s0x346e767b1d852fc7:0x40d81dd76318d944!8m2!3d22.9902231!4d120.1965542；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-ca008c301192",
+      "name": "SabiSabi",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=E9Y7DCB6Tt8"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市中西區開山路122巷16號2樓",
+      "latlng": {
+        "lat": 22.9895703,
+        "lng": 120.2066167
+      },
+      "category": "咖啡廳",
+      "locationSource": {
+        "type": "existing-store-record",
+        "id": "sabisabi-tainan",
+        "note": "影片說明的店址與既有店家資料相符；營業狀態尚未重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "E9Y7DCB6Tt8": "EP137"
+      }
+    },
+    {
+      "id": "xian-40f6e90e0289",
+      "name": "東哥牛肉涮涮鍋",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=aLGQcwq7umg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "aLGQcwq7umg": "EP138"
+      },
+      "address": "台南市東區東門路三段317號",
+      "latlng": {
+        "lat": 22.9758199,
+        "lng": 120.2379919
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%93%A5%E7%89%9B%E8%82%89%E6%B6%AE%E6%B6%AE%E9%8D%8B&query_place_id=ChIJhQmgwdJ3bjQRRrMcmpsl94I",
+        "note": "Google 地圖商家圖釘：東哥牛肉涮涮鍋，701032臺南市東區虎尾里東門路三段317號；影片說明同址，Google 地圖顯示營業時段及近期評論。其他來源：https://app.esgpb.com/order/store/1kAjw8R/pick_up/menu；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-a08a1ab07ac4",
+      "name": "竹海產",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=tJtUUWjlCdA"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "tJtUUWjlCdA": "EP139"
+      },
+      "address": "台南市中西區民族路二段252號",
+      "latlng": {
+        "lat": 22.9974311,
+        "lng": 120.201273
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://rankedfood.com/restaurant/%E7%AB%B9%E6%B5%B7%E7%94%A2/",
+        "note": "Google 地圖資料於 2026-10-12 確認營業；榜單美食同頁地址、地圖導航連結 destination 為座標。 現況佐證：https://rankedfood.com/restaurant/%E7%AB%B9%E6%B5%B7%E7%94%A2/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-d28762416cb8",
+      "name": "大廟口燒烤餐飲店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=yS3KX7VF4fc"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "yS3KX7VF4fc": "EP140"
+      },
+      "address": "台南市永康區中山北路73號",
+      "latlng": {
+        "lat": 23.0264279,
+        "lng": 120.2586695
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%BB%9F%E5%8F%A3%E7%87%92%E7%83%A4%E9%A4%90%E9%A3%B2%E5%BA%97&query_place_id=ChIJQ2TTxs5wbjQRQB_wdaOOt2E",
+        "note": "Google 地圖商家圖釘：大廟口燒烤餐飲店，710臺南市永康區永康里中山北路73號；影片說明同址，Google 地圖顯示營業時段及近期評論。其他來源：https://ayayanlei.com/damiaokou-barbecue-restaurant/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-163eada27a1a",
+      "name": "喃 Nán餐酒館",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=mp47Wiry68E"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "mp47Wiry68E": "EP141"
+      },
+      "address": "臺南市中西區忠義路二段77號",
+      "latlng": {
+        "lat": 22.9924744,
+        "lng": 120.2027901
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%96%83N%C3%A1n&query_place_id=ChIJ5ynuAsh3bjQR7zSITgxEuC0",
+        "note": "Google 地圖商家圖釘：喃Nán，700臺南市中西區南美里忠義路二段77號；Google 地圖顯示營業時段，影片與其他來源：https://www.isfoodlife.com/2026/06/tainan-nan-restaurant.html；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9de84f8d76a7",
+      "name": "花鱔食堂",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=FxB5Vct_5Kg"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "FxB5Vct_5Kg": "EP142"
+      },
+      "address": "台南市永康區中山路122號1樓",
+      "latlng": {
+        "lat": 23.0293134,
+        "lng": 120.2564993
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E8%8A%B1%E9%B1%94%E9%A3%9F%E5%A0%82&query_place_id=ChIJ5QwK3ctwbjQRXSCaD07-3wY",
+        "note": "Google 地圖商家圖釘：花鱔食堂，710臺南市永康區埔園里中山路122號；影片說明同址，Google 地圖顯示營業時段及近期評論。其他來源：https://findbiz.nat.gov.tw/fts/business/85635980/12100000000018793400；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-77126718f30f",
+      "name": "小豪洲沙茶爐",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=SpiLoDK40C0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "SpiLoDK40C0": "EP143"
+      },
+      "address": "台南市中西區中正路138巷11號",
+      "latlng": {
+        "lat": 22.9932026,
+        "lng": 120.1995564
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E8%B1%AA%E6%B4%B2%E6%B2%99%E8%8C%B6%E7%88%90%E4%B8%AD%E6%AD%A3%E7%B8%BD%E5%BA%97&query_place_id=ChIJY3nSn2R2bjQR1ihD_34g_Vw",
+        "note": "影片 EP143 明列中正路138巷11號；Google 地圖核對同名分店門牌及圖釘，品牌官網列總店營業。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-fba03e4dc617",
+      "name": "咖哩鬥陣",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=eZHPYTIAw_g"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "eZHPYTIAw_g": "EP146"
+      },
+      "address": "台南市中西區普濟街53號",
+      "latlng": {
+        "lat": 22.9984586,
+        "lng": 120.1986273
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://rankedfood.com/restaurant/%E5%92%96%E5%93%A9%E9%AC%A5%E9%99%A3/",
+        "note": "Google 地圖資料於 2026-10-12 確認營業；榜單美食同頁地址、地圖導航連結 destination 為座標。 現況佐證：https://rankedfood.com/restaurant/%E5%92%96%E5%93%A9%E9%AC%A5%E9%99%A3/；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-dc87d72eabc8",
+      "name": "豪味道古早味旗魚焿",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=jl8eiJAuASw"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "jl8eiJAuASw": "EP147"
+      },
+      "address": "台南市中西區海安路一段61號",
+      "latlng": {
+        "lat": 22.9892222,
+        "lng": 120.1948889
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2015/11/blog-post_25.html",
+        "note": "樂活台南地址及度分秒換算座標，EP147 與食物外送 2026-09 評論印證地址仍為 61 號。 現況佐證：https://www.foodpanda.com.tw/restaurant/q3of/hao-wei-dao-gu-zao-wei-qi-yu-geng/reviews；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9106ac09bc00",
+      "name": "郭家粽",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=7JwS8hKi0FY"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "7JwS8hKi0FY": "EP148"
+      },
+      "address": "台南市中西區友愛街117號",
+      "latlng": {
+        "lat": 22.9913481,
+        "lng": 120.1995955
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%83%AD%E5%AE%B6%E7%B2%BD&query_place_id=ChIJG4JGq3x2bjQRQ7tXQ5YSJs8",
+        "note": "影片 EP148 明列友愛街117號，Google 地圖同名同址及近期營業資料。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-14fa8f39d578",
+      "name": "葉家燒烤",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=jPGIWa6-w-M"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "jPGIWa6-w-M": "EP149"
+      },
+      "address": "臺南市中西區開山路130-1號",
+      "latlng": {
+        "lat": 22.9892006,
+        "lng": 120.2072768
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E8%91%89%E5%AE%B6%E7%87%92%E7%83%A4&query_place_id=ChIJW8Isw4d2bjQRYeZtl-roBsc",
+        "note": "Google 地圖商家圖釘：台南葉家燒烤，700臺南市中西區永華里開山路130-1號；影片內容與店家資訊相符，Google 地圖顯示營業時段。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-7882301c9c94",
+      "name": "阿鳳浮水魚羹",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=GyKt5nKaq-4"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "GyKt5nKaq-4": "EP150"
+      },
+      "address": "台南市中西區保安路59號",
+      "latlng": {
+        "lat": 22.9902842,
+        "lng": 120.1962893
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/阿鳳浮水虱目魚羹/@22.9902842,120.1962893,17z/data=!3m1!4b1!4m6!3m5!1s0x346e767ae3119a0f:0x731a7105dc82f2c9!8m2!3d22.9902842!4d120.1962893!16s%2Fg%2F1tfg9_02",
+        "note": "樂活台南提供同名店家地址及度分秒座標，座標經換算；近期來源支持同址營業。 現況佐證：https://rankedfood.com/restaurant/%E9%98%BF%E9%B3%B3%E6%B5%AE%E6%B0%B4%E8%99%B1%E7%9B%AE%E9%AD%9A%E7%BE%B9/；查證日期：2026-12-05。 Google 地圖同址營業及近期評論，座標以地圖店家點位為準。"
+      }
+    },
+    {
+      "id": "xian-bdaaa7e770e9",
+      "name": "富香沙茶爐",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=keltrl2ZnBc"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "keltrl2ZnBc": "EP151"
+      },
+      "address": "台南市中西區西門路二段11號",
+      "latlng": {
+        "lat": 22.9908045,
+        "lng": 120.1975035
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/富香沙茶爐/@22.9908045,120.1975035,17z/data=!3m1!4b1!4m6!3m5!1s0x346e767b3c4a0601:0xd6fb097717901432!8m2!3d22.9908045!4d120.1975035!16s%2Fg%2F1thckhv2",
+        "note": "樂活台南提供同名店家地址及度分秒座標，座標經換算；近期來源支持同址營業。 現況佐證：https://taiwanbite.com/tainan-hotpot-572；查證日期：2026-12-05。 Google 地圖同址營業及近期評論，座標以地圖店家點位為準。"
+      }
+    },
+    {
+      "id": "xian-8ce8339188ea",
+      "name": "晨酌咖啡 Morning drink",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=5-He-VMQgt0"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "5-He-VMQgt0": "EP152"
+      },
+      "address": "台南市中西區友愛街117號51攤",
+      "latlng": {
+        "lat": 22.9914137,
+        "lng": 120.1994975
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/place/晨酌咖啡Morning+drink/@22.9914137,120.1994975,17z/data=!3m1!4b1!4m6!3m5!1s0x346e7700499946b3:0xd44ed5025043e52f!8m2!3d22.9914137!4d120.1994975!16s%2Fg%2F11vzy2qq2p",
+        "note": "影片 EP152 列友愛街117號；地圖標示51攤及營業時段。 查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-6bdce29a851b",
+      "name": "日月食堂",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=uHNTFz8tFp8"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "uHNTFz8tFp8": "EP153"
+      },
+      "address": "臺南市中西區海安路一段156號",
+      "latlng": {
+        "lat": 22.9899608,
+        "lng": 120.1954137
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E6%9C%88%E9%A3%9F%E5%A0%82&query_place_id=ChIJTbk49Hp2bjQRDzOsaJDAtUU",
+        "note": "Google 地圖商家圖釘：日月食堂，700臺南市中西區南廠里海安路一段156號；影片說明同址，Google 地圖顯示營業時段及近期評論。其他來源：https://www.fox-saying.com/blog/posts/867212951885735767；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-5430fa16489a",
+      "name": "喵的灶咖",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=xLoxhfS_HZs"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "xLoxhfS_HZs": "EP155"
+      },
+      "address": "台南市新化區中正路364號",
+      "latlng": {
+        "lat": 23.035184,
+        "lng": 120.3083679
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%96%B5%E7%9A%84%E7%81%B6%E5%92%96&query_place_id=ChIJQxYIbHtxbjQRyaKmFm7kwMk",
+        "note": "Google 地圖商家圖釘：喵的灶咖，712臺南市新化區東榮里中正路364號2樓；影片說明同址，Google 地圖顯示營業時段及近期評論。查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-34cc82d4d4b3",
+      "name": "勺勺客陝西餐館（台北）",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=QfjIbfSTjrM"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "QfjIbfSTjrM": "影片"
+      },
+      "address": "台北市中正區杭州南路一段27號",
+      "latlng": {
+        "lat": 25.0420021,
+        "lng": 121.5264035
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E5%8B%BA%E5%8B%BA%E5%AE%A2%E9%99%9D%E8%A5%BF%E9%A4%90%E9%A4%A8&query_place_id=ChIJ_____3ipQjQRg9PEmuGiDDc",
+        "note": "Google 地圖商家圖釘：勺勺客陝西餐館，100臺北市中正區幸福里杭州南路一段27號；Google 地圖顯示營業時段；其他依據：https://orange.udn.com/orange/story/123282/9108481；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-9203607dcf0c",
+      "name": "永林綜合料理",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=oA-9SigMSNw"
+      ],
+      "businessStatus": "unverified",
+      "address": "台南市北區東豐路411號",
+      "latlng": {
+        "lat": 23.0025,
+        "lng": 120.2260556
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.tainanlohas.cc/2016/11/yonlin-restaurant.html",
+        "note": "公開食記所列地址與影片說明相符，座標由原文度分秒換算；現況尚未逐家重新確認。"
+      },
+      "sourceEpisodeLabels": {
+        "oA-9SigMSNw": "新年特輯"
+      }
+    },
+    {
+      "id": "xian-1b3366493723",
+      "name": "王家燻羊肉",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=W2SISdU6Lgs"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "W2SISdU6Lgs": "除夕特別篇"
+      },
+      "address": "臺南市龍崎區土崎里烏樹林34號",
+      "latlng": {
+        "lat": 23.00595,
+        "lng": 120.38885
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://media.taiwan.net.tw/en-us/portal/travel/json/restaurant_395000000a_001768",
+        "note": "交通部觀光資料 JSON 載明同名店址、經緯度及正常營運，西拉雅管理處於 2026-11-17 更新同址營業資訊。 現況佐證：https://www.siraya-nsa.gov.tw/zh-tw/shop/detail/109；查證日期：2026-12-05。"
+      }
+    },
+    {
+      "id": "xian-7201555dcb5a",
+      "name": "鄉野羊肉爐",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=nkLj--qfhxI"
+      ],
+      "businessStatus": "unverified",
+      "sourceEpisodeLabels": {
+        "nkLj--qfhxI": "除夕特輯"
+      },
+      "address": "臺南市南區永華路一段243號",
+      "latlng": {
+        "lat": 22.9882251,
+        "lng": 120.1909006
+      },
+      "locationSource": {
+        "type": "published-coordinates",
+        "url": "https://www.google.com/maps/search/?api=1&query=%E9%84%89%E9%87%8E%E7%A2%B3%E7%87%92%E7%BE%8A%E8%82%89%E7%88%90&query_place_id=ChIJbdxY1HB2bjQR-8wl4UoEIlo",
+        "note": "Google 地圖商家圖釘：鄉野碳燒羊肉爐，702臺南市南區文華里永華路一段243號；影片內容與店家資訊相符，Google 地圖顯示營業時段。查證日期：2026-12-05。"
+      }
+    }
+  ],
+  "excludedStores": [
+    {
+      "id": "xian-5cb01c7ae030",
+      "name": "京華虱目魚",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=Nd1c7wgSZY4"
+      ],
+      "reason": "Google 地圖同店標示永久歇業，查證於 2026-12-05。",
+      "sourceUrl": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E8%8F%AF%E8%99%B1%E7%9B%AE%E9%AD%9A&query_place_id=ChIJV_ii_tp1bjQREwseHETK4Fc"
+    },
+    {
+      "id": "xian-01565795bb06",
+      "name": "木棉道",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=KWOJSaV6fiQ"
+      ],
+      "reason": "影片地址的 Google 地圖店家標示永久歇業，查證於 2026-12-05。",
+      "sourceUrl": "https://www.google.com/maps/search/台南木棉道餐廳+林森路二段140號"
+    },
+    {
+      "id": "xian-b8285c456b53",
+      "name": "945夯北安店",
+      "sourceEpisodes": [
+        "https://www.youtube.com/watch?v=zHnAUXph6mw"
+      ],
+      "reason": "影片指定的北安分店於 Google 地圖標示永久歇業，查證於 2026-12-05。",
+      "sourceUrl": "https://www.google.com/maps/place/945夯北安店/@23.0200094,120.2060197,17z/data=!3m1!4b1!4m6!3m5!1s0x346e77002d5973c5:0x61e88066a9c5948c!8m2!3d23.0200094!4d120.2060197"
+    }
+  ]
+}

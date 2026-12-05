@@ -8,14 +8,23 @@
  * @property {string} [endsAt]
  * @property {string} [organizerUrl]
  * @property {string} [sourceUrl]
+ * @property {boolean} [showInTrips] Whether the event appears in the cultural trips list.
+ * @property {string} [storeFeed] Independent same-origin store catalogue under /data/.
+ * @property {string[]} [sharedStoreIds] Existing directory stores included alongside an independent catalogue.
+ * @property {{ name: string, links: { label: string, href: string }[] }} [person]
+ * @property {{ storeId: string, scale: number }[]} [standaloneMarkers] Store pins that remain outside clusters.
  * @property {boolean} [connectMarkers]
  * @property {number} [disableClusteringAtZoom] Use 0 to show individual markers at every zoom.
  * @property {boolean} [compactControls] Put the introduction toggle by the groups and the return link in the bottom toolbar.
  * @property {string | (string | { text: string, storeId: string })[]} [introduction]
+ * @property {{ label: string, href: string }[]} [introductionLinks]
  * @property {boolean} [introductionOpen]
  * @property {'walk-records'} [itineraryFormat] Display ordered stops with their original walk notes.
  * @property {StoreEventItineraryItem[]} [itinerary]
  * @property {string} [shareImageAlt]
+ * @property {boolean} [generatedShareImage]
+ * @property {string} [shareImageHeader]
+ * @property {string} [shareImageCaption]
  * @property {[number, number][]} [mapRoute] Road coordinates in latitude, longitude order.
  * @property {{ name: string, coordinates: [number, number], address?: string, label?: string }[]} [mapPlaces]
  * @property {StoreEventMapArea[]} [mapAreas]

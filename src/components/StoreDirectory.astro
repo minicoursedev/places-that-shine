@@ -1,6 +1,7 @@
 ---
 import StoreShareDialog from './StoreShareDialog.astro';
 import { categories, stores, storeCategoryPath, storeCity, storePath } from '../lib/oshen-stores';
+import { readStores } from '../lib/oshen-store-data';
 import type { StoreEvent } from '../lib/store-events.js';
 import '../../public/css/fullscreen-scroll.css';
 import '../styles/stores.css';
@@ -12,12 +13,22 @@ const title = event?.name || category || '發光的店家';
 const description = '發光的店家整理台灣各地的小店與生活服務，可搜尋店家並查看到訪資訊與地圖位置。';
 const isWalk = event?.itineraryFormat === 'walk-records';
 const compactControls = event?.compactControls === true;
-const hasIntroduction = event && (event.organizerUrl || event.introduction || event.sourceUrl || event.itinerary?.length);
+const hasIntroduction = event && (event.organizerUrl || event.introduction || event.sourceUrl || event.person || event.itinerary?.length);
 const hasGroups = event && event.groups.length > 1;
 const showIntroductionToggle = compactControls && !!hasIntroduction;
 const eventStores = event && new Set(event.groups.flatMap(group => group.storeIds));
+const independentCatalogues = import.meta.glob('../../public/data/*-stores.json', { eager: true, import: 'default' });
+const independentPath = event?.storeFeed?.replace(/^\/data\//, '../../public/data/');
+const independentCatalogue = independentPath && independentCatalogues[independentPath];
+if (event?.storeFeed && !independentCatalogue) throw new Error(`找不到獨立店家資料：${event.storeFeed}`);
+const sharedStoreIds = new Set(event?.sharedStoreIds ?? []);
+const independentStores = independentCatalogue ? readStores(independentCatalogue, Astro.site?.href ?? import.meta.env.SITE, { independent: true }) : [];
+const independentStoreIds = new Set(independentStores.map(store => store.id));
+const directoryStores = independentCatalogue
+  ? [...independentStores, ...stores.filter(store => sharedStoreIds.has(store.id) && !independentStoreIds.has(store.id))]
+  : stores;
 const compareText = new Intl.Collator('zh-Hant-TW').compare;
-const categoryStores = stores.filter(store => (!category || store.category === category) && (!eventStores || eventStores.has(store.id)))
+const categoryStores = directoryStores.filter(store => (!category || store.category === category) && (!eventStores || eventStores.has(store.id)))
   .sort((a, b) => compareText(a.name, b.name));
 const byCity = new Map<string, (typeof stores)[number][]>();
 for (const store of categoryStores) {
@@ -37,6 +48,14 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
       <details data-click-placement="store_event_intro" id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
         <summary>{isWalk ? '活動詳細' : '活動資訊'}</summary>
         {event.organizerUrl && <p>發起人 <a href={event.organizerUrl}>{event.organizerUrl}</a></p>}
+        {event.person && (
+          <div class="store-event-person">
+            <p>發光的人物：{event.person.name}</p>
+            <p>{event.person.links.map(({ label, href }, index) => (
+              <>{index > 0 && ' · '}<a href={href} target="_blank" rel="noopener noreferrer">{label}</a></>
+            ))}</p>
+          </div>
+        )}
         {event.introduction && (
           <p class="store-event-description">{Array.isArray(event.introduction)
             ? event.introduction.map(part => typeof part === 'string' ? part : (
@@ -44,6 +63,10 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
               ))
             : event.introduction}</p>
         )}
+        {event.introductionLinks?.length > 0 && <p>{event.introductionLinks.map(({ label, href }, index) => (
+          <>{index > 0 && ' | '}<a href={href} target="_blank" rel="noopener noreferrer">{label}</a></>
+        ))}</p>}
+        {independentCatalogue && <p>目前 {categoryStores.filter(store => store.latlng).length} {sharedStoreIds.size ? '個地點' : '家'}已標記位置{categoryStores.some(store => !store.latlng) ? '，其餘地點待確認。' : '。'}</p>}
         {isWalk && event.sourceUrl && <p><a href={event.sourceUrl} target="_blank" rel="noopener noreferrer">原文連結</a> · Threads</p>}
         {isWalk && event.itinerary?.length ? (
           <ol class="walk-stops" aria-label="原文散步紀錄">
@@ -85,7 +108,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
             </tbody>
           </table>
         )}
-        {!isWalk && event.sourceUrl && <p><a href={event.sourceUrl}>活動原文</a></p>}
+        {!isWalk && event.sourceUrl && <p><a href={event.sourceUrl}>{independentCatalogue ? '觀看影片清單' : '活動原文'}</a></p>}
       </details>
     )}
     {(hasGroups || showIntroductionToggle) && (
@@ -176,7 +199,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
           <h2>{city}</h2>
           <ul>
             {cityStores.map(store => (
-              <li><a href={storePath(store.id)}>{store.name}</a></li>
+              <li>{store.independent ? store.name : <a href={storePath(store.id)}>{store.name}</a>}</li>
             ))}
           </ul>
         </section>
