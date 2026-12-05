@@ -1,4 +1,5 @@
 import { readStores } from '../lib/oshen-store-data';
+import { latestVisitPerStore } from '../lib/store-visit-feed.mjs';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
 import { storeEventPath } from '../lib/store-events.js';
@@ -211,7 +212,7 @@ function createLatestVisitsPanel(mapPanel) {
         if (!response.ok) return;
         const feed = await response.json();
         if (!Array.isArray(feed.visits)) return;
-        visits = feed.visits.filter(visit => visit.recordedAt);
+        visits = latestVisitPerStore(feed.visits);
       } catch {
         return; // A failed feed must not block the map.
       }

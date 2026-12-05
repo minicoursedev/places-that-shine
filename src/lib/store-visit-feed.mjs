@@ -18,3 +18,13 @@ export function buildStoreVisitFeed(stores) {
   visits.sort((a, b) => (b.recordedAt ?? '').localeCompare(a.recordedAt ?? ''));
   return { visits };
 }
+
+// The generated feed is ordered by recordedAt, newest first.
+export function latestVisitPerStore(visits) {
+  const seen = new Set();
+  return visits.filter(visit => {
+    if (!visit.recordedAt || seen.has(visit.storeId)) return false;
+    seen.add(visit.storeId);
+    return true;
+  });
+}
