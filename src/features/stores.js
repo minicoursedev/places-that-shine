@@ -176,37 +176,53 @@ function renderVisitRecords(records, name) {
   return details;
 }
 
-async function appendLatestVisits(mapPanel) {
-  // The build already ordered the visits. A failed feed must not block the map.
-  let visits;
-  try {
-    const response = await fetch('/data/store-visits.json', { cache: 'no-cache' });
-    if (!response.ok) return;
-    ({ visits } = await response.json());
-  } catch {
-    return;
-  }
-  if (!Array.isArray(visits)) return;
-  const latest = visits.filter(visit => visit.recordedAt).slice(0, 3);
-  if (!latest.length) return;
-
+function createLatestVisitsPanel(mapPanel) {
   const panel = element('details', 'store-latest-visits');
   panel.open = true;
-  panel.append(element('summary', '', '最新收錄的探店'));
+  const summary = element('summary');
   const list = element('ol');
-  for (const visit of latest) {
-    const item = element('li');
-    const link = element('a');
-    link.href = `${storePath(visit.storeId)}#store-record-${visit.recordIndex}`;
-    const heading = element('span', 'store-latest-visit-heading');
-    heading.append(element('strong', '', visit.storeName));
-    if (visit.author) heading.append(element('small', '', visit.author));
-    link.append(heading, element('span', 'store-latest-visit-excerpt', visit.excerpt));
-    item.append(link);
-    list.append(item);
+  panel.append(summary, list);
+  let visits = [];
+  let distanceOrder;
+
+  function render() {
+    if (!visits.length) return;
+    // The feed is newest first; stable distance sorting keeps that order for ties.
+    const ordered = distanceOrder ? distanceOrder(visits) : visits;
+    summary.textContent = distanceOrder ? '最新收錄的探店 · 由近到遠' : '最新收錄的探店';
+    list.replaceChildren(...ordered.slice(0, 5).map(visit => {
+      const item = element('li');
+      const link = element('a');
+      link.href = `${storePath(visit.storeId)}#store-record-${visit.recordIndex}`;
+      const heading = element('span', 'store-latest-visit-heading');
+      heading.append(element('strong', '', visit.storeName));
+      if (visit.author) heading.append(element('small', '', visit.author));
+      link.append(heading, element('span', 'store-latest-visit-excerpt', visit.excerpt));
+      item.append(link);
+      return item;
+    }));
+    if (!panel.parentNode) mapPanel.append(panel);
   }
-  panel.append(list);
-  mapPanel.append(panel);
+
+  return {
+    async load() {
+      try {
+        const response = await fetch('/data/store-visits.json', { cache: 'no-cache' });
+        if (!response.ok) return;
+        const feed = await response.json();
+        if (!Array.isArray(feed.visits)) return;
+        visits = feed.visits.filter(visit => visit.recordedAt);
+      } catch {
+        return; // A failed feed must not block the map.
+      }
+      render();
+    },
+    setDistanceOrder(order) {
+      if (order === distanceOrder) return;
+      distanceOrder = order;
+      render();
+    },
+  };
 }
 
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
@@ -1069,6 +1085,7 @@ export async function mountStores(root) {
   nearbyLinks.setAttribute('aria-label', '最近的店家');
   listPanel.append(nearbyHeading, nearbyLinks, list, more);
   const mapPanel = element('div', 'store-map-panel');
+  const latestVisits = pageEventId ? null : createLatestVisitsPanel(mapPanel);
   const sortCenterButton = element('button', 'store-action store-sort-center', '依地圖中心排序');
   sortCenterButton.type = 'button';
   sortCenterButton.disabled = true;
@@ -1198,6 +1215,7 @@ export async function mountStores(root) {
     const labels = { granted: '已允許', denied: '已封鎖', prompt: '待確認', unavailable: '不支援' };
     locateButton.dataset.permission = state;
     permissionLabel.textContent = labels[state];
+    if (state !== 'granted') latestVisits?.setDistanceOrder(undefined);
   }
 
   function updatePermissionState() {
@@ -1289,6 +1307,7 @@ export async function mountStores(root) {
         try {
           const { latitude, longitude } = coords;
           userPosition = { latitude, longitude };
+          latestVisits?.setDistanceOrder(visits => map.sortByDistance(visits, userPosition));
           const nearbyHome = !activeCategory && !pageEventId && !linkedStoreId();
           if (!automatic) cancelAutomaticLocation();
           if (!automatic || nearbyHome) {
@@ -1595,6 +1614,6 @@ export async function mountStores(root) {
 
   setToolsExpanded(false);
   void refreshLocationPermission();
-  if (!pageEventId) void appendLatestVisits(mapPanel);
+  void latestVisits?.load();
   await loadStores();
 }

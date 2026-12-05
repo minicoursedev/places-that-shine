@@ -4,6 +4,7 @@ export function buildStoreVisitFeed(stores) {
     return {
       storeId: store.id,
       storeName: store.name,
+      latlng: store.latlng,
       recordIndex: index + 1,
       recordedAt: record.recordedAt ?? null,
       excerpt: record.excerpt,
