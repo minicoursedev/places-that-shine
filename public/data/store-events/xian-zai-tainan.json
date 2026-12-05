@@ -8,6 +8,7 @@
   },
   "shareImageAlt": "發光的店家｜憲在台南美食地圖。台南夜景與主題標題。",
   "storeFeed": "/data/xian-zai-tainan-stores.json",
+  "gameUrl": "/stores/events/xian-zai-tainan/game/",
   "connectMarkers": false,
   "compactControls": true,
   "introductionOpen": true,

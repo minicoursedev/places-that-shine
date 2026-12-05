@@ -10,6 +10,7 @@
  * @property {string} [sourceUrl]
  * @property {boolean} [showInTrips] Whether the event appears in the cultural trips list.
  * @property {string} [storeFeed] Independent same-origin store catalogue under /data/.
+ * @property {string} [gameUrl] Optional game for this event.
  * @property {string[]} [sharedStoreIds] Existing directory stores included alongside an independent catalogue.
  * @property {{ name: string, links: { label: string, href: string }[] }} [person]
  * @property {{ storeId: string, scale: number }[]} [standaloneMarkers] Store pins that remain outside clusters.

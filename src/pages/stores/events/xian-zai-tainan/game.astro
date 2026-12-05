@@ -1,0 +1,163 @@
+---
+import SiteLayout from '../../../../layouts/SiteLayout.astro';
+import catalogue from '../../../../../public/data/xian-zai-tainan-stores.json';
+
+const mapUrl = '/stores/events/xian-zai-tainan/';
+const excluded = new Set(['白木11古著店', '旭海安溯水產公司', '勺勺客陝西餐館（台北）']);
+const entries = catalogue.stores
+  .filter(store => !excluded.has(store.name) && !store.disabled && store.name && store.id)
+  .map(store => ({ id: store.id, name: store.name, address: store.address || '' }));
+---
+
+<SiteLayout title="憲在台南｜美食轉轉樂" description="從憲在台南美食地圖中抽一家店，為下一餐找靈感。" active="stores">
+  <div class="game-page">
+    <div class="game-inner">
+      <a class="back-link" href={mapUrl}>← 回憲在台南美食地圖</a>
+
+      <div class="game-heading">
+        <span class="eyebrow">憲在台南 · 美食靈感</span>
+        <h1>今天吃什麼？</h1>
+        <p>轉一下，讓台南的美味給你一點靈感。</p>
+      </div>
+
+      <section class="machine" aria-labelledby="game-title">
+        <div class="machine-top"><span>✦</span><h2 id="game-title">美食轉轉樂</h2><span>✦</span></div>
+        <div class="machine-panel">
+          <div class="reel-frame">
+            <div class="reel" aria-hidden="true"><div class="reel-track"><div class="reel-set"><span>🍜</span><span>🥢</span><span>🍚</span></div><div class="reel-set"><span>🍜</span><span>🥢</span><span>🍚</span></div></div></div>
+            <div class="reel-name">
+              <span class="reel-caption">下一站</span>
+              <strong id="reel-name">準備好了嗎？</strong>
+            </div>
+            <div class="reel" aria-hidden="true"><div class="reel-track"><div class="reel-set"><span>🥣</span><span>✦</span><span>🍲</span></div><div class="reel-set"><span>🥣</span><span>✦</span><span>🍲</span></div></div></div>
+          </div>
+        </div>
+
+        <div class="machine-bottom">
+          <p id="status" class="status" aria-live="polite">點擊按鈕，看看今天的推薦。</p>
+          <button id="spin" class="spin-button" type="button" disabled>轉一下 <span aria-hidden="true">↻</span></button>
+          <noscript><p>開啟 JavaScript 後就能使用轉轉樂。</p></noscript>
+        </div>
+      </section>
+
+      <section id="result" class="result" aria-live="polite" hidden>
+        <div class="result-content">
+          <span class="result-label">今天的美食提案</span>
+          <h2 id="result-name"></h2>
+          <p id="result-address"></p>
+        </div>
+        <div class="result-actions">
+          <a id="map-link" class="map-link" href={mapUrl}>在地圖上看這家 <span aria-hidden="true">↗</span></a>
+          <a id="navigation-link" class="navigation-link" href="https://www.google.com/maps/" target="_blank" rel="noopener noreferrer" hidden>導航 ↗</a>
+        </div>
+      </section>
+      <p class="game-note">店家資訊來自憲在台南美食地圖。</p>
+    </div>
+  </div>
+</SiteLayout>
+
+<script is:inline define:vars={{ entries, mapUrl }}>
+  const spin = document.getElementById('spin');
+  const reelName = document.getElementById('reel-name');
+  const status = document.getElementById('status');
+  const result = document.getElementById('result');
+  const resultName = document.getElementById('result-name');
+  const resultAddress = document.getElementById('result-address');
+  const mapLink = document.getElementById('map-link');
+  const navigationLink = document.getElementById('navigation-link');
+  const machine = document.querySelector('.machine');
+  let previousId = '';
+
+  function draw() {
+    const options = entries.length > 1 ? entries.filter(item => item.id !== previousId) : entries;
+    return options[Math.floor(Math.random() * options.length)];
+  }
+
+  if (entries.length) {
+    spin.disabled = false;
+    spin.addEventListener('click', () => {
+      const selected = draw();
+      spin.disabled = true;
+      result.hidden = true;
+      status.textContent = '正在挑選美食…';
+      machine.classList.add('is-spinning');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let interval;
+      if (!reducedMotion) interval = window.setInterval(() => { reelName.textContent = draw().name; }, 90);
+      window.setTimeout(() => {
+        if (interval) window.clearInterval(interval);
+        previousId = selected.id;
+        reelName.textContent = selected.name;
+        resultName.textContent = selected.name;
+        resultAddress.textContent = selected.address || '地址待確認';
+        mapLink.href = `${mapUrl}#map/${encodeURIComponent(selected.id)}`;
+        navigationLink.hidden = !selected.address;
+        if (selected.address) {
+          const directions = new URL('https://www.google.com/maps/dir/');
+          directions.searchParams.set('api', '1');
+          directions.searchParams.set('destination', `${selected.address} ${selected.name}`);
+          navigationLink.href = directions.href;
+        }
+        result.hidden = false;
+        status.textContent = '選好了！';
+        spin.innerHTML = '再轉一次 <span aria-hidden="true">↻</span>';
+        machine.classList.remove('is-spinning');
+        spin.disabled = false;
+      }, reducedMotion ? 0 : 1100);
+    });
+  } else {
+    status.textContent = '目前沒有可抽選的店家，請稍後再試。';
+  }
+</script>
+
+<style>
+  .game-page { min-height: 76vh; padding: 2.5rem 1.25rem 5rem; background: #f5f0e5; color: #26362f; }
+  .game-inner { width: min(100%, 760px); margin: 0 auto; }
+  .back-link { color: #80604c; font-size: .9rem; font-weight: 700; text-decoration: none; }
+  .back-link:hover { text-decoration: underline; }
+  .game-heading { margin: 2.6rem 0 2rem; text-align: center; }
+  .eyebrow { color: #9b542e; font-size: .78rem; letter-spacing: .16em; font-weight: 800; }
+  .game-heading h1 { margin: .45rem 0 .45rem; font: 800 clamp(2.4rem, 7vw, 4rem)/1.15 'Noto Serif TC', serif; letter-spacing: .04em; }
+  .game-heading p { margin: 0; color: #6c7164; }
+  .machine { position: relative; overflow: hidden; border: 2px solid #254c3b; border-radius: 26px; background: #254c3b; box-shadow: 0 16px 0 #193a2d, 0 25px 40px #243b2a25; }
+  .machine-top { display: flex; align-items: center; justify-content: center; gap: 1.15rem; min-height: 68px; color: #f4d895; }
+  .machine-top h2 { margin: 0; font: 700 1.2rem/1 'Noto Serif TC', serif; letter-spacing: .18em; }
+  .machine-top span { color: #dcb873; font-size: .9rem; }
+  .machine-panel { position: relative; padding: 1.4rem clamp(1.2rem, 8vw, 4rem); border-block: 1px solid #ffffff20; background: #2e614a; }
+  .reel-frame { display: grid; grid-template-columns: minmax(38px, .6fr) minmax(0, 3fr) minmax(38px, .6fr); gap: 6px; padding: 7px; border: 4px solid #d2a65e; border-radius: 15px; background: #1f4132; box-shadow: inset 0 2px 8px #0005; }
+  .reel, .reel-name { height: 150px; overflow: hidden; border-radius: 7px; background: #fffaf0; }
+  .reel { color: #c7a97a; font-size: clamp(1.1rem, 3vw, 1.6rem); opacity: .72; }
+  .reel-track { height: 200%; }
+  .reel-set { height: 50%; display: flex; flex-direction: column; align-items: center; justify-content: space-around; }
+  .reel-name { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: .65rem; padding: .8rem; text-align: center; }
+  .reel-caption { color: #a46b3d; font-size: .74rem; letter-spacing: .2em; }
+  .reel-name strong { color: #253e31; font: 800 clamp(1.3rem, 4vw, 2rem)/1.32 'Noto Serif TC', serif; overflow-wrap: anywhere; }
+  .machine-bottom { padding: 1.35rem 1.5rem 1.8rem; text-align: center; }
+  .status { min-height: 1.5em; margin: 0 0 1rem; color: #dbdfd0; font-size: .9rem; }
+  .spin-button { min-width: 190px; padding: .8rem 1.5rem; border: 0; border-radius: 999px; background: #eab960; color: #233b2d; font: 800 1.05rem 'Noto Sans TC', sans-serif; cursor: pointer; box-shadow: 0 4px 0 #b98136; }
+  .spin-button:hover:not(:disabled) { background: #f4ca7f; }
+  .spin-button:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 1px 0 #b98136; }
+  .spin-button:disabled { opacity: .65; cursor: wait; }
+  .spin-button:focus-visible, .map-link:focus-visible, .navigation-link:focus-visible, .back-link:focus-visible { outline: 3px solid #e6a44a; outline-offset: 4px; }
+  .result { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; margin-top: 3rem; padding: 1.5rem 1.7rem; border: 1px solid #dcd1bd; border-radius: 15px; background: #fffaf0; box-shadow: 0 4px 15px #6a583c0d; }
+  .result[hidden] { display: none; }
+  .result-label { color: #9b542e; font-size: .8rem; font-weight: 800; letter-spacing: .08em; }
+  .result h2 { margin: .4rem 0; font: 800 1.4rem/1.35 'Noto Serif TC', serif; }
+  .result p { margin: 0; color: #6c7164; font-size: .9rem; }
+  .map-link { flex-shrink: 0; color: #8f4e2e; font-weight: 800; text-underline-offset: .2em; }
+  .result-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .9rem; }
+  .navigation-link { padding: .6rem 1rem; border-radius: 9px; background: #26362f; color: #fffaf0; font-weight: 800; text-decoration: none; }
+  .navigation-link[hidden] { display: none; }
+  .game-note { margin: 1.3rem 0 0; color: #7e8074; font-size: .8rem; text-align: center; }
+  .is-spinning .reel-track { animation: reel-scroll .45s linear infinite; }
+  @keyframes reel-scroll { to { transform: translateY(-50%); } }
+  @media (max-width: 560px) {
+    .game-page { padding: 1.5rem 1rem 4rem; }
+    .game-heading { margin-top: 2rem; }
+    .machine-panel { padding: 1rem 1.5rem; }
+    .reel, .reel-name { height: 130px; }
+    .reel-frame { grid-template-columns: 38px minmax(0, 1fr) 38px; }
+    .result { align-items: flex-start; flex-direction: column; }
+  }
+  @media (prefers-reduced-motion: reduce) { .is-spinning .reel-track { animation: none; } }
+</style>

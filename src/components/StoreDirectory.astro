@@ -111,7 +111,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
         {!isWalk && event.sourceUrl && <p><a href={event.sourceUrl}>{independentCatalogue ? '觀看影片清單' : '活動原文'}</a></p>}
       </details>
     )}
-    {(hasGroups || showIntroductionToggle) && (
+    {(hasGroups || showIntroductionToggle || event?.gameUrl) && (
       <div class:list={['store-event-controls', { 'has-introduction-toggle': showIntroductionToggle }]}>
         {hasGroups && (
           <label class="store-event-group">
@@ -125,6 +125,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
         {showIntroductionToggle && (
           <button class="store-action store-event-intro-toggle" type="button" aria-controls="store-event-intro" hidden></button>
         )}
+        {event?.gameUrl && <a class="store-action" href={event.gameUrl}>🎰 吃什麼？</a>}
       </div>
     )}
   </div>
