@@ -1,6 +1,4 @@
 import { readStores } from '../lib/oshen-store-data';
-import { threadsPostPermalink } from '../lib/threads-post.mjs';
-import './threads-visit-embed.js';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
 import { storeEventPath } from '../lib/store-events.js';
@@ -151,16 +149,6 @@ function renderVisitRecords(records, name) {
   details.append(element('summary', '', `探店紀錄（${records.length}）`));
 
   for (const { author, source, excerpt, url, photo } of records) {
-    const permalink = threadsPostPermalink(url);
-    if (permalink) {
-      const embed = element('store-threads-visit');
-      embed.dataset.permalink = permalink;
-      const original = externalLink('在 Threads 閱讀原文', new URL(permalink), name);
-      original.className = 'store-visit-source';
-      embed.append(original);
-      details.append(embed);
-      continue;
-    }
     const entry = element('div', 'store-visit-entry');
     const text = element('div', 'store-visit-text');
     if (author || source) {

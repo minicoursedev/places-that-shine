@@ -4,7 +4,6 @@ import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
 import { storeLocatePath } from '../../../lib/oshen-store-links.mjs';
-import { threadsPostPermalink } from '../../../lib/threads-post.mjs';
 import { stores, storePath, storeCategoryPath } from '../../../lib/oshen-stores';
 import { serializeStructuredData } from '../../../../public/designers/js/profile-seo.js';
 import '../../../styles/store-work-preview.css';
@@ -47,9 +46,7 @@ const photos = store.photos.flatMap(photo => {
   const local = publicPhoto(photo);
   return local ? [local] : [];
 });
-const visits = store.visitRecords.map(record => ({
-  ...record, photo: publicPhoto(record.photo), permalink: threadsPostPermalink(record.url),
-}));
+const visits = store.visitRecords.map(record => ({ ...record, photo: publicPhoto(record.photo) }));
 const logo = publicPhoto(store.logo);
 const shareImage = new URL('og.webp', canonical).href;
 const shareImageAlt = `${name}｜發光的店家`;
@@ -194,19 +191,13 @@ const structuredData = {
     {visits.length > 0 && (
       <section class="store-section" aria-labelledby="store-records">
         <h2 id="store-records">探店紀錄</h2>
-        {visits.map((visit, index) => visit.permalink ? (
-          <div id={`store-record-${index + 1}`}>
-            <store-threads-visit data-permalink={visit.permalink}>
-              <a href={visit.permalink} target="_blank" rel="noopener noreferrer">在 Threads 閱讀原文</a>
-            </store-threads-visit>
-          </div>
-        ) : (
+        {visits.map((visit, index) => (
           <div id={`store-record-${index + 1}`} class:list={['store-record', { 'store-record-photo-first': visit.photoFirst }]}>
             {visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
             <div>
               <p class="store-byline">{[visit.author, visit.source].filter(Boolean).join('・')}</p>
               <blockquote class="store-prose">{visit.excerpt}</blockquote>
-              {visit.url && <a href={visit.url.href} target="_blank" rel="noopener noreferrer">閱讀原文</a>}
+              {visit.url && <a href={visit.url.href} target="_blank" rel="noopener noreferrer">{visit.source ? `閱讀 ${visit.source} 原文` : '閱讀原文'}</a>}
             </div>
             {!visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
           </div>
@@ -218,7 +209,6 @@ const structuredData = {
 </SiteLayout>
 
 <script>
-  import '../../../features/threads-visit-embed.js';
   import { rememberMapViewOnClick, takeMapView } from '../../../features/store-map-return.js';
   import { createStoreShare } from '../../../features/store-share.js';
   import { appendStoreWorkPreview } from '../../../features/store-work-preview.js';

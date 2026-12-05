@@ -1,9 +1,0 @@
-store-threads-visit {
-  display: block;
-  width: 100%;
-  max-width: 658px;
-  min-width: 0;
-}
-store-threads-visit > blockquote { margin: 0; padding: 0; border: 0; }
-store-threads-visit > iframe { display: block; min-width: 0 !important; max-width: 100%; }
-store-threads-visit > a { display: inline-block; margin-top: .35rem; color: var(--accent); }
