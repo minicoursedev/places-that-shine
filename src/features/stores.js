@@ -176,29 +176,37 @@ function renderVisitRecords(records, name) {
   return details;
 }
 
-function latestVisitPanel(stores) {
-  const latest = stores.flatMap(store => store.visitRecords.flatMap((visit, index) =>
-    visit.recordedAt ? [{ store, visit, index }] : []
-  )).sort((a, b) => b.visit.recordedAt.localeCompare(a.visit.recordedAt)).slice(0, 3);
+async function appendLatestVisits(mapPanel) {
+  // The build already ordered the visits. A failed feed must not block the map.
+  let visits;
+  try {
+    const response = await fetch('/data/store-visits.json', { cache: 'no-cache' });
+    if (!response.ok) return;
+    ({ visits } = await response.json());
+  } catch {
+    return;
+  }
+  if (!Array.isArray(visits)) return;
+  const latest = visits.filter(visit => visit.recordedAt).slice(0, 3);
   if (!latest.length) return;
 
   const panel = element('details', 'store-latest-visits');
   panel.open = true;
   panel.append(element('summary', '', '最新收錄的探店'));
   const list = element('ol');
-  for (const { store, visit, index } of latest) {
+  for (const visit of latest) {
     const item = element('li');
     const link = element('a');
-    link.href = `${storePath(store.id)}#store-record-${index + 1}`;
+    link.href = `${storePath(visit.storeId)}#store-record-${visit.recordIndex}`;
     const heading = element('span', 'store-latest-visit-heading');
-    heading.append(element('strong', '', store.name));
+    heading.append(element('strong', '', visit.storeName));
     if (visit.author) heading.append(element('small', '', visit.author));
     link.append(heading, element('span', 'store-latest-visit-excerpt', visit.excerpt));
     item.append(link);
     list.append(item);
   }
   panel.append(list);
-  return panel;
+  mapPanel.append(panel);
 }
 
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
@@ -1432,11 +1440,6 @@ export async function mountStores(root) {
           searchText: `${normalize(shop.name)} ${address}`,
         };
       });
-      if (!pageEventId) {
-        mapPanel.querySelector('.store-latest-visits')?.remove();
-        const panel = latestVisitPanel(stores);
-        if (panel) mapPanel.append(panel);
-      }
       for (const link of introduction?.querySelectorAll('a[data-event-store]') ?? []) {
         if (stores.some(shop => shop.id === link.dataset.eventStore)) link.dataset.clickDestination = '';
         else delete link.dataset.clickDestination;
@@ -1592,5 +1595,6 @@ export async function mountStores(root) {
 
   setToolsExpanded(false);
   void refreshLocationPermission();
+  if (!pageEventId) void appendLatestVisits(mapPanel);
   await loadStores();
 }

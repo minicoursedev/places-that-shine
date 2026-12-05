@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
 import { readStores } from '../src/lib/oshen-store-data.ts';
+import { buildStoreVisitFeed } from '../src/lib/store-visit-feed.mjs';
 import { STORE_ID, storeCategoryPath, storeCity, storePath } from '../src/lib/oshen-store-links.mjs';
 
 function readEvents() {
@@ -17,6 +18,7 @@ function outputInputs(data, events, site) {
   const routes = new Map();
   const directoryRow = store => [store.id, store.name, storeCity(store.address)];
   routes.set('/stores/', { data: [categories, stores.map(directoryRow)] });
+  routes.set('/data/store-visits.json', { data: buildStoreVisitFeed(stores) });
 
   for (const [category, members] of byCategory) {
     // A category is a single dynamic Astro path segment. Leave ambiguous paths to a full build.
