@@ -1171,7 +1171,20 @@
         "facebook": "https://www.facebook.com/dreamXdrift/"
       },
       "verification": true,
-      "verificationNote": "民間公開Google共享清單「洋流海報友善店家」列名；Google商家頁核對台南地址及業態。這是民間名錄紀錄，非店家自身發放公告或官方背書。"
+      "verificationNote": "民間公開Google共享清單「洋流海報友善店家」列名；Google商家頁核對台南地址及業態。這是民間名錄紀錄，非店家自身發放公告或官方背書。",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "recordedAt": "2026-12-05T08:48:48Z",
+          "url": "https://www.threads.com/share/FS6l0Hnbn",
+          "excerpt": "南島夢遊，我看著店名，出發前，我還是充滿疑問的\n我到底發現了什麼寶藏店？\n\n憑著直覺，有氣質的店東西一定不好吃(咦？)\n\n我必需說，我本來以為，煎餅...大概也就是那樣\n不是啊... 那個口感...\n\n不！你讓我的直覺完全失敗了！\n怎麼！那麼！好吃！！！\n\n我不要跟你們好了啦...\n一家又漂亮，又好吃，又有氣質\n連店員都好漂亮的店...\n\nQ_Q 所有的美好都在你們店了啦！",
+          "photo": {
+            "url": "/media/library/south-island-dream/visit-dghweuxkirp.webp",
+            "alt": "南島夢遊店外巷弄旁的圓形鏽色南島招牌。"
+          }
+        }
+      ]
     },
     {
       "id": "hexin-pharmacy",
