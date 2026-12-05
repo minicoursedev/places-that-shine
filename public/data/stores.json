@@ -3824,7 +3824,8 @@
       "mapMarker": {
         "image": "/media/store-markers/letsgolin-service-office-logo.webp",
         "width": 66,
-        "height": 66
+        "height": 66,
+        "standaloneScale": 1.5
       },
       "verificationNote": "使用者提供Facebook、Threads、地址及指定分類「洋流服務處」（統一為洋流服務站），沿用「洋流服務站」分類。本次比對全部既有紀錄（含disabled）與待查資料，確認為既有letsgolin-service-office，更新原紀錄、不重複新增；verification及disabled保留原值。查證子代理與主代理讀取立法院第11屆林俊憲委員官方頁，核對中西區服務處為臺南市中西區永華路一段305號、專線06-299-8266；官方LINE認證帳號亦列相同門牌。指定Facebook及Threads公開頁均為林俊憲，Threads另明確外連指定Facebook。地址未變，保留既有OSM門牌座標。未取得Instagram官方外連證據，暫留空。"
     },

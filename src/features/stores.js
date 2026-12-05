@@ -363,12 +363,12 @@ function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, standa
   const artwork = shop.mapMarker;
   const photo = (largeServiceMarkers || standaloneScale) && !stopNumber ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
-  const badgeClass = photo ? (standaloneScale ? 'store-featured-portrait' : isArtwork ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
+  const badgeClass = photo ? (isArtwork && !standaloneScale ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
   badge.classList.toggle('is-unverified', shop.verification === false);
 
   const width = standaloneScale ? 34 * standaloneScale : photo ? artwork.width : 34;
-  const height = standaloneScale ? 40 * standaloneScale : photo ? artwork.height : 40;
+  const height = standaloneScale ? width : photo ? artwork.height : 40;
   const scale = isArtwork && !standaloneScale ? .56 : 1;
   const size = [width * scale, height * scale];
   badge.style.width = `${size[0]}px`;
@@ -939,7 +939,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         if (!position) continue;
         const stopNumber = walkStops?.get(shop.id)?.number;
         const label = stopNumber ? `第 ${stopNumber} 站・${shop.name}` : shop.name;
-        const standaloneScale = standaloneOptions.get(shop.id);
+        const standaloneScale = standaloneOptions.get(shop.id) ?? (!event ? shop.mapMarker?.standaloneScale : undefined);
         const { badge, icon } = createStorePin(ClickIcon, shop, category === '洋流服務站', stopNumber, standaloneScale);
         const marker = L.marker(position, { title: label, alt: label, icon, storeId: shop.id, zIndexOffset: standaloneScale ? 1000 : 0 });
         if (shop.id === focusId) center = marker.getLatLng();
