@@ -3762,7 +3762,8 @@
       "mapMarker": {
         "image": "/media/store-markers/wang-ting-yu-xinfeng-service-office-logo.webp",
         "width": 66,
-        "height": 66
+        "height": 66,
+        "standaloneScale": 1.5
       },
       "verificationNote": "使用者指定「王定宇新豐服務處」及地址，收錄為洋流服務站；新增店家verification依本次指示設為JSON布林值false。查證子代理查閱立法院第11屆王定宇委員官方頁，主代理另讀原頁核對：南關線服務處地址為台南市歸仁區中山路三段70號，電話06-330-2318，頁面明示資料由委員研究室提供；保留使用者指定店名，不以官方頁的服務處稱呼取代。已比對全部160筆既有紀錄（含disabled）及待查資料的店名、地址與社群，未發現重複。查證子代理核對使用者指定Threads公開頁名稱王定宇及國會議員自介；Facebook公開頁名稱王定宇、類別政治人物，僑務委員會新聞亦明列同一wdy19690305帳號為立委王定宇臉書，主代理另讀新聞確認。未取得足夠官方連結證明Instagram帳號，留空。"
     },
@@ -3793,7 +3794,8 @@
       "mapMarker": {
         "image": "/media/store-markers/wang-ting-yu-xinfeng-service-office-logo.webp",
         "width": 66,
-        "height": 66
+        "height": 66,
+        "standaloneScale": 1.5
       },
       "verificationNote": "使用者指定王定宇東區服務處、地址與Threads帳號收錄，分類依使用者更正為「洋流服務站」；新增店家verification依本次指示設為JSON布林值false。查證子代理與主代理核對立法院王定宇委員官方頁，通訊處明列東區服務處為701011台南市東區裕農路296-21號，電話06-238-8088，非僅依登記資料推定。已比對全部160筆既有紀錄（含disabled）的店名、地址及社群，未發現重複。查證子代理讀取指定Threads公開頁，名稱為王定宇、自介列國會議員；Google Maps同址服務處地點頁的官網外連實際指向Facebook wdy19690305，據此外連填入，未猜帳號。未取得可靠的官方Instagram外連，留空。"
     },
