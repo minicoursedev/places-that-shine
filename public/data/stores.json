@@ -15564,6 +15564,37 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "ladyicats-zhubei",
+      "name": "來地喵喵",
+      "address": "新竹縣竹北市東興路一段420號",
+      "category": "寵物",
+      "serviceType": "貓科動物醫院",
+      "phone": "03-5503206",
+      "latlng": {
+        "lat": 24.8143462,
+        "lng": 121.0361174
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E4%BE%86%E5%9C%B0%E5%96%B5%E5%96%B5&query_place_id=ChIJs1YUzuk3aDQRYjRExCqhVHo",
+      "coordinateNote": "Google 地圖商家圖釘：來地喵喵，新竹縣竹北市東興路一段420號",
+      "social": {
+        "website": "https://ladyicats.tw/healthcare/",
+        "instagram": "https://www.instagram.com/ladyscat.cat",
+        "threads": "https://www.threads.com/@ladyscat.cat"
+      },
+      "visitNote": "來地喵喵不只是一家專屬於貓咪的家庭診所，更是一間專屬於貓的家。除了貓咪的醫療健檢諮詢之外，我們歡迎認同我們理念的好朋友預約來我家玩。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/ladyicats-zhubei/logo.webp?v=91338068881e7520",
+        "source": "https://www.threads.com/@ladyscat.cat?xmt=AQG0fzOsowQ2rilSdZTsaFGZ2LjDbRbftalyMDHS55qjeuo",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-05",
+        "note": "官方帳號 ladyscat.cat 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      }
     }
   ]
 }
