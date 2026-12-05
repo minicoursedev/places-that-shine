@@ -189,7 +189,7 @@ function createLatestVisitsPanel(mapPanel) {
     if (!visits.length) return;
     // The feed is newest first; stable distance sorting keeps that order for ties.
     const ordered = distanceOrder ? distanceOrder(visits) : visits;
-    summary.textContent = distanceOrder ? '最新收錄的探店 · 由近到遠' : '最新收錄的探店';
+    summary.textContent = distanceOrder ? '最近的探店 · 由近到遠' : '最近的探店';
     list.replaceChildren(...ordered.slice(0, 5).map(visit => {
       const item = element('li');
       const link = element('a');
