@@ -1,4 +1,5 @@
 import { readStores } from '../lib/oshen-store-data';
+import { latestVisitPerStore } from '../lib/store-visit-feed.mjs';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
 import { storeEventPath } from '../lib/store-events.js';
@@ -180,7 +181,7 @@ function renderVisitRecords(records, name) {
 function createLatestVisitsPanel(mapPanel) {
   const panel = element('details', 'store-latest-visits');
   panel.open = true;
-  const summary = element('summary');
+  const summary = element('summary', '', '最近的探店');
   const list = element('ol');
   panel.append(summary, list);
   let visits = [];
@@ -190,7 +191,6 @@ function createLatestVisitsPanel(mapPanel) {
     if (!visits.length) return;
     // The feed is newest first; stable distance sorting keeps that order for ties.
     const ordered = distanceOrder ? distanceOrder(visits) : visits;
-    summary.textContent = distanceOrder ? '最近的探店 · 由近到遠' : '最近的探店';
     list.replaceChildren(...ordered.slice(0, 5).map(visit => {
       const item = element('li');
       const link = element('a');
@@ -212,7 +212,7 @@ function createLatestVisitsPanel(mapPanel) {
         if (!response.ok) return;
         const feed = await response.json();
         if (!Array.isArray(feed.visits)) return;
-        visits = feed.visits.filter(visit => visit.recordedAt);
+        visits = latestVisitPerStore(feed.visits);
       } catch {
         return; // A failed feed must not block the map.
       }
