@@ -1044,6 +1044,9 @@ export async function mountStores(root) {
 
   function renderStoreDetails(shop) {
     const card = addWalkRecord(renderStore(shop, openShare, openPhotos, 'article'), shop, true);
+    if (pageEventId === 'xian-zai-tainan' && shop.id === 'letsgolin-service-office') {
+      card.querySelector('.store-name').textContent = shop.name;
+    }
     if (!shop.independent) void appendStoreWorkPreview(card);
     return card;
   }
