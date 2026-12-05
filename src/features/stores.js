@@ -609,8 +609,6 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
     const bottomRight = L.point(28, 28);
     if (nearbyView) {
       const viewport = container.getBoundingClientRect();
-      const list = layout.querySelector('.store-list-panel').getBoundingClientRect();
-      if (mobile.matches) topLeft.y = Math.max(topLeft.y, list.bottom - viewport.top + 28);
       const visits = layout.querySelector('.store-latest-visits')?.getBoundingClientRect();
       if (visits?.height) {
         // Leave room for pins above the visit panel without consuming a short viewport.
@@ -1080,10 +1078,7 @@ export async function mountStores(root) {
   list.setAttribute('role', 'list');
   const listPanel = element('div', 'store-list-panel');
   listPanel.dataset.clickPlacement = 'store_list';
-  const nearbyHeading = element('strong', 'store-nearby-heading', '附近店家 · 由近到遠');
-  const nearbyLinks = element('ol', 'store-nearby-links');
-  nearbyLinks.setAttribute('aria-label', '最近的店家');
-  listPanel.append(nearbyHeading, nearbyLinks, list, more);
+  listPanel.append(list, more);
   const mapPanel = element('div', 'store-map-panel');
   const latestVisits = pageEventId ? null : createLatestVisitsPanel(mapPanel);
   const sortCenterButton = element('button', 'store-action store-sort-center', '依地圖中心排序');
@@ -1393,16 +1388,6 @@ export async function mountStores(root) {
     } else {
       listMatches = sortPosition ? map.sortByDistance(matches, sortPosition) : matches;
     }
-    const nearby = userPosition && sortPosition === userPosition && !pageEventId && !activeCategory
-      ? nearestStores() : [];
-    listPanel.classList.toggle('has-nearby-stores', nearby.length > 0);
-    nearbyLinks.replaceChildren(...nearby.map(shop => {
-      const item = element('li');
-      const link = element('a', '', shop.name);
-      link.href = storePath(shop.id);
-      item.append(link);
-      return item;
-    }));
     list.replaceChildren();
     listPanel.scrollTop = 0;
     shown = 0;

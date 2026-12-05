@@ -346,17 +346,6 @@ body:has(.store-map-layout:not(.is-showing-map)) {
   list-style: none;
 }
 
-.store-nearby-heading, .store-nearby-links { display: none; }
-.has-nearby-stores > .store-nearby-heading {
-  display: block;
-  width: fit-content;
-  margin-bottom: .4rem;
-  padding: .25rem .6rem;
-  border-radius: .35rem;
-  background: var(--paper);
-  font-size: .875rem;
-}
-
 .store-results[hidden],
 .store-map-panel[hidden],
 .store-map[hidden],
@@ -1293,29 +1282,6 @@ body:has(.store-map-layout.is-showing-map) > :is(.site-header, .site-footer) {
 @media (max-width: 560px) {
   .store-map-layout.is-showing-map > .store-list-panel {
     display: none;
-  }
-
-  .is-showing-map:not(:has(> .store-sheet:not([hidden]))) > .store-list-panel.has-nearby-stores {
-    display: block;
-    align-self: flex-start;
-    max-width: 100%;
-    min-width: 0;
-    padding: .45rem .65rem;
-    border: 1px solid var(--line);
-    border-radius: .5rem;
-    background: var(--paper);
-  }
-  .is-showing-map .has-nearby-stores > :is(.store-results, .store-more) { display: none; }
-  .is-showing-map .has-nearby-stores > .store-nearby-heading { margin: 0; padding: 0; }
-  .is-showing-map .store-nearby-links {
-    display: flex;
-    gap: .8rem;
-    margin: 0;
-    padding: .2rem 0;
-    overflow-x: auto;
-    list-style: none;
-    font-size: .875rem;
-    white-space: nowrap;
   }
 
   html:has(.stores-directory) {
