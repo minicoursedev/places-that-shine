@@ -15948,6 +15948,36 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "peace-coffee-tainan",
+      "name": "和平咖（PeaceCoffee) 店休日看IG首頁/台南咖啡/外帶咖啡",
+      "address": "台南市南區鹽埕路128號",
+      "category": "咖啡廳",
+      "phone": "0926322201",
+      "giftStatus": "可能有小物",
+      "social": {
+        "facebook": "https://www.facebook.com/peacecacoffee/",
+        "instagram": "https://www.instagram.com/peace_ca_coffee/",
+        "threads": "https://www.threads.com/@peace_ca_coffee"
+      },
+      "source": "https://www.isfoodlife.com/2023/02/peace-coffee-tainan.html",
+      "shopPhoto": {
+        "url": "./media/library/peace-coffee-tainan/logo.webp?v=fe40a0db0c32596b",
+        "source": "https://www.threads.com/@peace_ca_coffee",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 peace_ca_coffee 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-06"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 22.9682925,
+        "lng": 120.1885834
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E5%B9%B3%E5%92%96%EF%BC%88PeaceCoffee%29+%E5%BA%97%E4%BC%91%E6%97%A5%E7%9C%8BIG%E9%A6%96%E9%A0%81%2F%E5%8F%B0%E5%8D%97%E5%92%96%E5%95%A1%2F%E5%A4%96%E5%B8%B6%E5%92%96%E5%95%A1&query_place_id=ChIJqY2W3JV1bjQRQnzQy3-PRJo",
+      "coordinateNote": "Google 地圖門牌座標（圖釘標示）：和平咖（PeaceCoffee) 店休日看IG首頁/台南咖啡/外帶咖啡，702臺南市南區鹽埕里鹽埕路128號"
     }
   ]
 }
