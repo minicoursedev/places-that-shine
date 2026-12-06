@@ -15876,7 +15876,9 @@
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%80%99%E5%92%96%E5%95%A1+This+Caf%C3%A9&query_place_id=ChIJHaK6HfoBaDQRgF35YFcUOeg",
       "coordinateNote": "Google 地圖商家圖釘：這咖啡 This Café，新北市新店區文化路No. 2",
       "social": {
-        "facebook": "https://www.facebook.com/thiscafetw/"
+        "facebook": "https://www.facebook.com/thiscafetw/",
+        "threads": "https://www.threads.com/@thiscafesharing",
+        "instagram": "https://www.instagram.com/thiscafesharing/"
       },
       "giftStatus": "可能有小物",
       "verification": true,
@@ -15888,7 +15890,8 @@
         "status": "verified",
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；這咖啡 This Café | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 360 × 360。",
         "checkedAt": "2026-12-06"
-      }
+      },
+      "visitNote": "堅持著每一杯單品等級的咖啡豆，被懷疑的零錢價，為的是讓每個想喝咖啡的人都能每天輕鬆的喝到一杯好咖啡。"
     },
     {
       "id": "yinonfresh-wanchang",
