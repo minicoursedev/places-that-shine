@@ -15978,6 +15978,37 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E5%B9%B3%E5%92%96%EF%BC%88PeaceCoffee%29+%E5%BA%97%E4%BC%91%E6%97%A5%E7%9C%8BIG%E9%A6%96%E9%A0%81%2F%E5%8F%B0%E5%8D%97%E5%92%96%E5%95%A1%2F%E5%A4%96%E5%B8%B6%E5%92%96%E5%95%A1&query_place_id=ChIJqY2W3JV1bjQRQnzQy3-PRJo",
       "coordinateNote": "Google 地圖門牌座標（圖釘標示）：和平咖（PeaceCoffee) 店休日看IG首頁/台南咖啡/外帶咖啡，702臺南市南區鹽埕里鹽埕路128號"
+    },
+    {
+      "id": "ponpie-banqiao",
+      "name": "Ponpie 澎派 板橋店",
+      "address": "新北市板橋區民權路202巷4弄1號",
+      "category": "甜點飲料",
+      "phone": "02-2272-2224",
+      "latlng": {
+        "lat": 25.014222732441,
+        "lng": 121.45963282681
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/65-%E6%B0%91%E6%AC%8A%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：新北市板橋區民安里4鄰民權路202巷4弄1號",
+      "giftStatus": "可能有小物",
+      "visitNote": "預訂甜點。",
+      "social": {
+        "facebook": "https://www.facebook.com/Ponpie0228",
+        "instagram": "https://www.instagram.com/ponpie/",
+        "threads": "https://www.threads.com/@ponpie"
+      },
+      "shopPhoto": {
+        "url": "./media/library/ponpie-banqiao/logo.webp?v=cc42680825f0dc69",
+        "source": "https://www.threads.com/@ponpie",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-07",
+        "note": "官方帳號 ponpie 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "source": "https://page.line.me/ngu6312x",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
