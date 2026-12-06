@@ -15889,6 +15889,35 @@
         "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；這咖啡 This Café | Xinbei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 360 × 360。",
         "checkedAt": "2026-12-06"
       }
+    },
+    {
+      "id": "yinonfresh-wanchang",
+      "name": "一農",
+      "address": "台南市中西區萬昌街29號",
+      "category": "小吃",
+      "social": {
+        "threads": "https://www.threads.com/@yinonfresh",
+        "instagram": "https://www.instagram.com/yinonfresh/",
+        "facebook": "https://www.facebook.com/yinonfresh"
+      },
+      "visitNote": "在台南賣甜不辣的美食獵人爸爸，手作甜不辣黑輪。",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "coordinateNote": "TGOS 門牌資料快照：臺南市中西區萬昌里13鄰萬昌街29號",
+      "shopPhoto": {
+        "url": "./media/library/yinonfresh-wanchang/logo.webp?v=179ab230efb63cb7",
+        "source": "https://www.threads.com/@yinonfresh",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 yinonfresh 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-06"
+      },
+      "latlng": {
+        "lat": 22.990000180336,
+        "lng": 120.21008489599
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E8%90%AC%E6%98%8C%E8%A1%97.csv"
     }
   ]
 }
