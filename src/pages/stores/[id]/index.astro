@@ -2,6 +2,8 @@
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
+import StorePhotoViewer from '../../../components/StorePhotoViewer.astro';
+import VisitPhotoGallery from '../../../components/VisitPhotoGallery.astro';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
 import { storeLocatePath } from '../../../lib/oshen-store-links.mjs';
 import { stores, storePath, storeCategoryPath } from '../../../lib/oshen-stores';
@@ -201,28 +203,40 @@ const structuredData = {
         <h2 id="store-records">探店紀錄</h2>
         {visits.map((visit, index) => (
           <div id={`store-record-${index + 1}`} class:list={['store-record', { 'store-record-photo-first': visit.photoFirst }]}>
-            {visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
+            {visit.photoFirst && <VisitPhotoGallery photos={[visit.photo, ...visit.photos].filter((photo) => photo !== undefined)} storeId={store.id} />}
             <div>
               <p class="store-byline">{[visit.author, visit.source].filter(Boolean).join('・')}</p>
               <blockquote class="store-prose">{visit.excerpt}</blockquote>
               {visit.url && <a href={visit.url.href} target="_blank" rel="noopener noreferrer">{visit.source ? `閱讀 ${visit.source} 原文` : '閱讀原文'}</a>}
             </div>
-            {!visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
-            {visit.photos.length > 0 && <div class="store-record-photos">
-              {visit.photos.map(photo => <img src={photo.src} alt={photo.alt ?? ''} loading="lazy" decoding="async" />)}
-            </div>}
+            {!visit.photoFirst && <VisitPhotoGallery photos={[visit.photo, ...visit.photos].filter((photo) => photo !== undefined)} storeId={store.id} />}
           </div>
         ))}
       </section>
     )}
   </article>
   <StoreShareDialog />
+  <StorePhotoViewer />
 </SiteLayout>
 
 <script>
   import { rememberMapViewOnClick, takeMapView } from '../../../features/store-map-return.js';
   import { createStoreShare } from '../../../features/store-share.js';
   import { appendStoreWorkPreview } from '../../../features/store-work-preview.js';
+  import { createStorePhotoViewer } from '../../../features/store-photo-viewer.js';
+
+  const photoDialog = document.querySelector<HTMLDialogElement>('#store-photo-viewer');
+  if (photoDialog) {
+    const openPhotos = createStorePhotoViewer(photoDialog, () => {}, () => {});
+    document.querySelectorAll<HTMLElement>('[data-visit-photos]').forEach(gallery => {
+      const buttons = [...gallery.querySelectorAll<HTMLButtonElement>('button')];
+      const photos = buttons.map(button => {
+        const image = button.querySelector('img')!;
+        return { url: new URL(image.src), alt: image.alt };
+      });
+      buttons.forEach((button, index) => button.addEventListener('click', () => openPhotos(photos, index, gallery.dataset.storeId)));
+    });
+  }
 
   const profile = document.querySelector<HTMLElement>('.store-profile');
   if (profile) {
@@ -281,6 +295,12 @@ const structuredData = {
   .store-byline { margin: 0 0 .4rem; color: var(--muted); font-size: .875rem; font-weight: 700; }
   blockquote { padding-inline-start: .95rem; border-inline-start: 2px solid var(--line); }
   .store-record a { display: inline-block; margin-top: .6rem; }
-  .store-record img { width: min(13rem, 100%); height: auto; border-radius: .4rem; }
-  .store-record .store-record-photos { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 1rem; }
+  .store-record > :global(.visit-photo-gallery) { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 1rem; min-width: 0; }
+  .store-record > :global(.visit-photo-gallery.is-single) { flex: 0 1 13rem; }
+  :global(.visit-photo-thumb) { flex: 0 0 13rem; max-width: 100%; padding: 0; border: 0; border-radius: .4rem; background: transparent; cursor: zoom-in; }
+  :global(.visit-photo-thumb img) { display: block; width: 100%; height: auto; border-radius: .4rem; }
+  @media (max-width: 600px) {
+    .store-record > :global(.visit-photo-gallery:not(.is-single)) { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; }
+    :global(.visit-photo-gallery:not(.is-single) .visit-photo-thumb) { flex: 0 0 80%; scroll-snap-align: start; }
+  }
 </style>

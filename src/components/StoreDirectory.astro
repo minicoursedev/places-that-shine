@@ -1,5 +1,6 @@
 ---
 import StoreShareDialog from './StoreShareDialog.astro';
+import StorePhotoViewer from './StorePhotoViewer.astro';
 import { categories, stores, storeCategoryPath, storeCity, storePath } from '../lib/oshen-stores';
 import { readStores } from '../lib/oshen-store-data';
 import type { StoreEvent } from '../lib/store-events.js';
@@ -185,12 +186,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
     <p>若網站已允許，請到裝置的「定位服務」允許瀏覽器使用位置。調整後回到地圖，再按「定位」。</p>
   </section>
   <StoreShareDialog />
-  <dialog data-click-placement="store_photos" id="store-photo-viewer" class="store-photo-viewer" aria-label="全螢幕店家照片">
-    <div class="store-photo-track" aria-label="店家照片"></div>
-    <button class="store-photo-control store-photo-close" type="button" aria-label="關閉照片" autofocus>×</button>
-    <button class="store-photo-control store-photo-previous" type="button" aria-label="上一張照片" data-photo-previous>‹</button>
-    <button class="store-photo-control store-photo-next" type="button" aria-label="下一張照片" data-photo-next>›</button>
-  </dialog>
+  <StorePhotoViewer />
   {!category && <noscript>
     {compactControls && <p><a href="/stores/">上一頁</a></p>}
     <p>搜尋、篩選與地圖需要 JavaScript。</p>

@@ -1,0 +1,107 @@
+.store-photo-control {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.store-photo-control:disabled { opacity: .45; cursor: default; }
+.store-photo-track {
+  position: relative;
+  display: flex;
+  width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+}
+
+html:not([data-fullscreen-scroll]):has(.store-photo-viewer[open]) {
+  overflow: hidden;
+}
+
+.store-photo-viewer {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #161616;
+  color: #fff;
+  overflow: hidden;
+}
+
+.store-photo-track {
+  height: 100%;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.store-photo-slide {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  place-items: center;
+  gap: .65rem;
+  flex: 0 0 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: max(3.5rem, env(safe-area-inset-top)) 1rem max(1rem, env(safe-area-inset-bottom));
+  scroll-snap-align: start;
+}
+
+.store-photo-slide img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.store-photo-caption {
+  max-width: min(100%, 42rem);
+  max-height: 35dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  font-size: .95rem;
+  line-height: 1.5;
+  text-align: center;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.store-photo-control {
+  position: absolute;
+  border-color: rgb(255 255 255 / .5);
+  background: rgb(22 22 22 / .8);
+  color: #fff;
+}
+
+.store-photo-control[hidden] {
+  display: none;
+}
+
+.store-photo-close {
+  top: max(.5rem, env(safe-area-inset-top));
+  right: max(.5rem, env(safe-area-inset-right));
+}
+
+.store-photo-previous,
+.store-photo-next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.store-photo-previous { left: max(.5rem, env(safe-area-inset-left)); }
+.store-photo-next { right: max(.5rem, env(safe-area-inset-right)); }

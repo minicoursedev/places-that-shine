@@ -9,6 +9,7 @@ import { storeCategoryIcon } from './store-marker-icons.js';
 import { createStoreEventFilter } from './store-events.js';
 import { createStoreShare } from './store-share.js';
 import { appendStoreWorkPreview } from './store-work-preview.js';
+import { connectPhotoControls, createStorePhotoViewer } from './store-photo-viewer.js';
 
 const STORE_FEED = '/data/stores.json';
 const PAGE_SIZE = 12;
@@ -47,66 +48,11 @@ function externalLink(label, url, name) {
   return link;
 }
 
-function connectPhotoControls(track, previous, next) {
-  function move(direction) {
-    const first = track.firstElementChild;
-    const second = first?.nextElementSibling;
-    if (!second) return;
-    const step = second.offsetLeft - first.offsetLeft;
-    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
-    track.scrollBy({ left: step * direction, behavior });
-  }
-
-  function sync() {
-    previous.disabled = track.scrollLeft <= 1;
-    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
-  }
-
-  previous.addEventListener('click', () => move(-1));
-  next.addEventListener('click', () => move(1));
-  track.addEventListener('scroll', sync, { passive: true });
-  return sync;
-}
-
-function createStorePhotoViewer(dialog, onOpen, onClose) {
-  const track = dialog.querySelector('.store-photo-track');
-  const previous = dialog.querySelector('[data-photo-previous]');
-  const next = dialog.querySelector('[data-photo-next]');
-  const sync = connectPhotoControls(track, previous, next);
-  dialog.querySelector('.store-photo-close').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', onClose);
-  dialog.addEventListener('keydown', event => {
-    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
-    event.preventDefault();
-    (event.key === 'ArrowLeft' ? previous : next).click();
-  });
-
-  return (photos, selected, storeId) => {
-    dialog.dataset.clickItem = storeId;
-    track.replaceChildren(...photos.map((photo, index) => {
-      const slide = element('figure', 'store-photo-slide');
-      const image = element('img');
-      image.alt = photo.alt;
-      image.draggable = false;
-      image.loading = index === selected ? 'eager' : 'lazy';
-      image.decoding = 'async';
-      image.src = photo.url.href;
-      slide.append(image, element('figcaption', 'store-photo-caption', photo.caption ?? photo.alt));
-      return slide;
-    }));
-    previous.hidden = next.hidden = photos.length < 2;
-    onOpen();
-    dialog.showModal();
-    track.scrollLeft = selected * track.clientWidth;
-    sync();
-  };
-}
-
-function renderStoreGallery(photos, openPhotos, storeId) {
+function renderStoreGallery(photos, openPhotos, storeId, label = '店家照片') {
   const gallery = element('section', 'store-gallery');
-  gallery.setAttribute('aria-label', '店家照片');
+  gallery.setAttribute('aria-label', label);
   const header = element('div', 'store-gallery-heading');
-  header.append(element('h4', '', '店家照片'));
+  header.append(element('h4', '', label));
   const track = element('div', 'store-gallery-track');
 
   for (const [index, photo] of photos.entries()) {
@@ -144,7 +90,7 @@ function renderStoreGallery(photos, openPhotos, storeId) {
   return gallery;
 }
 
-function renderVisitRecords(records, name) {
+function renderVisitRecords(records, name, openPhotos, storeId) {
   const details = element('details', 'store-details');
   details.open = true;
   details.append(element('summary', '', `探店紀錄（${records.length}）`));
@@ -165,25 +111,15 @@ function renderVisitRecords(records, name) {
       text.append(link);
     }
     entry.append(text);
-    if (photo) {
+    if (photos.length) {
+      entry.append(renderStoreGallery([photo, ...photos].filter(Boolean), openPhotos, storeId, '探店照片'));
+    } else if (photo) {
       const image = element('img', 'store-visit-photo');
       image.alt = photo.alt ?? '';
       image.loading = 'lazy';
       image.decoding = 'async';
       image.src = photo.url.href;
       entry.append(image);
-    }
-    if (photos.length) {
-      const gallery = element('div', 'store-visit-photos');
-      for (const photo of photos) {
-        const image = element('img');
-        image.alt = photo.alt ?? '';
-        image.loading = 'lazy';
-        image.decoding = 'async';
-        image.src = photo.url.href;
-        gallery.append(image);
-      }
-      entry.append(gallery);
     }
     details.append(entry);
   }
@@ -331,7 +267,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
     });
     card.append(details);
   }
-  if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name));
+  if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name, openPhotos, id));
   if (links.childElementCount) card.append(links);
   if (photos.length) card.append(renderStoreGallery(photos, openPhotos, id));
   return card;
