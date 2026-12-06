@@ -15676,6 +15676,37 @@
       "visitNote": "漢方香料 × 台式加熱滷味\n偶爾搞烏龍，滷味絕不馬虎！",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "yencoffee-taiwan",
+      "name": "顏選咖啡 Yen Coffee",
+      "address": "臺北市大同區延平北路二段61巷21號",
+      "category": "咖啡廳",
+      "phone": "+886225588122",
+      "source": "https://tw.openrice.com/zh-tw/taipei/r-%E9%A1%8F%E9%81%B8%E5%92%96%E5%95%A1-yen-coffee-%E5%A4%A7%E5%90%8C%E5%8D%80-r731360",
+      "social": {
+        "facebook": "https://www.facebook.com/yencoffee.taiwan",
+        "instagram": "https://www.instagram.com/yencoffee.taiwan/",
+        "threads": "https://www.threads.com/@yencoffee.taiwan"
+      },
+      "visitNote": "在迪化街的咖啡廳\n我們有咖啡也有課程❤️\n#咖啡豆#烘豆#掛耳包#SCA課程#商業配合",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/yencoffee-taiwan/logo.webp?v=4af6686d1951f48d",
+        "source": "https://www.threads.com/@yencoffee.taiwan",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 yencoffee.taiwan 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-06"
+      },
+      "latlng": {
+        "lat": 25.0556137,
+        "lng": 121.5124966
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E9%81%B8%E5%92%96%E5%95%A1+Yen+Coffee&query_place_id=ChIJ37KbRDCpQjQRyVm1mnvlnGU",
+      "coordinateNote": "Google 地圖門牌座標（圖釘標示）：顏選咖啡 Yen Coffee，103臺北市大同區朝陽里延平北路二段61巷21號"
     }
   ]
 }
