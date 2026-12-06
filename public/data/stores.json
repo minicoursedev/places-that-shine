@@ -15787,6 +15787,32 @@
         "status": "unverified",
         "note": "本次來源未提供可確認為店家官方個人頁的連結，無法查證頭像。"
       }
+    },
+    {
+      "id": "niau-moo",
+      "name": "貓毛niau-moo",
+      "address": "高雄市前鎮區一心二路212號",
+      "category": "正餐",
+      "phone": "07-334-0718",
+      "latlng": {
+        "lat": 22.613339,
+        "lng": 120.3063054
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%B2%93%E6%AF%9Bniau-moo&query_place_id=ChIJB0CNNOoDbjQRhJyuBGJ_xZo",
+      "coordinateNote": "Google 地圖商家圖釘：貓毛niau-moo，高雄市前鎮區一心二路212號",
+      "social": {
+        "instagram": "https://www.instagram.com/niau_moo.sandoandcoffee/"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/niau_moo.sandoandcoffee/",
+        "platform": "instagram",
+        "status": "unverified",
+        "note": "Google 地圖的 sameAs 與 https://nowhot01.com/niau-moo-sandwich-coffee/ 的官方 Instagram 連結均指向此帳號；尚無可驗證的頭像圖片網址。"
+      }
     }
   ]
 }
