@@ -15708,6 +15708,35 @@
       },
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%A1%8F%E9%81%B8%E5%92%96%E5%95%A1+Yen+Coffee&query_place_id=ChIJ37KbRDCpQjQRyVm1mnvlnGU",
       "coordinateNote": "Google 地圖門牌座標（圖釘標示）：顏選咖啡 Yen Coffee，103臺北市大同區朝陽里延平北路二段61巷21號"
+    },
+    {
+      "id": "bakenken-soup-chiayi",
+      "name": "八八鹿",
+      "address": "嘉義市西區垂楊路271號",
+      "category": "正餐",
+      "phone": "0910-815-806",
+      "giftStatus": "可能有小物",
+      "social": {
+        "facebook": "https://www.facebook.com/bakenken.soup/?locale=zh_TW",
+        "instagram": "https://www.instagram.com/yanheroad88/",
+        "threads": "https://www.threads.com/@yanheroad88"
+      },
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "./media/library/bakenken-soup-chiayi/logo.webp?v=83d5f273219e3efa",
+        "source": "https://www.threads.com/@yanheroad88",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 yanheroad88 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。",
+        "checkedAt": "2026-12-06"
+      },
+      "latlng": {
+        "lat": 23.47345000349,
+        "lng": 120.44839999944
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E5%9E%82%E6%A5%8A%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：嘉義市西區導明里7鄰垂楊路271號"
     }
   ]
 }
