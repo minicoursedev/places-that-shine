@@ -15921,6 +15921,33 @@
         "lng": 120.21008489599
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E8%90%AC%E6%98%8C%E8%A1%97.csv"
+    },
+    {
+      "id": "funna-curry-tainan",
+      "name": "邦拿 咖喱專門店",
+      "address": "臺南市南區廣州里夏林路26號",
+      "category": "正餐",
+      "giftStatus": "可能有小物",
+      "latlng": {
+        "lat": 22.9842034,
+        "lng": 120.194792
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%82%A6%E6%8B%BF+%E5%92%96%E5%96%B1%E5%B0%88%E9%96%80%E5%BA%97&query_place_id=ChIJ8zUj4Xd2bjQRRyOQAhKxsCc",
+      "coordinateNote": "Google 地圖商家圖釘：邦拿 咖喱專門店，臺南市南區廣州里夏林路26號",
+      "social": {
+        "instagram": "https://www.instagram.com/funna.foodie",
+        "threads": "https://www.threads.com/@funna.foodie"
+      },
+      "shopPhoto": {
+        "url": "./media/library/funna-curry-tainan/logo.webp?v=44af30eed571b180",
+        "source": "https://www.threads.com/@funna.foodie",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-06",
+        "note": "官方帳號 funna.foodie 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
