@@ -15737,6 +15737,32 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E5%9E%82%E6%A5%8A%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：嘉義市西區導明里7鄰垂楊路271號"
+    },
+    {
+      "id": "teugiab",
+      "name": "豆莢 Teugiab",
+      "address": "台北市大安區文昌街274號1樓",
+      "category": "甜點飲料",
+      "social": {
+        "instagram": "https://www.instagram.com/teugiab_b?igsh=bGsxY2JycG13Nm9h&utm_source=qr"
+      },
+      "visitNote": "如同豆莢包裹著豆子一般，想用美味的軟餅乾輕輕包覆每個人的心。「外酥內軟，和我的心一樣柔軟。」",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/teugiab_b",
+        "platform": "instagram",
+        "status": "unverified",
+        "note": "品牌的 7-ELEVEN 賣貨便賣家介紹明列並連至 IG 帳號 teugiab_b；尚未查證頭像圖檔。"
+      },
+      "latlng": {
+        "lat": 25.032148338022,
+        "lng": 121.55652160193
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%96%87%E6%98%8C%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大安區通化里8鄰文昌街274號"
     }
   ]
 }
