@@ -15763,6 +15763,30 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%96%87%E6%98%8C%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大安區通化里8鄰文昌街274號"
+    },
+    {
+      "id": "sen-ming-xiao-guan-taichung",
+      "name": "森銘小館",
+      "address": "臺中市西區昇平里向上南路一段85巷1號",
+      "category": "正餐",
+      "latlng": {
+        "lat": 24.1452856,
+        "lng": 120.6585968
+      },
+      "coordinateSource": "https://woowa.tw/restaurant/4410",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "phone": "0972909513",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "note": "本次來源未提供可確認為店家官方個人頁的連結，無法查證頭像。"
+      }
     }
   ]
 }
