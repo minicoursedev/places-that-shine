@@ -46,7 +46,14 @@ const photos = store.photos.flatMap(photo => {
   const local = publicPhoto(photo);
   return local ? [local] : [];
 });
-const visits = store.visitRecords.map(record => ({ ...record, photo: publicPhoto(record.photo) }));
+const visits = store.visitRecords.map(record => ({
+  ...record,
+  photo: publicPhoto(record.photo),
+  photos: record.photos.flatMap(photo => {
+    const local = publicPhoto(photo);
+    return local ? [local] : [];
+  }),
+}));
 const logo = publicPhoto(store.logo);
 const shareImage = new URL('og.webp', canonical).href;
 const shareImageAlt = `${name}｜發光的店家`;
@@ -201,6 +208,9 @@ const structuredData = {
               {visit.url && <a href={visit.url.href} target="_blank" rel="noopener noreferrer">{visit.source ? `閱讀 ${visit.source} 原文` : '閱讀原文'}</a>}
             </div>
             {!visit.photoFirst && visit.photo && <img src={visit.photo.src} alt={visit.photo.alt ?? ''} loading="lazy" decoding="async" />}
+            {visit.photos.length > 0 && <div class="store-record-photos">
+              {visit.photos.map(photo => <img src={photo.src} alt={photo.alt ?? ''} loading="lazy" decoding="async" />)}
+            </div>}
           </div>
         ))}
       </section>
@@ -272,4 +282,5 @@ const structuredData = {
   blockquote { padding-inline-start: .95rem; border-inline-start: 2px solid var(--line); }
   .store-record a { display: inline-block; margin-top: .6rem; }
   .store-record img { width: min(13rem, 100%); height: auto; border-radius: .4rem; }
+  .store-record .store-record-photos { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 1rem; }
 </style>

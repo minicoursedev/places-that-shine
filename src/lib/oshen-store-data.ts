@@ -129,6 +129,10 @@ function readStore(value: unknown, base: URL, independent: boolean) {
         source: readText(record.source),
         url: readHttpsUrl(record.url),
         photo: readPhoto(record.photo, base),
+        photos: Array.isArray(record.photos) ? record.photos.flatMap(entry => {
+          const photo = readPhoto(entry, base);
+          return photo ? [photo] : [];
+        }) : [],
         photoFirst: record.photoFirst === true,
       }];
     }),

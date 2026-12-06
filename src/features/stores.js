@@ -149,7 +149,7 @@ function renderVisitRecords(records, name) {
   details.open = true;
   details.append(element('summary', '', `探店紀錄（${records.length}）`));
 
-  for (const { author, source, excerpt, url, photo } of records) {
+  for (const { author, source, excerpt, url, photo, photos } of records) {
     const entry = element('div', 'store-visit-entry');
     const text = element('div', 'store-visit-text');
     if (author || source) {
@@ -172,6 +172,18 @@ function renderVisitRecords(records, name) {
       image.decoding = 'async';
       image.src = photo.url.href;
       entry.append(image);
+    }
+    if (photos.length) {
+      const gallery = element('div', 'store-visit-photos');
+      for (const photo of photos) {
+        const image = element('img');
+        image.alt = photo.alt ?? '';
+        image.loading = 'lazy';
+        image.decoding = 'async';
+        image.src = photo.url.href;
+        gallery.append(image);
+      }
+      entry.append(gallery);
     }
     details.append(entry);
   }

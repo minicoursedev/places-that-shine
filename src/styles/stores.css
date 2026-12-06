@@ -453,6 +453,7 @@ body:has(.store-map-layout:not(.is-showing-map)) {
 
 .store-visit-entry {
   display: flex;
+  flex-wrap: wrap;
   align-items: flex-start;
   gap: .75rem;
   margin: .3rem 0 .4rem .25rem;
@@ -475,6 +476,9 @@ body:has(.store-map-layout:not(.is-showing-map)) {
   object-fit: cover;
   border-radius: .3rem;
 }
+
+.store-visit-photos { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .5rem; }
+.store-visit-photos img { width: 6.125rem; max-width: 100%; height: auto; border-radius: .3rem; }
 
 .store-hours,
 .store-visit-note {
