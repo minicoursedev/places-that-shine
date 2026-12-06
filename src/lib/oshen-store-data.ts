@@ -83,6 +83,9 @@ function readStore(value: unknown, base: URL, independent: boolean) {
 
   const shopPhoto = asRecord(store.shopPhoto);
   const social = asRecord(store.social);
+  const booking = asRecord(store.booking);
+  const bookingLabel = readText(booking?.label)?.trim();
+  const bookingUrl = readHttpsUrl(booking?.url);
   const productImages = Array.isArray(store.productImages) ? store.productImages : [];
   const visitRecords = Array.isArray(store.visitRecords) ? store.visitRecords : [];
 
@@ -97,6 +100,7 @@ function readStore(value: unknown, base: URL, independent: boolean) {
     openingHours: readHours(store.openingHours),
     visitNote: readText(store.visitNote),
     visitUrl: readHttpsUrl(store.visitUrl),
+    booking: bookingLabel && bookingUrl ? { label: bookingLabel, url: bookingUrl } : undefined,
     sourceAddress: independent ? readText(asRecord(store.sourceAddress)?.text) : undefined,
     businessStatusNote: independent ? readText(store.businessStatusNote) : undefined,
     sourceEpisodeLabels: independent ? asRecord(store.sourceEpisodeLabels) : undefined,
