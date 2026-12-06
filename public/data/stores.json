@@ -15813,6 +15813,30 @@
         "status": "unverified",
         "note": "Google 地圖的 sameAs 與 https://nowhot01.com/niau-moo-sandwich-coffee/ 的官方 Instagram 連結均指向此帳號；尚無可驗證的頭像圖片網址。"
       }
+    },
+    {
+      "id": "a-cun-chicken-beitou",
+      "name": "阿村雞商",
+      "address": "臺北市北投區清江里清江路40號",
+      "category": "日常生活",
+      "latlng": {
+        "lat": 25.131025,
+        "lng": 121.5019305
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%9D%91%E9%9B%9E%E5%95%86&query_place_id=ChIJuyTZIH6vQjQRvMOX0OxmfTY",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "phone": "02 2893 1216",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "note": "本次來源未提供可核對的官方社群個人頁。"
+      }
     }
   ]
 }
