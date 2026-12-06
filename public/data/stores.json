@@ -15837,6 +15837,32 @@
         "status": "unverified",
         "note": "本次來源未提供可核對的官方社群個人頁。"
       }
+    },
+    {
+      "id": "zhao-lihai-clinic-datong",
+      "name": "趙黎海診所",
+      "address": "臺北市大同區哈密街67號",
+      "category": "日常生活",
+      "serviceType": "一般診所",
+      "phone": "(02) 2586-2385",
+      "source": "https://health.iyp.com.tw/facility/3501091688-%E8%B6%99%E9%BB%8E%E6%B5%B7%E8%A8%BA%E6%89%80",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "not_found",
+        "note": "本次來源未找到可確認為診所官方帳號的個人頁，無法查證頭像。"
+      },
+      "latlng": {
+        "lat": 25.073070414666,
+        "lng": 121.5152050143
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E5%93%88%E5%AF%86%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市大同區保安里4鄰哈密街67號"
     }
   ]
 }
