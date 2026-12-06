@@ -174,7 +174,7 @@ function createLatestVisitsPanel(mapPanel) {
   };
 }
 
-function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
+function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId = '') {
   const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
   const card = element(tag, 'store-card');
   card.dataset.clickItem = id;
@@ -209,7 +209,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect) {
   }
 
   const actions = element('div', 'store-card-actions');
-  if (!independent && typeof id === 'string' && id) {
+  if ((!independent || eventId) && typeof id === 'string' && id) {
     const share = element('button', 'store-action', '分享');
     share.type = 'button';
     share.setAttribute('aria-label', '分享店家');
@@ -978,6 +978,9 @@ export async function mountStores(root) {
   const mobile = window.matchMedia('(max-width: 560px)');
   const shareDialog = document.getElementById('store-share-dialog');
   const openShare = createStoreShare(shareDialog);
+  const shareStore = ({ id, name }) => openShare(
+    { id, name }, pageEventId ? `${storeEventPath(pageEventId)}#map/${id}` : '', '店家',
+  );
   let photoScroll = null;
   const openPhotos = createStorePhotoViewer(document.getElementById('store-photo-viewer'), () => {
     photoScroll = window.scrollY;
@@ -1011,7 +1014,7 @@ export async function mountStores(root) {
   }
 
   function renderStoreDetails(shop) {
-    const card = addWalkRecord(renderStore(shop, openShare, openPhotos, 'article'), shop, true);
+    const card = addWalkRecord(renderStore(shop, shareStore, openPhotos, 'article', undefined, pageEventId), shop, true);
     if (pageEventId === 'xian-zai-tainan' && shop.id === 'letsgolin-service-office') {
       card.querySelector('.store-name').textContent = shop.name;
     }
@@ -1211,7 +1214,14 @@ export async function mountStores(root) {
     if (pendingStoreId) {
       const id = pendingStoreId;
       pendingStoreId = null;
-      map.focusStore(id, undefined, { centerOnly: storeLocateId(location.hash) === id, visitsReady });
+      const focused = map.focusStore(id, undefined, { centerOnly: storeLocateId(location.hash) === id, visitsReady });
+      if (!focused && pageEventId && storeMapId(location.hash) === id) {
+        const shop = matches.find(store => store.id === id && !store.latlng);
+        if (shop) {
+          if (mobile.matches) collapseOnFirstSelection();
+          storeSheet.open(shop);
+        }
+      }
     }
   }
 
@@ -1413,7 +1423,7 @@ export async function mountStores(root) {
 
   function showMore() {
     const batch = listMatches.slice(shown, shown + PAGE_SIZE).map(shop => {
-      const card = renderStore(shop, openShare, openPhotos, 'li', event => {
+      const card = renderStore(shop, shareStore, openPhotos, 'li', event => {
         if ((!shop.independent && mobile.matches) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         cancelAutomaticLocation();
@@ -1425,7 +1435,7 @@ export async function mountStores(root) {
           return;
         }
         if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
-      });
+      }, pageEventId);
       syncListDestination(card.querySelector('.store-name a'));
       return addWalkRecord(card, shop, false);
     });
@@ -1622,7 +1632,15 @@ export async function mountStores(root) {
     pendingStoreId = linkedStoreId();
     if (pendingStoreId) {
       cancelAutomaticLocation();
-      if (!mapMode.disabled) void showMap();
+      if (!mapMode.disabled) {
+        if (pageEventId && storeMapId(location.hash) && eventFilter.selected?.storeIds.has(pendingStoreId)) {
+          search.value = city.value = category.value = '';
+          const group = directory.querySelector('.store-event-group select');
+          if (group) group.value = '';
+          filterStores();
+        }
+        void showMap();
+      }
     }
   });
   listMode.addEventListener('click', showList);

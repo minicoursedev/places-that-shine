@@ -24,12 +24,12 @@ export function createStoreShare(dialog) {
     if (dialog.open && current === generation) status.textContent = message;
   });
 
-  return async ({ id, name }, eventPath = '') => {
+  return async ({ id, name }, eventPath = '', kind = eventPath ? '活動' : '店家') => {
     const current = ++generation;
     const url = new URL(eventPath || storePath(id), location.origin);
-    dialog.dataset.clickPlacement = eventPath ? 'store_event_share' : 'store_share';
+    dialog.dataset.clickPlacement = kind === '活動' ? 'store_event_share' : 'store_share';
     dialog.dataset.clickItem = id;
-    subject = eventPath ? '活動' : '店家';
+    subject = kind;
     title.textContent = `分享${subject}`;
     image.alt = `${subject}連結 QR Code`;
     copy.textContent = `複製${subject}連結`;
