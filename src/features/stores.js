@@ -246,6 +246,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
   }
 
   card.append(summary, actions);
+  if (links.childElementCount) card.append(links);
   if (businessStatusNote) card.append(element('p', 'store-visit-note', businessStatusNote));
   if (openingHours || visitNote || (independent && sourceEpisodes.length)) {
     const details = element('details', 'store-details store-introduction');
@@ -268,7 +269,6 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
     card.append(details);
   }
   if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name, openPhotos, id));
-  if (links.childElementCount) card.append(links);
   if (photos.length) card.append(renderStoreGallery(photos, openPhotos, id));
   return card;
 }
