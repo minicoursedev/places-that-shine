@@ -13686,6 +13686,36 @@
       }
     },
     {
+      "id": "laisang-mianxian-wanhua",
+      "name": "賴桑透抽蚵仔麵線萬華本店",
+      "address": "台北市萬華區大理街93號1樓",
+      "category": "小吃",
+      "latlng": {
+        "lat": 25.0344473,
+        "lng": 121.4984745
+      },
+      "coordinateSource": "https://www.google.com/maps/place/%E8%B3%B4%E6%A1%91%E9%80%8F%E6%8A%BD%E8%9A%B5%E4%BB%94%E9%BA%B5%E7%B7%9A/@25.0344473,121.4984745,17z/data=!3m1!4b1!4m6!3m5!1s0x3442a914de0653fb:0x5e3d6a45b6798711!8m2!3d25.0344473!4d121.4984745!16s%2Fg%2F11fkn1ynh1",
+      "coordinateNote": "Google 地圖商家圖釘：賴桑透抽蚵仔麵線，已核對萬華區大理街93號1樓。",
+      "social": {
+        "facebook": "https://www.facebook.com/laisangtzan93/",
+        "instagram": "https://www.instagram.com/laisangtzan93/"
+      },
+      "sources": [
+        "https://news.ustv.com.tw/food/shop/10450",
+        "https://www.walkerland.com.tw/article/view/355118",
+        "https://tenjo.tw/laisang-zhonghe/"
+      ],
+      "visitNote": "萬華龍山寺附近的麵線店，供應透抽蚵仔麵線與炸物。\n聯絡電話 0986-707-186",
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "phone": "0986-707-186",
+      "openingHours": {
+        "status": "unknown",
+        "text": "營業時間待確認。"
+      }
+    },
+    {
       "id": "laisang-mianxian-zhonghe",
       "name": "賴桑透抽蚵仔麵線中和店",
       "address": "新北市中和區中山路二段306號1樓",
