@@ -16030,6 +16030,36 @@
       "source": "https://page.line.me/ngu6312x",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "mengkepai",
+      "name": "孟克牌磅蛋糕 | Puli",
+      "address": "南投縣埔里鎮蘭陽街86巷10號",
+      "area": "南投縣埔里鎮",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 23.973753742508,
+        "lng": 120.9453387589
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10008-%E8%98%AD%E9%99%BD%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：南投縣埔里鎮鐵山里9鄰蘭陽街86巷10號",
+      "social": {
+        "facebook": "https://www.facebook.com/mengkepai",
+        "instagram": "https://www.instagram.com/mengkepai/",
+        "threads": "https://www.threads.com/@mengkepai"
+      },
+      "visitNote": "文學 漫畫 老物 甜點咖啡店 工咖👌🏼 藝文活動👌🏼 寵物👌🏼 飲品限內用喲！",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/mengkepai/logo.webp?v=62f343b402f43b85",
+        "source": "https://www.facebook.com/mengkepai",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-07",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；孟克牌磅蛋糕 | Puli ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 499 × 500。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
