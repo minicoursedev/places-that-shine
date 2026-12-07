@@ -289,13 +289,40 @@ const structuredData = {
   figure { margin: 0; }
   .store-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; background: #fffaf0; }
   figcaption { margin-top: .4rem; color: var(--muted); }
-  .store-record { display: flex; flex-wrap: wrap; align-items: start; gap: 1rem; margin-top: 1.25rem; }
+  .store-record {
+    --bubble-surface: #fffaf0;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: start;
+    gap: 1rem;
+    max-inline-size: 50rem;
+    margin-block-start: 1.25rem;
+    margin-inline-start: .6rem;
+    padding: clamp(1rem, 3vw, 1.6rem);
+    border: 1px solid var(--line);
+    border-radius: 1.15rem;
+    background: var(--bubble-surface);
+  }
+  .store-record::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 1.45rem;
+    inset-inline-start: -.4rem;
+    width: .72rem;
+    height: .72rem;
+    border: solid var(--line);
+    border-width: 0 0 1px 1px;
+    border-end-start-radius: .12rem;
+    background: var(--bubble-surface);
+    transform: rotate(45deg);
+    pointer-events: none;
+  }
   .store-record-photo-first { display: grid; grid-template-columns: minmax(0, 1fr); }
-  .store-record > div { flex: 1 1 min(20rem, 100%); }
-  .store-byline { margin: 0 0 .4rem; color: var(--muted); font-size: .875rem; font-weight: 700; }
-  blockquote { padding-inline-start: .95rem; border-inline-start: 2px solid var(--line); }
+  .store-record > div { flex: 1 1 min(20rem, 100%); min-width: 0; }
+  .store-byline { margin: 0 0 .45rem; color: var(--accent); font-size: .875rem; font-weight: 700; }
   .store-record a { display: inline-block; margin-top: .6rem; }
-  .store-record > :global(.visit-photo-gallery) { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 1rem; min-width: 0; }
+  .store-record > :global(.visit-photo-gallery) { flex: 1 1 100%; display: flex; flex-wrap: wrap; align-items: start; gap: 1rem; min-width: 0; }
   .store-record > :global(.visit-photo-gallery.is-single) { flex: 0 1 13rem; }
   :global(.visit-photo-thumb) { flex: 0 0 13rem; max-width: 100%; padding: 0; border: 0; border-radius: .4rem; background: transparent; cursor: zoom-in; }
   :global(.visit-photo-thumb img) { display: block; width: 100%; height: auto; border-radius: .4rem; }
