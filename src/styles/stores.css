@@ -1067,6 +1067,9 @@ body:has(.store-map-layout.is-showing-map) > :is(.site-header, .site-footer) {
 .store-category-symbol { fill: none; stroke-width: 1.9; }
 .store-category-status { stroke: #fff; stroke-width: 1; }
 .store-category-pin.is-selected .store-category-outline { fill: #fff4e4; stroke-width: 3; }
+.store-category-pin.has-visit-records .store-category-outline { fill: #f82970; }
+.store-category-pin.has-visit-records .store-category-symbol { stroke: #fff; }
+.store-category-pin.has-visit-records text { fill: #fff; }
 
 .store-portrait-pin { border: 1.5px solid #fff; border-radius: 50%; overflow: hidden; box-shadow: 0 1px 3px #0005; }
 .store-portrait-pin.is-unverified { border-color: #66bb6a; }

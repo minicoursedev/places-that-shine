@@ -309,11 +309,12 @@ function loadAsset(tag, url) {
 
 function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, portraitScale) {
   const artwork = shop.mapMarker;
-  const photo = (largeServiceMarkers || portraitScale) && !stopNumber ? localPhotoUrl(artwork?.image) : null;
+  const photo = (largeServiceMarkers || portraitScale) && !stopNumber && !shop.visitRecords.length ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
   const badgeClass = photo ? (isArtwork && !portraitScale ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
   badge.classList.toggle('is-unverified', shop.verification === false);
+  badge.classList.toggle('has-visit-records', shop.visitRecords.length > 0);
 
   const width = portraitScale ? 34 * portraitScale : photo ? artwork.width : 34;
   const height = portraitScale ? width : photo ? artwork.height : 40;
