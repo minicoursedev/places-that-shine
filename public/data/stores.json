@@ -10506,11 +10506,14 @@
       },
       "social": {
         "facebook": "https://www.facebook.com/ohsnow720/",
-        "website": "https://www.ohsnow.com.tw/"
+        "website": "https://www.ohsnow.com.tw/",
+        "instagram": "https://www.instagram.com/ohsnow720/",
+        "threads": "https://www.threads.com/@im_chunnn"
       },
       "giftStatus": "可能有小物",
       "verification": false,
-      "disabled": false
+      "disabled": false,
+      "visitNote": "首頁"
     },
     {
       "id": "chung-coffee",
