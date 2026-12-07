@@ -16063,6 +16063,31 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "jinboluo-tianmu-brunch",
+      "name": "金菠蘿天母東路早午餐店",
+      "address": "臺北市士林區天福里天母東路8巷27-5號",
+      "area": "臺北市士林區",
+      "category": "正餐",
+      "latlng": {
+        "lat": 25.116932,
+        "lng": 121.5321638
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E9%87%91%E8%8F%A0%E8%98%BF%E5%A4%A9%E6%AF%8D%E6%9D%B1%E8%B7%AF%E6%97%A9%E5%8D%88%E9%A4%90%E5%BA%97&query_place_id=ChIJWa4TsIauQjQRub_8jADv360",
+      "coordinateNote": "Google 地圖商家圖釘：金菠蘿天母東路早午餐店，臺北市士林區天福里天母東路8巷27-5號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "未取得可確認屬於店家的官方個人頁頭像。"
+      }
     }
   ]
 }
