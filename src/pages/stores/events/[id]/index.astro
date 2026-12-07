@@ -8,7 +8,7 @@ export function getStaticPaths() {
 }
 
 const { event } = Astro.props;
-const title = [event.series, event.seo?.title ?? event.name, '發光的店家'].filter(Boolean).join('｜');
+const title = [event.series?.trim(), event.seo?.title ?? event.name, '發光的店家'].filter(Boolean).join('｜');
 const description = event.seo?.description ?? `在「發光的店家」查看「${event.name}」的參與店家、分組與地圖位置。`;
 const canonical = new URL(storeEventPath(event.id), Astro.site);
 const shareImage = new URL('og.png', canonical);

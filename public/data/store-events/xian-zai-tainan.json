@@ -2,12 +2,12 @@
   "id": "xian-zai-tainan",
   "name": "憲在台南美食地圖",
   "showInTrips": true,
-  "series": "台派兇派",
+  "tripHeading": "發光的人",
   "seo": {
     "title": "憲在台南美食地圖",
-    "description": "台派兇派文創之旅：台南立委林俊憲帶你遊台南、吃台南、逛台南，瀏覽「憲在台南」影片介紹的店家與地圖。"
+    "description": "台南立委林俊憲帶你遊台南、吃台南、逛台南，瀏覽「憲在台南」影片介紹的店家與地圖。"
   },
-  "shareImageAlt": "發光的店家｜文創之旅・台派兇派系列。憲在台南美食地圖，台南夜景與主題標題。",
+  "shareImageAlt": "發光的店家｜憲在台南美食地圖。台南夜景與主題標題。",
   "storeFeed": "/data/xian-zai-tainan-stores.json",
   "gameUrl": "/stores/events/xian-zai-tainan/game/",
   "connectMarkers": false,
@@ -202,7 +202,7 @@
     "letsgolin-service-office"
   ],
   "generatedShareImage": true,
-  "shareImageHeader": "發光的店家｜文創之旅・台派兇派",
+  "shareImageHeader": "發光的店家｜文創之旅",
   "shareImageCaption": "遊台南・吃台南・逛台南",
   "portraitMarkers": [
     {

@@ -1,10 +1,13 @@
 {
   "id": "datong-winter-walk",
-  "name": "冬日暖陽大同區台派散散步",
+  "name": "台北-冬日暖陽大同區散散步",
+  "series": "台派兇派",
   "seo": {
-    "title": "冬日暖陽大同區台派散散步",
+    "title": "台北-冬日暖陽大同區散散步",
     "description": "從笑貓咖哩走到岩筆模，跟著原文走訪台北大同區八家店。點選地圖上的各站，閱讀當天的散步紀錄。"
   },
+  "shareImageHeader": "發光的店家｜文創之旅・台派兇派",
+  "shareImageAlt": "發光的店家｜台派兇派系列：台北-冬日暖陽大同區散散步。",
   "introduction": "散步紀錄作者：Sally Yang（@sally.yang.560272）",
   "sourceUrl": "https://www.threads.com/share/JilLJ1Tw5",
   "itineraryFormat": "walk-records",

@@ -33,16 +33,39 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
     const listed = next.filter(event => event.showInTrips !== false);
     if (tripList && (listed.length !== available.length || listed.some((event, i) => event !== available[i]))) {
       available = listed;
-      tripList.replaceChildren(...available.map(event => {
+      const withoutHeading = [];
+      const headingGroups = new Map();
+      for (const event of available) {
+        const series = event.series?.trim();
+        const heading = event.tripHeading?.trim() || (series ? `${series}${series.endsWith('系列') ? '' : '系列'}` : '');
+        if (!heading) {
+          withoutHeading.push(event);
+          continue;
+        }
+        if (!headingGroups.has(heading)) headingGroups.set(heading, []);
+        headingGroups.get(heading).push(event);
+      }
+      const makeRow = event => {
         const row = document.createElement('li');
         const link = document.createElement('a');
         link.href = storeEventPath(event.id);
         link.dataset.clickLabel = '查看店家行程';
         link.dataset.clickItem = event.id;
-        link.textContent = event.name;
+        link.textContent = event.tripLabel?.trim() || event.name;
         row.append(link);
         return row;
-      }));
+      };
+      const rows = withoutHeading.map(makeRow);
+      for (const [headingText, group] of headingGroups) {
+        const heading = document.createElement('li');
+        heading.className = 'store-trips-series';
+        const label = document.createElement('h3');
+        label.textContent = headingText;
+        heading.append(label);
+        const ordered = [...group].sort((a, b) => (a.tripOrder ?? Infinity) - (b.tripOrder ?? Infinity));
+        rows.push(heading, ...ordered.map(makeRow));
+      }
+      tripList.replaceChildren(...rows);
       tripList.hidden = !available.length;
       emptyTrips.hidden = available.length > 0;
     }

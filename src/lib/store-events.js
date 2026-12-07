@@ -9,6 +9,9 @@
  * @property {string} [organizerUrl]
  * @property {string} [sourceUrl]
  * @property {boolean} [showInTrips] Whether the event appears in the cultural trips list.
+ * @property {string} [tripHeading] Optional heading in the trips list, independent of SEO series.
+ * @property {string} [tripLabel] Optional label in the trips list.
+ * @property {number} [tripOrder] Optional order within a trips-list heading.
  * @property {string} [storeFeed] Independent same-origin store catalogue under /data/.
  * @property {string} [gameUrl] Optional game for this event.
  * @property {string[]} [sharedStoreIds] Existing directory stores included alongside an independent catalogue.
