@@ -177,6 +177,8 @@ function createLatestVisitsPanel(mapPanel) {
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId = '') {
   const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
   const card = element(tag, 'store-card');
+  const showEpisodePlayers = eventId === 'xian-zai-tainan' && independent && sourceEpisodes.length > 0;
+  if (showEpisodePlayers) card.classList.add('has-episode-players');
   card.dataset.clickItem = id;
   const summary = element('div', 'store-summary');
   const text = element('div', 'store-text');
@@ -260,7 +262,16 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
     if (independent) sourceEpisodes.forEach(url => {
       const episodeLabel = sourceEpisodeLabels?.[url.searchParams.get('v')];
       const label = typeof episodeLabel === 'string' && episodeLabel.trim() ? episodeLabel : '觀看影片';
-      const link = externalLink(label, url, name);
+      if (showEpisodePlayers) {
+        const player = element('iframe', 'store-episode-player');
+        player.title = label;
+        player.loading = 'lazy';
+        player.src = `https://www.youtube-nocookie.com/embed/${url.searchParams.get('v')}?playsinline=1`;
+        player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        player.allowFullscreen = true;
+        details.append(player);
+      }
+      const link = externalLink(showEpisodePlayers ? '原始連結' : label, url, name);
       link.className = 'store-visit-source';
       const paragraph = element('p', 'store-visit-note');
       paragraph.append(link);
@@ -1042,7 +1053,13 @@ export async function mountStores(root) {
   const filters = element('div', 'store-filters');
   filters.id = 'store-filters';
   filters.append(labelField('縣市', city), labelField('店別', category));
-  controls.append(labelField('搜尋', search), filterToggle, filters);
+  controls.append(labelField('搜尋', search));
+  if (pageEventId === 'xian-zai-tainan') {
+    controls.classList.add('is-search-only');
+    directory.querySelector('.store-category-directory')?.remove();
+  } else {
+    controls.append(filterToggle, filters);
+  }
 
   const feedback = element('p', 'store-feedback');
   feedback.setAttribute('role', 'status');
@@ -1475,7 +1492,9 @@ export async function mountStores(root) {
       && (!category.value || shop.category === category.value)
       && terms.every(term => shop.searchText.includes(term))
     ));
-    feedback.textContent = matches.length ? '' : '找不到符合條件的店家。試試其他店名、地址或篩選條件。';
+    feedback.textContent = matches.length ? '' : pageEventId === 'xian-zai-tainan'
+      ? '找不到符合條件的店家。試試其他店名或地址。'
+      : '找不到符合條件的店家。試試其他店名、地址或篩選條件。';
     renderList();
     mapNeedsRefresh = true;
     preserveMapViewOnRefresh = preserveMapView;
