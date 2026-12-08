@@ -16226,6 +16226,35 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "mur-mur-pasta-taipei",
+      "name": "墨墨義大利麵 mur-mur pasta",
+      "address": "臺北市大安區義村里忠孝東路三段276巷10號",
+      "area": "臺北市大安區",
+      "category": "正餐",
+      "phone": "02-2731-0550",
+      "latlng": {
+        "lat": 25.0410043,
+        "lng": 121.5423863
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%A2%A8%E5%A2%A8%E7%BE%A9%E5%A4%A7%E5%88%A9%E9%BA%B5+mur-mur+pasta&query_place_id=ChIJw2YpDYSrQjQR_YfhXM_d_6k",
+      "coordinateNote": "Google 地圖商家圖釘：墨墨義大利麵 mur-mur pasta，臺北市大安區義村里忠孝東路三段276巷10號",
+      "social": {
+        "facebook": "https://www.facebook.com/murmurpasta/"
+      },
+      "visitNote": "提供義大利麵與飯料理，除了家常款，也用心研究獨創義大利麵。人生一定要碎碎念嘛！搭著義大利麵、下酒美食，生活可以很快樂！",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/mur-mur-pasta-taipei/logo.webp?v=78281ef0e0720a4a",
+        "source": "https://www.facebook.com/murmurpasta/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-08",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；墨墨 mur-mur pasta | Taipei ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
