@@ -285,7 +285,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
         player.allowFullscreen = true;
         details.append(player);
       }
-      const link = externalLink(showEpisodePlayers ? '原始連結' : label, url, name);
+      const link = externalLink(label, url, name);
       link.className = 'store-visit-source';
       const paragraph = element('p', 'store-visit-note');
       paragraph.append(link);
