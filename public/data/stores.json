@@ -2259,6 +2259,7 @@
     },
     {
       "id": "wufei-luwei-wusheng",
+      "disabled": true,
       "name": "五妃魯味 武聖店",
       "address": "台南市中西區武聖路17號",
       "category": "小吃",
