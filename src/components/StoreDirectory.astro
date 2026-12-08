@@ -44,6 +44,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
 <section class="stores-directory directory page-width" aria-labelledby="stores-title">
   <div class="directory-header">
     <h1 id="stores-title" tabindex="-1">{title}</h1>
+    {!event && <p class="store-news"><a href="https://www.threads.com/share/EMgQkIW3r" target="_blank" rel="noopener noreferrer">有獎探店活動進行中 ↗</a></p>}
     {event && !compactControls && <a class="store-events-close" href="/stores/" aria-label="關閉活動，回全部店家">Ⓧ</a>}
     {hasIntroduction && (
       <details data-click-placement="store_event_intro" id="store-event-intro" class:list={['store-event-intro', { 'has-itinerary': event.itinerary?.length }]} open={event.introductionOpen}>
@@ -232,6 +233,9 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
 </script>
 
 <style>
+  .store-news { margin: 0; font-size: .875rem; }
+  .store-news a { color: var(--accent); text-underline-offset: .18em; }
+  .stores-directory:has(#stores-content[data-category]:not([data-category=""])) .store-news { display: none; }
   .store-event-intro {
     flex: 0 0 100%;
     min-width: 0;
