@@ -16306,6 +16306,38 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "yurencafe",
+      "name": "予人咖啡Yurencafe",
+      "address": "台北市文山區景隆街36巷3號",
+      "addressSource": "https://tw.chickpt.com.tw/job-Vj65wNbzN1Py",
+      "addressNote": "徵才資料列為工作地點；Threads 貼文提及文山區萬隆。",
+      "area": "台北市文山區",
+      "category": "咖啡廳",
+      "giftStatus": "可能有小物",
+      "visitNote": "咖啡｜早午餐｜甜點｜咖啡豆零售｜威士忌｜藝術｜公益",
+      "visitNoteSource": "https://www.threads.com/@yurencafe",
+      "social": {
+        "instagram": "https://www.instagram.com/yurencafe/",
+        "threads": "https://www.threads.com/@yurencafe"
+      },
+      "shopPhoto": {
+        "url": "./media/library/yurencafe/logo.webp?v=43e0434289c02a27",
+        "source": "https://www.threads.com/@yurencafe",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 yurencafe 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-08"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 24.998458678855,
+        "lng": 121.54378818453
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%99%AF%E9%9A%86%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：臺北市文山區萬有里11鄰景隆街36巷3號"
     }
   ]
 }
