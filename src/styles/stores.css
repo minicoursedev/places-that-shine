@@ -466,14 +466,33 @@ body:has(.store-map-layout:not(.is-showing-map)) {
 }
 
 .store-visit-entry {
+  --bubble-surface: #fffaf0;
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   gap: .75rem;
-  margin: .3rem 0 .4rem .25rem;
-  padding: .125rem 0 .2rem .8rem;
-  border-left: 2px solid var(--accent);
+  margin: .75rem 0 .4rem .6rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 1.15rem;
+  background: var(--bubble-surface);
   color: var(--ink);
+}
+
+.store-visit-entry::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 1.25rem;
+  inset-inline-start: -.4rem;
+  width: .72rem;
+  height: .72rem;
+  border: solid var(--line);
+  border-width: 0 0 1px 1px;
+  border-end-start-radius: .12rem;
+  background: var(--bubble-surface);
+  transform: rotate(45deg);
+  pointer-events: none;
 }
 
 .store-visit-text { flex: 1; min-width: 0; overflow-wrap: anywhere; }
