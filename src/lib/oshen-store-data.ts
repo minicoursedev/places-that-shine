@@ -41,6 +41,20 @@ function readHttpsUrl(value: unknown) {
   }
 }
 
+function readContactLinks(value: unknown) {
+  const contact = asRecord(value);
+  const links: { label: string; url: URL }[] = [];
+  const email = readText(contact?.email)?.trim();
+  if (email && /^[a-z0-9._+-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i.test(email)) {
+    links.push({ label: 'Email', url: new URL(`mailto:${email}`) });
+  }
+  const line = readHttpsUrl(contact?.line);
+  if (line && !line.port && (line.hostname === 'lin.ee' || line.hostname === 'line.me' || line.hostname.endsWith('.line.me'))) {
+    links.push({ label: 'LINE', url: line });
+  }
+  return links;
+}
+
 function readPhoto(value: unknown, base: URL) {
   const photo = asRecord(value);
   if (!photo || !hasText(photo.url)) return;
@@ -110,6 +124,7 @@ function readStore(value: unknown, base: URL, independent: boolean) {
         && url.pathname === '/watch' && /^[A-Za-z0-9_-]{11}$/.test(url.searchParams.get('v') ?? '')
         ? [url] : [];
     }) : [],
+    contactLinks: readContactLinks(store.contact),
     socialLinks: SOCIALS.flatMap(({ key, label, icon }) => {
       const url = readHttpsUrl(social?.[key]);
       return url ? [{ label, icon, url }] : [];

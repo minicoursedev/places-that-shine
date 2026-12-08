@@ -48,11 +48,12 @@ function externalLink(label, url, name) {
   return link;
 }
 
-function renderStoreGallery(photos, openPhotos, storeId, label = '店家照片') {
+function renderStoreGallery(photos, openPhotos, storeId, label = '店家照片', { inIntroduction = false } = {}) {
+  const viewerPhotos = inIntroduction ? photos.map(photo => ({ ...photo, caption: photo.caption ?? '' })) : photos;
   const gallery = element('section', 'store-gallery');
   gallery.setAttribute('aria-label', label);
   const header = element('div', 'store-gallery-heading');
-  header.append(element('h4', '', label));
+  if (!inIntroduction) header.append(element('h4', '', label));
   const track = element('div', 'store-gallery-track');
 
   for (const [index, photo] of photos.entries()) {
@@ -68,8 +69,10 @@ function renderStoreGallery(photos, openPhotos, storeId, label = '店家照片')
     image.decoding = 'async';
     image.draggable = false;
     image.src = photo.url.href;
-    thumb.append(image, element('span', 'store-gallery-caption', photo.caption ?? photo.alt));
-    thumb.addEventListener('click', () => openPhotos(photos, index, storeId));
+    const caption = viewerPhotos[index].caption ?? photo.alt;
+    thumb.append(image);
+    if (caption) thumb.append(element('span', 'store-gallery-caption', caption));
+    thumb.addEventListener('click', () => openPhotos(viewerPhotos, index, storeId));
     track.append(thumb);
   }
 
@@ -86,7 +89,8 @@ function renderStoreGallery(photos, openPhotos, storeId, label = '店家照片')
     header.append(controls);
   }
 
-  gallery.append(header, track);
+  if (header.childElementCount) gallery.append(header);
+  gallery.append(track);
   return gallery;
 }
 
@@ -175,7 +179,7 @@ function createLatestVisitsPanel(mapPanel) {
 }
 
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId = '') {
-  const { id, name, address, category, serviceType, logo, socialLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
+  const { id, name, address, category, serviceType, logo, socialLinks, contactLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
   const card = element(tag, 'store-card');
   const showEpisodePlayers = eventId === 'xian-zai-tainan' && independent && sourceEpisodes.length > 0;
   if (showEpisodePlayers) card.classList.add('has-episode-players');
@@ -247,13 +251,23 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
     links.append(link);
   }
 
+  for (const { label, url } of contactLinks) {
+    const link = url.protocol === 'mailto:' ? element('a', 'store-link', label) : externalLink(label, url, name);
+    link.href = url.href;
+    link.textContent = label;
+    link.dataset.clickLabel = label;
+    link.classList.add('store-contact-link');
+    links.append(link);
+  }
+
   card.append(summary, actions);
   if (links.childElementCount) card.append(links);
   if (businessStatusNote) card.append(element('p', 'store-visit-note', businessStatusNote));
-  if (openingHours || visitNote || (independent && sourceEpisodes.length)) {
+  if (photos.length || openingHours || visitNote || (independent && sourceEpisodes.length)) {
     const details = element('details', 'store-details store-introduction');
     details.open = true;
     details.append(element('summary', '', '店家簡介'));
+    if (photos.length) details.append(renderStoreGallery(photos, openPhotos, id, '店家照片', { inIntroduction: true }));
     if (openingHours) {
       details.append(element('strong', '', openingHours.label), element('p', 'store-hours', openingHours.text));
       if (openingHours.note) details.append(element('p', 'store-visit-note', openingHours.note));
@@ -280,7 +294,6 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
     card.append(details);
   }
   if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name, openPhotos, id));
-  if (photos.length) card.append(renderStoreGallery(photos, openPhotos, id));
   return card;
 }
 

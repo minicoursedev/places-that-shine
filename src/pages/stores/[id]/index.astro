@@ -17,7 +17,7 @@ export function getStaticPaths() {
 }
 
 const { store } = Astro.props;
-const { name, address, category, serviceType, openingHours, visitNote, socialLinks, latlng } = store;
+const { name, address, category, serviceType, openingHours, visitNote, socialLinks, contactLinks, latlng } = store;
 const directoryUrl = new URL('/stores/', Astro.site);
 const canonical = new URL(storePath(store.id), Astro.site);
 const type = category === '洋流服務站' && serviceType ? `${category}・${serviceType}` : category;
@@ -158,13 +158,17 @@ const structuredData = {
         data-store-share-id={store.id} data-store-share-name={name} hidden>分享店家</button>
       {store.booking && <a href={store.booking.url.href} target="_blank" rel="noopener noreferrer">{store.booking.label}</a>}
       <a class="store-directions" href={directions.href} target="_blank" rel="noopener noreferrer">開啟導航</a>
-      {socialLinks.length > 0 && (
+      {(socialLinks.length > 0 || contactLinks.length > 0) && (
         <div class="store-social-links">
           {socialLinks.map(({ label, icon, url }) => (
             <a class="store-social-link" href={url.href} target="_blank" rel="noopener noreferrer"
               data-click-label={label} aria-label={`${name}的${label}（在新分頁開啟）`} title={label}>
               <img src={`/designers/assets/buttons/${icon}`} width="20" height="20" alt="" />
             </a>
+          ))}
+          {contactLinks.map(({ label, url }) => (
+            <a href={url.href} target={url.protocol === 'https:' ? '_blank' : undefined}
+              rel={url.protocol === 'https:' ? 'noopener noreferrer' : undefined} data-click-label={label}>{label}</a>
           ))}
         </div>
       )}
