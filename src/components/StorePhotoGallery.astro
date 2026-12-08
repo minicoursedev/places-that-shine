@@ -1,28 +1,38 @@
 ---
+interface Photo { src: string; alt?: string; caption?: string }
 interface Props {
-  photos: { src: string; alt: string; caption?: string }[];
+  photos: Photo[];
+  storeId: string;
   inIntro?: boolean;
+  label?: '店家照片' | '探店照片';
 }
 
-const { photos, inIntro = false } = Astro.props;
+const { photos, storeId, inIntro = false, label = '店家照片' } = Astro.props;
 ---
-<div class:list={['store-gallery', { 'in-intro': inIntro }]} id={inIntro ? 'store-photos' : undefined}>
-  {photos.map(photo => (
-    <figure>
-      <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" />
-      {photo.caption && <figcaption>{photo.caption}</figcaption>}
-    </figure>
-  ))}
-</div>
+{photos.length > 0 && (
+  <div class:list={['store-gallery', { 'is-single': photos.length === 1, 'in-intro': inIntro }]}
+    id={inIntro ? 'store-photos' : undefined} data-store-photos data-store-id={storeId} role="group" aria-label={label}>
+    {photos.map(photo => (
+      <figure>
+        <button type="button" data-photo-caption={photo.caption ?? (label === '店家照片' ? '' : undefined)}
+          aria-label={`放大${photo.alt || label}`} aria-haspopup="dialog" aria-controls="store-photo-viewer">
+          <img src={photo.src} alt={photo.alt ?? ''} loading="lazy" decoding="async" draggable="false" />
+        </button>
+        {photo.caption && <figcaption>{photo.caption}</figcaption>}
+      </figure>
+    ))}
+  </div>
+)}
 
 <style>
-  .store-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: 1rem; }
-  figure { margin: 0; }
-  .store-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; background: #fffaf0; }
+  .store-gallery { display: flex; flex-wrap: wrap; align-items: start; gap: 1rem; min-width: 0; }
+  .in-intro { margin-bottom: 1.25rem; }
+  figure { flex: 0 0 13rem; min-width: 0; max-width: 100%; margin: 0; }
+  button { display: block; width: 100%; padding: 0; border: 0; border-radius: .4rem; background: transparent; cursor: zoom-in; }
+  img { display: block; width: 100%; height: auto; border-radius: .4rem; }
   figcaption { margin-top: .4rem; color: var(--muted); }
-  .in-intro { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 1.25rem; }
-  .in-intro img { box-sizing: border-box; aspect-ratio: 3 / 4; }
-  @media (max-width: 540px) {
-    .in-intro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 600px) {
+    .store-gallery:not(.is-single) { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; }
+    .store-gallery:not(.is-single) figure { flex-basis: 80%; scroll-snap-align: start; }
   }
 </style>
