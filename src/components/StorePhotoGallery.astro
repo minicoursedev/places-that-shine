@@ -1,0 +1,28 @@
+---
+interface Props {
+  photos: { src: string; alt: string; caption?: string }[];
+  inIntro?: boolean;
+}
+
+const { photos, inIntro = false } = Astro.props;
+---
+<div class:list={['store-gallery', { 'in-intro': inIntro }]} id={inIntro ? 'store-photos' : undefined}>
+  {photos.map(photo => (
+    <figure>
+      <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" />
+      {photo.caption && <figcaption>{photo.caption}</figcaption>}
+    </figure>
+  ))}
+</div>
+
+<style>
+  .store-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: 1rem; }
+  figure { margin: 0; }
+  .store-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; background: #fffaf0; }
+  figcaption { margin-top: .4rem; color: var(--muted); }
+  .in-intro { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 1.25rem; }
+  .in-intro img { box-sizing: border-box; aspect-ratio: 3 / 4; }
+  @media (max-width: 540px) {
+    .in-intro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>

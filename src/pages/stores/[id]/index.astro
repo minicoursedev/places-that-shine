@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
 import StorePhotoViewer from '../../../components/StorePhotoViewer.astro';
+import StorePhotoGallery from '../../../components/StorePhotoGallery.astro';
 import VisitPhotoGallery from '../../../components/VisitPhotoGallery.astro';
 import SiteLayout from '../../../layouts/SiteLayout.astro';
 import { storeLocatePath } from '../../../lib/oshen-store-links.mjs';
@@ -48,6 +49,7 @@ const photos = store.photos.flatMap(photo => {
   const local = publicPhoto(photo);
   return local ? [local] : [];
 });
+const showPhotosInIntro = store.photosInIntro && photos.length > 0;
 const visits = store.visitRecords.map(record => ({
   ...record,
   photo: publicPhoto(record.photo),
@@ -170,9 +172,10 @@ const structuredData = {
       )}
     </nav>
 
-    {(openingHours || visitNote) && (
+    {(openingHours || visitNote || showPhotosInIntro) && (
       <section class="store-section" aria-labelledby="store-visit">
         <h2 id="store-visit">店家簡介</h2>
+        {showPhotosInIntro && <StorePhotoGallery photos={photos} inIntro />}
         {openingHours && (
           <>
             <h3>{openingHours.label}</h3>
@@ -184,17 +187,10 @@ const structuredData = {
       </section>
     )}
 
-    {photos.length > 0 && (
+    {photos.length > 0 && !showPhotosInIntro && (
       <section class="store-section" aria-labelledby="store-photos">
         <h2 id="store-photos">店家照片</h2>
-        <div class="store-gallery">
-          {photos.map(photo => (
-            <figure>
-              <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" />
-              {photo.caption && <figcaption>{photo.caption}</figcaption>}
-            </figure>
-          ))}
-        </div>
+        <StorePhotoGallery photos={photos} />
       </section>
     )}
 
@@ -285,10 +281,6 @@ const structuredData = {
   h3 { margin: 0 0 .35rem; font-size: 1rem; }
   .store-prose { max-width: 67ch; margin: 0; white-space: pre-line; overflow-wrap: anywhere; line-height: 1.75; }
   .store-prose + .store-prose { margin-top: .9rem; }
-  .store-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(12rem, 100%), 1fr)); gap: 1rem; }
-  figure { margin: 0; }
-  .store-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 1px solid var(--line); border-radius: .4rem; background: #fffaf0; }
-  figcaption { margin-top: .4rem; color: var(--muted); }
   .store-record {
     --bubble-surface: #fffaf0;
     position: relative;
