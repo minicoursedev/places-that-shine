@@ -115,7 +115,6 @@ function readStore(value: unknown, base: URL, independent: boolean) {
       return url ? [{ label, icon, url }] : [];
     }),
     logo: shopPhoto?.status === 'verified' ? readPhoto(shopPhoto, base) : undefined,
-    photosInIntro: store.photosInIntro === true,
     photos: productImages.flatMap(entry => {
       const photo = readPhoto(entry, base);
       return photo ? [{ ...photo, alt: photo.alt ?? `${name}的店家照片` }] : [];

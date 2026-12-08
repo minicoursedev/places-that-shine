@@ -48,7 +48,6 @@ const photos = store.photos.flatMap(photo => {
   const local = publicPhoto(photo);
   return local ? [local] : [];
 });
-const showPhotosInIntro = store.photosInIntro && photos.length > 0;
 const visits = store.visitRecords.map(record => ({
   ...record,
   photo: publicPhoto(record.photo),
@@ -171,10 +170,10 @@ const structuredData = {
       )}
     </nav>
 
-    {(openingHours || visitNote || showPhotosInIntro) && (
+    {(openingHours || visitNote || photos.length > 0) && (
       <section class="store-section" aria-labelledby="store-visit">
         <h2 id="store-visit">店家簡介</h2>
-        {showPhotosInIntro && <StorePhotoGallery photos={photos} storeId={store.id} inIntro />}
+        <StorePhotoGallery photos={photos} storeId={store.id} inIntro />
         {openingHours && (
           <>
             <h3>{openingHours.label}</h3>
@@ -183,13 +182,6 @@ const structuredData = {
           </>
         )}
         {visitNote && <p class="store-prose">{visitNote}</p>}
-      </section>
-    )}
-
-    {photos.length > 0 && !showPhotosInIntro && (
-      <section class="store-section" aria-labelledby="store-photos">
-        <h2 id="store-photos">店家照片</h2>
-        <StorePhotoGallery photos={photos} storeId={store.id} />
       </section>
     )}
 
