@@ -2525,6 +2525,33 @@
     {
       "id": "zhijue-ximen",
       "name": "植蕨 西門店",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "recordedAt": "2026-12-08T11:29:09Z",
+          "url": "https://www.threads.com/@lmanliang/post/Dgr5XUpkppd",
+          "excerpt": "如果讓你點一杯飲料的時間\n你會想點什麼？\n\n我想，我會點一杯葡萄青，無糖微冰\n\n在老闆開始製作做的時候\n走進店裡，淨化一下身心\n\n那麼好喝的茶，你不來一杯嗎？",
+          "photo": {
+            "url": "/media/library/zhijue-ximen/visit-dgr5-01.jpg",
+            "alt": "植蕨西門店門前的鹿角蕨與綠植"
+          },
+          "photos": [
+            {
+              "url": "/media/library/zhijue-ximen/visit-dgr5-02.jpg",
+              "alt": "植蕨西門店內的龜背芋與鹿角蕨"
+            },
+            {
+              "url": "/media/library/zhijue-ximen/visit-dgr5-03.jpg",
+              "alt": "植蕨西門店的櫃台與入口"
+            },
+            {
+              "url": "/media/library/zhijue-ximen/visit-dgr5-04.jpg",
+              "alt": "植蕨西門店入口牆上的鹿角蕨與海報"
+            }
+          ]
+        }
+      ],
       "address": "台南市中西區西門路一段558號",
       "category": "甜點飲料",
       "latlng": {
