@@ -4707,7 +4707,13 @@
         "lat": 22.9938381,
         "lng": 120.1596718
       },
-      "visitNote": "安平店面籌備中，諮詢請先透過官方 LINE 預約。",
+      "visitNote": "偶爾有店長墨魚跟店長屋迪（白）\n我們墨魚（黑）店長很怕生所以如果有遇到她\n請不要跟她互動謝謝～\n\n我們主要承接\n店面規劃與裝修工程\n住宅裝修各類室內工程\n如中古屋翻修、套房改裝、房屋局部裝修工程\n\n服務範圍在臺南、臺中",
+      "productImages": [
+        {
+          "url": "./media/library/jieyuan-interior-design/storefront.webp",
+          "alt": "婕源室內裝修的店面外觀"
+        }
+      ],
       "openingHours": {
         "status": "unknown",
         "text": "營業時間尚未公告。"
@@ -4720,6 +4726,49 @@
         "instagram": "https://www.instagram.com/jieyuan.1928/",
         "threads": "https://www.threads.com/@jieyuan.1928"
       },
+      "visitRecords": [
+        {
+          "author": "婕源室內裝修 JIE YUAN",
+          "source": "Threads",
+          "recordedAt": "2026-12-08T07:36:51Z",
+          "url": "https://www.threads.com/@jieyuan.1928/post/Dgk19QkEufF",
+          "excerpt": "施工前中後作品分享\n台中豐原｜透天美髮店改造完工",
+          "photo": {
+            "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-1.jpg",
+            "alt": "台中豐原美髮店改造作品照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-2.jpg",
+              "alt": "台中豐原美髮店改造作品照片 2"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-3.jpg",
+              "alt": "台中豐原美髮店改造作品照片 3"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-4.jpg",
+              "alt": "台中豐原美髮店改造作品照片 4"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-5.jpg",
+              "alt": "台中豐原美髮店改造作品照片 5"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-6.jpg",
+              "alt": "台中豐原美髮店改造作品照片 6"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-7.jpg",
+              "alt": "台中豐原美髮店改造作品照片 7"
+            },
+            {
+              "url": "/media/library/jieyuan-interior-design/visit-dgk19qkeuff-8.jpg",
+              "alt": "台中豐原美髮店改造作品照片 8"
+            }
+          ]
+        }
+      ],
       "verification": false,
       "verificationNote": "使用者指定收錄；官方 Threads 列出名稱、服務項目及安平籌備地址，Instagram 名稱與聯絡方式相符。"
     },
