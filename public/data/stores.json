@@ -1472,6 +1472,29 @@
     {
       "id": "oh-mo-meow",
       "name": "Oh Mo貓吃",
+      "visitRecords": [
+        {
+          "author": "梁楓",
+          "source": "Threads",
+          "recordedAt": "2026-12-08T11:19:54Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgryG-8kllp",
+          "excerpt": "某闆：哼，我賣正餐，你怎麼把我當甜點？\n我：但是舒芙蕾豪豪吃！\n\n某闆：你！怎麼只吃奶油的！我不認輸！那是我最普通的！\n我：我...白醬意大利麵要做到麵條掛醬，很厚本啊！\n\n某闆：我不認輸！你必需來吃招牌！\n\n呃... 所以，你看，老闆這麼堅持...",
+          "photo": {
+            "url": "/media/library/oh-mo-meow/visit-dgryg-01.jpg",
+            "alt": "店員現煎舒芙蕾"
+          },
+          "photos": [
+            {
+              "url": "/media/library/oh-mo-meow/visit-dgryg-02.jpg",
+              "alt": "蝦義大利麵"
+            },
+            {
+              "url": "/media/library/oh-mo-meow/visit-dgryg-03.jpg",
+              "alt": "珍珠舒芙蕾"
+            }
+          ]
+        }
+      ],
       "address": "台南市安平區永華八街208號",
       "category": "正餐",
       "latlng": {
