@@ -16118,6 +16118,34 @@
         "checkedAt": "",
         "note": "未取得可確認屬於店家的官方個人頁頭像。"
       }
+    },
+    {
+      "id": "ciaoguo-pu",
+      "name": "巧蕎菓舖•車輪餅專賣",
+      "address": "臺南市南區田寮里新興路275號",
+      "area": "臺南市南區",
+      "category": "甜點飲料",
+      "latlng": {
+        "lat": 22.976215,
+        "lng": 120.1925889
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%B7%A7%E8%95%8E%E8%8F%93%E8%88%96%E2%80%A2%E8%BB%8A%E8%BC%AA%E9%A4%85%E5%B0%88%E8%B3%A3&query_place_id=ChIJP-5oZU51bjQRVTrRRXmb3VI",
+      "coordinateNote": "Google 地圖商家圖釘：巧蕎菓舖•車輪餅專賣，臺南市南區田寮里新興路275號",
+      "giftStatus": "可能有小物",
+      "social": {
+        "instagram": "https://www.instagram.com/ciaoguo.pu?xtok=MW8xNWkydDA3ZmV1bA==&utm_source=qr",
+        "threads": "https://www.threads.com/@ciaoguo.pu"
+      },
+      "shopPhoto": {
+        "url": "./media/library/ciaoguo-pu/logo.webp?v=605ed3bc4d125877",
+        "source": "https://www.threads.com/@ciaoguo.pu",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-08",
+        "note": "官方帳號 ciaoguo.pu 的 hd_profile_pic_versions；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 320 × 320。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
