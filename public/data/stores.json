@@ -16181,7 +16181,30 @@
         "lat": 22.990000180336,
         "lng": 120.21008489599
       },
-      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E8%90%AC%E6%98%8C%E8%A1%97.csv"
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E8%90%AC%E6%98%8C%E8%A1%97.csv",
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-09T11:35:26Z",
+          "url": "https://www.threads.com/@lmanliang/post/Dguewg-Evto",
+          "author": "@lmanliang",
+          "source": "Threads",
+          "excerpt": "第一次來的時候，遠遠看\n我一度以為是飲料店\n走近了，發現... 我好像誤會了什麼...\n一農？不像飲料站的名字嗎？\n居然！是一間甜不辣！\n你知道黑輸跟甜不辣差在那嗎？\n不知道對不對\n不止是一個是扁的，一個是圓的\n重點是口感也不一樣\n來一份黑輪，一份甜不辣\n然後在來一碗湯\n這是一個微涼的台南午后\n讓我有小滿足的午后小食",
+          "photo": {
+            "url": "/media/library/yinonfresh-wanchang/visit-Dguewg-Evto-1.webp",
+            "alt": "Threads 貼文照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/yinonfresh-wanchang/visit-Dguewg-Evto-2.webp",
+              "alt": "Threads 貼文照片 2"
+            },
+            {
+              "url": "/media/library/yinonfresh-wanchang/visit-Dguewg-Evto-3.webp",
+              "alt": "Threads 貼文照片 3"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "funna-curry-tainan",
