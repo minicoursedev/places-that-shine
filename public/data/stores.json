@@ -16545,6 +16545,28 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "plantsense-zhongli",
+      "name": "植感花藝",
+      "address": "桃園市中壢區松智二街116號一樓",
+      "addressSource": "https://www.pinkoi.com/product/ZThj4UqV",
+      "area": "桃園市中壢區",
+      "category": "花店",
+      "giftStatus": "可能有小物",
+      "visitNote": "植感，來自於我們對花草的感知能力。我們願意與花草一起感受生活，以花草為生活片刻留下美好的註解。提供生花、乾燥花、不凋花及花藝體驗課程。",
+      "visitNoteSource": "https://www.pinkoi.com/store/plantsense",
+      "social": {
+        "website": "https://www.pinkoi.com/store/plantsense"
+      },
+      "verification": true,
+      "disabled": false,
+      "latlng": {
+        "lat": 24.959240884516,
+        "lng": 121.17197831842
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/68-%E6%9D%BE%E6%99%BA%E4%BA%8C%E8%A1%97.csv",
+      "coordinateNote": "TGOS 門牌資料快照：桃園市中壢區過嶺里14鄰松智二街116號"
     }
   ]
 }
