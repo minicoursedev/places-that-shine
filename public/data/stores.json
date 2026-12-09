@@ -239,7 +239,20 @@
         "instagram": "https://www.instagram.com/jingliang_no.1/"
       },
       "verification": true,
-      "verificationNote": "官方 Facebook 公開洋流飄帶照片，並公告少量小禮物可索取、不保留、每人一個；地址由官方簡介確認。Instagram 連結來自店家介紹文章。"
+      "verificationNote": "官方 Facebook 公開洋流飄帶照片，並公告少量小禮物可索取、不保留、每人一個；地址由官方簡介確認。Instagram 連結來自店家介紹文章。",
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-09T09:58:42Z",
+          "url": "https://www.threads.com/@lmanliang/post/DguQYb1khEa",
+          "author": "@lmanliang",
+          "source": "Threads",
+          "excerpt": "如果你遇事猶豫不定\n想要有時間沉澱\n又想用最無腦的方式解決",
+          "photo": {
+            "url": "/media/library/jingliang-chongde/visit-DguQYb1khEa-1.webp",
+            "alt": "Threads 貼文照片 1"
+          }
+        }
+      ]
     },
     {
       "id": "roar-factory",
