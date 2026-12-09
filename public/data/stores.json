@@ -16567,6 +16567,37 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/68-%E6%9D%BE%E6%99%BA%E4%BA%8C%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：桃園市中壢區過嶺里14鄰松智二街116號"
+    },
+    {
+      "id": "love-more-flowers-chiayi",
+      "name": "💐 Love more Flowers • 愛多花藝 💐",
+      "address": "嘉義市東區南興路303號",
+      "area": "嘉義市東區",
+      "category": "花店",
+      "phone": "0955883500",
+      "latlng": {
+        "lat": 23.466050000913,
+        "lng": 120.45481000357
+      },
+      "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/10020-%E5%8D%97%E8%88%88%E8%B7%AF.csv",
+      "coordinateNote": "TGOS 門牌資料快照：嘉義市東區安寮里13鄰南興路303號",
+      "social": {
+        "facebook": "https://www.facebook.com/LovemoreFlowers",
+        "instagram": "https://www.instagram.com/love_more_flowers/",
+        "threads": "https://www.threads.com/@love_more_flowers"
+      },
+      "giftStatus": "可能有小物",
+      "visitNote": "乾燥花不凋花專賣店，提供訂製花禮，歡迎邀約團體花藝教學。花藝師 Kelly 持有日本 NFD 花藝家協會講師證照。",
+      "shopPhoto": {
+        "url": "./media/library/love-more-flowers-chiayi/logo.webp?v=f4cfdfae03833909",
+        "source": "https://www.threads.com/@love_more_flowers",
+        "platform": "threads",
+        "status": "verified",
+        "checkedAt": "2026-12-10",
+        "note": "官方帳號 love_more_flowers 的 hd_profile_pic_versions"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
