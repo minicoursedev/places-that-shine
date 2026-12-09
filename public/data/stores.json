@@ -16515,6 +16515,36 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/67-%E6%9D%B1%E5%AF%A7%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺南市東區成大里2鄰東寧路西段48號"
+    },
+    {
+      "id": "heaven-bodycare-hsinchu",
+      "name": "Heaven徒手撥筋",
+      "address": "新竹市香山區虎林里虎林街123巷12弄36號",
+      "area": "新竹市香山區",
+      "category": "日常生活",
+      "serviceType": "徒手撥筋",
+      "phone": "0953-471-777",
+      "latlng": {
+        "lat": 24.809309,
+        "lng": 120.940961
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=Heaven%E5%BE%92%E6%89%8B%E6%92%A5%E7%AD%8B&query_place_id=ChIJCRmXfzI1aDQRipQ_NtCRBzU",
+      "coordinateNote": "Google 地圖商家圖釘：Heaven徒手撥筋，新竹市香山區虎林里虎林街123巷12弄36號",
+      "social": {
+        "website": "https://www.poncard.com/Heaven",
+        "facebook": "https://www.facebook.com/HeavenBodycare2018/"
+      },
+      "shopPhoto": {
+        "url": "./media/library/heaven-bodycare-hsinchu/logo.webp?v=17e11fb8d63269ed",
+        "source": "https://www.facebook.com/HeavenBodycare2018/",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-10",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；Heaven徒手撥筋；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
