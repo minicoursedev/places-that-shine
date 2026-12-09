@@ -10097,7 +10097,8 @@
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/master/roads/65-%E6%B0%B8%E5%92%8C%E8%B7%AF.csv",
       "coordinateNote": "OpenStreetMap 查詢未取得可核對的結果。採用標示源自 TGOS 的公開門牌 CSV，取新北市永和區水源里7鄰永和路一段49巷3弄51號所列 X 為經度、Y 為緯度；為門牌定位點，非店家入口實測點。",
       "social": {
-        "instagram": "https://www.instagram.com/cattail0221/"
+        "instagram": "https://www.instagram.com/cattail0221/",
+        "threads": "https://www.threads.com/@cattail0221"
       },
       "shopPhoto": {
         "url": "",
@@ -10110,7 +10111,8 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false,
-      "verificationNote": "使用者指定收錄，店名、地址與 Instagram 依原文保留；依店名中的 bar 沿用酒吧分類。TGOS 門牌資料確認地址的定位，未用作店家在該址營業的獨立證明。已比對名冊（含下架紀錄）的店名、地址及社群帳號，未發現重複。Facebook 與 Threads 未取得可確認的官方帳號，留空。"
+      "verificationNote": "使用者指定收錄，店名、地址與 Instagram 依原文保留；依店名中的 bar 沿用酒吧分類。TGOS 門牌資料確認地址的定位，未用作店家在該址營業的獨立證明。已比對名冊（含下架紀錄）的店名、地址及社群帳號，未發現重複。Facebook 與 Threads 未取得可確認的官方帳號，留空。",
+      "visitNote": "私訊IG預約工作室酒吧，食物去樂華夜市買回來吃\n平日21:00後可預約，假日隨時，無低消無打烊時間\n\n主要以即興條酒為主，也歡迎來詢問各種酒類知識或是純粹來聊天打發時間"
     },
     {
       "id": "haoqi-guoshao",
