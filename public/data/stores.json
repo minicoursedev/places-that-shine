@@ -16453,6 +16453,37 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E6%99%AF%E9%9A%86%E8%A1%97.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市文山區萬有里11鄰景隆街36巷3號"
+    },
+    {
+      "id": "hamu-kissa",
+      "name": "哈姆喫茶hamu kissa",
+      "address": "新北市新莊區中正路514巷25號",
+      "area": "新北市新莊區",
+      "category": "咖啡廳",
+      "phone": "02 2904 2722",
+      "latlng": {
+        "lat": 25.03296736,
+        "lng": 121.43273138
+      },
+      "coordinateSource": "https://kakapengpeng.com/cafe/9534eef8-f92c-4847-8d55-29aa1cdadb9d",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "facebook": "https://www.facebook.com/profile.php?id=61554262585344",
+        "instagram": "https://www.instagram.com/hamu_kissa/",
+        "threads": "https://www.threads.com/@hamu_kissa"
+      },
+      "visitNote": "輔仁大學旁邊的普通咖啡廳，可預訂整模蛋糕。一人作業訊息回覆比較慢，請見諒🙏🙏",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/hamu-kissa/logo.webp?v=0dc5789b45b552ed",
+        "source": "https://www.threads.com/@hamu_kissa",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 hamu_kissa 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-10"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
