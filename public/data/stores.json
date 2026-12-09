@@ -10152,7 +10152,21 @@
       "verification": true,
       "disabled": false,
       "verificationNote": "使用者指定收錄，店名、地址與 Instagram 依原文保留；依店名中的 bar 沿用酒吧分類。TGOS 門牌資料確認地址的定位，未用作店家在該址營業的獨立證明。已比對名冊（含下架紀錄）的店名、地址及社群帳號，未發現重複。Facebook 與 Threads 未取得可確認的官方帳號，留空。",
-      "visitNote": "私訊IG預約工作室酒吧，食物去樂華夜市買回來吃\n平日21:00後可預約，假日隨時，無低消無打烊時間\n\n主要以即興條酒為主，也歡迎來詢問各種酒類知識或是純粹來聊天打發時間"
+      "visitNote": "私訊IG預約工作室酒吧，食物去樂華夜市買回來吃\n平日21:00後可預約，假日隨時，無低消無打烊時間\n\n主要以即興條酒為主，也歡迎來詢問各種酒類知識或是純粹來聊天打發時間",
+      "productImages": [
+        {
+          "url": "/media/library/cattail-bar/discord-f3f5e123371a7758bcab8862b836a76d5b6ccf7ca532cb0a21812d40de657f1f.webp",
+          "alt": "CatTail's bar 的 店家照片 1"
+        },
+        {
+          "url": "/media/library/cattail-bar/discord-b8ede317a467c55403d3676e1540aaaf4d911ec2b1170585c13642bb590c5800.webp",
+          "alt": "CatTail's bar 的 店家照片 2"
+        },
+        {
+          "url": "/media/library/cattail-bar/discord-bb838e9c55dba5f0ee5b035703318facbea22b3ce8ba566cd41b7a6889965113.webp",
+          "alt": "CatTail's bar 的 店家照片 3"
+        }
+      ]
     },
     {
       "id": "haoqi-guoshao",
