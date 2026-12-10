@@ -1111,6 +1111,16 @@ body:has(.store-map-layout.is-showing-map) > :is(.site-header, .site-footer) {
   box-shadow: 0 2px 6px #0003;
 }
 
+.store-map .store-cluster-unvisited {
+  border-color: #161616;
+  color: #161616;
+}
+
+.store-map .store-cluster-visited {
+  background: #f82970;
+  color: #fff;
+}
+
 .store-category-pin svg {
   display: block;
   width: 100%;

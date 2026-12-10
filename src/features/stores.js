@@ -789,7 +789,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
   // Keep service-office pins and clusters below ordinary store markers.
   const serviceMarkerPane = 'store-service-marker-pane';
   map.createPane(serviceMarkerPane).style.zIndex = '590';
-  const createMarkerCluster = (labelText, clusterPane = 'markerPane') => L.markerClusterGroup({
+  const createMarkerCluster = (labelText, className, clusterPane = 'markerPane') => L.markerClusterGroup({
     maxClusterRadius: 45,
     clusterPane,
     disableClusteringAtZoom: event?.disableClusteringAtZoom ?? (connections ? 17 : null),
@@ -802,16 +802,18 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       label.setAttribute('aria-label', `${count} ${labelText}，點擊展開`);
       label.title = `${count} ${labelText}，點擊展開`;
       return new ClickIcon({
-        clickLabel: labelText === '個服務處' ? '展開服務處群組' : '展開店家群組',
-        className: 'store-cluster',
+        clickLabel: `展開${labelText}群組`,
+        className: `store-cluster ${className}`,
         html: label,
         iconSize: [44, 44],
       });
     },
   }).addTo(map);
-  const markers = createMarkerCluster('間店家');
+  const unvisitedMarkers = createMarkerCluster('未探店店家', 'store-cluster-unvisited');
+  const visitedMarkers = createMarkerCluster('已探店店家', 'store-cluster-visited');
   // Service-office portraits share a separate cluster, never with store pins.
-  const serviceMarkers = createMarkerCluster('個服務處', serviceMarkerPane);
+  const serviceMarkers = createMarkerCluster('服務處', 'store-cluster-service', serviceMarkerPane);
+  const clusterGroups = [serviceMarkers, unvisitedMarkers, visitedMarkers];
   const standaloneMarkers = L.featureGroup().addTo(map);
   const standaloneOptions = new Map((event?.standaloneMarkers ?? []).map(({ storeId, scale }) => [storeId, scale]));
   const portraitOptions = new Map((event?.portraitMarkers ?? []).map(({ storeId, scale }) => [storeId, scale]));
@@ -872,7 +874,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (areas.size) scheduleAreaLabels();
     },
     focusStore(id, trigger, { centerOnly = false, visitsReady } = {}) {
-      const marker = [...markers.getLayers(), ...serviceMarkers.getLayers(), ...standaloneMarkers.getLayers()].find(pin => pin.options.storeId === id);
+      const marker = [...clusterGroups.flatMap(group => group.getLayers()), ...standaloneMarkers.getLayers()].find(pin => pin.options.storeId === id);
       if (!marker) return false;
       const center = marker.getLatLng();
       if (centerOnly) {
@@ -883,7 +885,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
           const initialCenter = map.getCenter();
           void visitsReady.then(() => {
             if (container.offsetWidth && !container.classList.contains('has-store-sheet') &&
-                (markers.hasLayer(marker) || serviceMarkers.hasLayer(marker) || standaloneMarkers.hasLayer(marker)) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
+                (clusterGroups.some(group => group.hasLayer(marker)) || standaloneMarkers.hasLayer(marker)) && map.getZoom() === 16 && map.getCenter().equals(initialCenter)) {
               centerView(center, 16, true);
             }
           });
@@ -897,7 +899,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         if (container.offsetWidth) marker.fire('click', { trigger, center });
         return true;
       }
-      const clusterGroup = serviceMarkers.hasLayer(marker) ? serviceMarkers : markers;
+      const clusterGroup = clusterGroups.find(group => group.hasLayer(marker));
+      if (!clusterGroup) return false;
       clusterGroup.zoomToShowLayer(marker, () => {
         if (pendingFocus !== selection) return;
         pendingFocus = null;
@@ -910,13 +913,14 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         ? { center: map.getCenter(), zoom: map.getZoom() }
         : null;
       map.invalidateSize({ pan: false });
-      map.removeLayer(markers);
-      map.removeLayer(serviceMarkers);
-      markers.clearLayers();
-      serviceMarkers.clearLayers();
+      for (const group of clusterGroups) {
+        map.removeLayer(group);
+        group.clearLayers();
+      }
       standaloneMarkers.clearLayers();
       const pins = [];
-      const clusteredPins = [];
+      const unvisitedPins = [];
+      const visitedPins = [];
       const servicePins = [];
       let center;
       for (const shop of stores) {
@@ -968,7 +972,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         pins.push(marker);
         if (standaloneScale) standaloneMarkers.addLayer(marker);
         else if (portraitScale) servicePins.push(marker);
-        else clusteredPins.push(marker);
+        else if (shop.visitRecords.length) visitedPins.push(marker);
+        else unvisitedPins.push(marker);
       }
       if (connections && !hasMapRoute) {
         const positions = new Map(pins.map(pin => [pin.options.storeId, pin.getLatLng()]));
@@ -985,8 +990,10 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
       if (center) centerView(center, 16);
       else if (returnView) map.setView([returnView.lat, returnView.lng], returnView.zoom, { animate: false });
       else if (!previousView) fitMapBounds(overviewBounds, connections ? 19 : 15);
-      markers.addLayers(clusteredPins);
-      markers.addTo(map);
+      unvisitedMarkers.addLayers(unvisitedPins);
+      unvisitedMarkers.addTo(map);
+      visitedMarkers.addLayers(visitedPins);
+      visitedMarkers.addTo(map);
       serviceMarkers.addLayers(servicePins);
       serviceMarkers.addTo(map);
       if (previousView) map.setView(previousView.center, previousView.zoom, { animate: false });
