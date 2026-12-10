@@ -16858,7 +16858,34 @@
         "note": "尚未確認店家官方社群個人檔案頭像。"
       },
       "verification": true,
-      "disabled": false
+      "disabled": false,
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-10T13:17:12Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgxPaGREjiu",
+          "author": "梁楓",
+          "source": "Threads",
+          "excerpt": "我真的只是走出門\n然後就不小心餓了...\n我又不小心的一個羊肉湯\n一個涼拌羊肉\n台南真是一個適合吃的城市(咦？)",
+          "photo": {
+            "url": "/media/library/shi-jing-jiu-mutton-soup/visit-DgxPaGREjiu-1.webp",
+            "alt": "Threads 貼文照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/shi-jing-jiu-mutton-soup/visit-DgxPaGREjiu-2.webp",
+              "alt": "Threads 貼文照片 2"
+            },
+            {
+              "url": "/media/library/shi-jing-jiu-mutton-soup/visit-DgxPaGREjiu-3.webp",
+              "alt": "Threads 貼文照片 3"
+            },
+            {
+              "url": "/media/library/shi-jing-jiu-mutton-soup/visit-DgxPaGREjiu-4.webp",
+              "alt": "Threads 貼文照片 4"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
