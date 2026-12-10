@@ -16767,6 +16767,36 @@
       "giftStatus": "可能有小物",
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "zuibo-fish-soup-tainan",
+      "name": "醉伯鮮魚湯-台南之醉",
+      "address": "臺南市南區田寮里夏林路355號",
+      "area": "臺南市南區",
+      "category": "小吃",
+      "phone": "0900-456-032",
+      "latlng": {
+        "lat": 22.9771606,
+        "lng": 120.1954502
+      },
+      "coordinateSource": "https://woowa.tw/restaurant/6340",
+      "coordinateNote": "店家的公開結構化地點資料",
+      "social": {
+        "instagram": "https://www.instagram.com/jb_tn355/",
+        "threads": "https://www.threads.com/@jb_tn355"
+      },
+      "visitNote": "不敢說是全台南做頂的海產粥，但至少在南區夏林路355號是最厲害的。",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "./media/library/zuibo-fish-soup-tainan/logo.webp?v=279ffbeeef8060ac",
+        "source": "https://www.threads.com/@jb_tn355",
+        "platform": "threads",
+        "status": "verified",
+        "note": "官方帳號 jb_tn355 的 hd_profile_pic_versions",
+        "checkedAt": "2026-12-10"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
