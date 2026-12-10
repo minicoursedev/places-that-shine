@@ -856,7 +856,42 @@
         "instagram": "https://www.instagram.com/ktcafe2011"
       },
       "verification": true,
-      "verificationNote": "供應者在直接回覆索取洋流貼紙的問題時，把甘單咖啡列作可取得地點；是供貨/發放點線索，並非店家自發公告。不得與同串其他留言混接。"
+      "verificationNote": "供應者在直接回覆索取洋流貼紙的問題時，把甘單咖啡列作可取得地點；是供貨/發放點線索，並非店家自發公告。不得與同串其他留言混接。",
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-10T04:06:26Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgwPtCAEvlB",
+          "author": "梁楓",
+          "source": "Threads",
+          "excerpt": "其實我差點找不到門口...\n很不好意思的從外帶窗口問\n「原來門口就旁邊啊！」\n跟著導航到了門口\n其實會有點疑惑... 這？咖啡廳在那？\n一進去，豁然開朗\n原諒我，對咖啡的形容詞有限\n但對一個平常不喝咖啡的人\n會覺得他們的咖啡好喝\n是不是就表示好勵害？\n然後然後，那個檸檬塔...\n嘖嘖嘖....\n喝一口咖啡，配一口檸檬塔\n然後，看著牆上的時鐘...\n時間...就過去了...\n你要不要進來？\n喝口咖啡，放鬆放鬆？",
+          "photo": {
+            "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-1.webp",
+            "alt": "Threads 貼文照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-2.webp",
+              "alt": "Threads 貼文照片 2"
+            },
+            {
+              "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-3.webp",
+              "alt": "Threads 貼文照片 3"
+            },
+            {
+              "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-4.webp",
+              "alt": "Threads 貼文照片 4"
+            },
+            {
+              "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-5.webp",
+              "alt": "Threads 貼文照片 5"
+            },
+            {
+              "url": "/media/library/gandan-cafe/visit-DgwPtCAEvlB-6.webp",
+              "alt": "Threads 貼文照片 6"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "youyu-xinying",
