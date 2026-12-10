@@ -16832,6 +16832,33 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "shi-jing-jiu-mutton-soup",
+      "name": "石精臼羊肉湯",
+      "address": "臺南市中西區赤嵌里民族路二段230號",
+      "area": "臺南市中西區",
+      "category": "小吃",
+      "phone": "06-211-0050",
+      "latlng": {
+        "lat": 22.9972799,
+        "lng": 120.2017535
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E7%B2%BE%E8%87%BC%E7%BE%8A%E8%82%89%E6%B9%AF&query_place_id=ChIJJ-vNcWF2bjQRlJ5Nh_NZgDc",
+      "coordinateNote": "Google 地圖商家圖釘：石精臼羊肉湯，臺南市中西區赤嵌里民族路二段230號",
+      "giftStatus": "可能有小物",
+      "visitNote": "供應清湯羊肉、羊大骨湯、羊腩湯、羊肉炒飯和家常小炒；大骨清湯，只有清湯沒有當歸湯！",
+      "social": {},
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "尚未確認店家官方社群個人檔案頭像。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
