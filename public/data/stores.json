@@ -1375,7 +1375,37 @@
           "photo": {
             "url": "/media/library/south-island-dream/visit-dghweuxkirp.webp",
             "alt": "南島夢遊店外巷弄旁的圓形鏽色南島招牌。"
-          }
+          },
+          "photos": [
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-2.webp",
+              "alt": "南島夢遊 Threads 探店照片 2"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-3.webp",
+              "alt": "南島夢遊 Threads 探店照片 3"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-4.webp",
+              "alt": "南島夢遊 Threads 探店照片 4"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-5.webp",
+              "alt": "南島夢遊 Threads 探店照片 5"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-6.webp",
+              "alt": "南島夢遊 Threads 探店照片 6"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-7.webp",
+              "alt": "南島夢遊 Threads 探店照片 7"
+            },
+            {
+              "url": "/media/library/south-island-dream/visit-dghweuxkirp-8.webp",
+              "alt": "南島夢遊 Threads 探店照片 8"
+            }
+          ]
         }
       ]
     },
