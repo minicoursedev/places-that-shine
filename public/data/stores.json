@@ -17016,6 +17016,39 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "mingger-glasses-yongkang",
+      "name": "明格眼鏡-永康總店",
+      "address": "臺南市永康區埔園里中山路112號",
+      "area": "臺南市永康區",
+      "category": "日常生活",
+      "serviceType": "眼鏡行",
+      "phone": "06-202-6883",
+      "latlng": {
+        "lat": 23.0291229,
+        "lng": 120.256731
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E6%A0%BC%E7%9C%BC%E9%8F%A1-%E6%B0%B8%E5%BA%B7%E7%B8%BD%E5%BA%97&query_place_id=ChIJUUul4MtwbjQRjRvF7SxvNaA",
+      "coordinateNote": "Google 地圖商家圖釘：明格眼鏡-永康總店，臺南市永康區埔園里中山路112號",
+      "source": "https://www.mingger-glasses.com.tw/store/%E6%B0%B8%E5%BA%B7%E7%9C%BC%E9%8F%A1%E8%A1%8C",
+      "giftStatus": "可能有小物",
+      "visitNote": "以 ZEISS 全套數位化設備與完善配鏡流程，帶來精準而舒適的視覺體驗。設有 LINDBERG 店中店，提供鏡框試戴、視覺需求諮詢與個人化驗配。",
+      "social": {
+        "facebook": "https://www.facebook.com/mingger1997",
+        "instagram": "https://www.instagram.com/mingger_glasses",
+        "threads": "https://www.threads.com/@mingger_glasses"
+      },
+      "shopPhoto": {
+        "url": "./media/library/mingger-glasses-yongkang/logo.webp?v=ee592bdbaff06270",
+        "source": "https://www.facebook.com/mingger1997",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-11",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；明格眼鏡-蔡司優視力專家 | Tainan ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 720。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
