@@ -16943,6 +16943,32 @@
           ]
         }
       ]
+    },
+    {
+      "id": "misiqiu-coffee-baking",
+      "name": "蜜思啾 coffee x baking",
+      "address": "臺南市北區永祥里大武街597巷25號",
+      "area": "臺南市北區",
+      "category": "咖啡廳",
+      "phone": "06 281 2871",
+      "latlng": {
+        "lat": 23.018091,
+        "lng": 120.2216054
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%9C%9C%E6%80%9D%E5%95%BE+coffee+x+baking&query_place_id=ChIJ6YYeEQB3bjQRkTOQp7zBQSU",
+      "coordinateNote": "Google 地圖商家圖釘：蜜思啾 coffee x baking，臺南市北區永祥里大武街597巷25號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false,
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.facebook.com/share/16NxTArBSW/",
+        "platform": "facebook",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "Google 地圖商家頁將此連結列為官方網站；個人檔案頭像尚待核對。"
+      }
     }
   ]
 }
