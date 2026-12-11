@@ -2907,7 +2907,34 @@
       },
       "verification": true,
       "visitNote": "以雞豚湯底為主的拉麵店。\n地址：\n台南市東區東寧路42-2號\n營業時間：\n11：30~13：30（最後點餐13：20）\n17：00~21：00（最後點餐20：40）\n固定公休日、一\n特殊節日或臨時公休另行公告",
-      "verificationNote": "使用者指定收錄。官方 Threads 與 Instagram 均名為「激勝」，地址一致為東寧路42-2號；Instagram 自介說明以雞豚湯底為主的拉麵店，分類為正餐。Facebook 分享連結由官方 Threads 個人頁 rel=me 提供，Facebook 頁面目前無法查看內容，未據此補填其他資訊。"
+      "verificationNote": "使用者指定收錄。官方 Threads 與 Instagram 均名為「激勝」，地址一致為東寧路42-2號；Instagram 自介說明以雞豚湯底為主的拉麵店，分類為正餐。Facebook 分享連結由官方 Threads 個人頁 rel=me 提供，Facebook 頁面目前無法查看內容，未據此補填其他資訊。",
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-11T12:57:34Z",
+          "url": "https://www.threads.com/@lmanliang/post/DgzxqrvElZ2",
+          "author": "梁楓",
+          "source": "Threads",
+          "excerpt": "如果你覺得有落寞，有點累\n想要一個人，喝碗熱，吃口麵\n來...\n這裡有很乾淨的角落\n讓你好好的吃一碗拉麵\n讓湯的鮮味清洗一下心靈\n不會有人催你也不會有人趕你\n不止非常好吃的\n非常友善的\n一人食．單人友善餐廳\n--\n插播一下，請務必加點叉燒，謝謝",
+          "photo": {
+            "url": "/media/library/jisheng-ramen/visit-DgzxqrvElZ2-1.webp",
+            "alt": "Threads 貼文照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/jisheng-ramen/visit-DgzxqrvElZ2-2.webp",
+              "alt": "Threads 貼文照片 2"
+            },
+            {
+              "url": "/media/library/jisheng-ramen/visit-DgzxqrvElZ2-3.webp",
+              "alt": "Threads 貼文照片 3"
+            },
+            {
+              "url": "/media/library/jisheng-ramen/visit-DgzxqrvElZ2-4.webp",
+              "alt": "Threads 貼文照片 4"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "no19store",
