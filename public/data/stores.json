@@ -16986,6 +16986,36 @@
         "checkedAt": "",
         "note": "Google 地圖商家頁將此連結列為官方網站；個人檔案頭像尚待核對。"
       }
+    },
+    {
+      "id": "namo-home-tainan",
+      "name": "南無南漫home",
+      "address": "臺南市北區北門里實踐街39巷111號",
+      "area": "臺南市北區",
+      "category": "其它",
+      "serviceType": "共同創作空間",
+      "phone": "0938 875 876",
+      "latlng": {
+        "lat": 23.0173636,
+        "lng": 120.2186387
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%8D%97%E7%84%A1%E5%8D%97%E6%BC%ABhome&query_place_id=ChIJQ0FNHAB3bjQRcqYndOXdiLY",
+      "coordinateNote": "Google 地圖商家圖釘：南無南漫home，臺南市北區北門里實踐街39巷111號",
+      "social": {
+        "instagram": "https://www.instagram.com/southernom111/"
+      },
+      "visitNote": "一群年輕人因為熱愛台南慢步調的生活而相聚，將老宅整理成共同創作空間。在這裡，重視人與人之間真誠交流、手作精神、自然工法以及內在探索。",
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/southernom111/",
+        "platform": "instagram",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "官方網站 https://om-mine.com/ 外連此 Instagram 個人頁；頭像尚未查證。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
