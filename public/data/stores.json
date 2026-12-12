@@ -17197,6 +17197,36 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "pizza-starter-taichung",
+      "name": "有種 𝗣𝗜𝗭𝗭𝗔 𝗦𝗧𝗔𝗥𝗧𝗘𝗥",
+      "address": "臺中市南屯區黎明里干城街145巷15弄4號",
+      "area": "臺中市南屯區",
+      "category": "正餐",
+      "phone": "0972-857-027",
+      "giftStatus": "可能有小物",
+      "latlng": {
+        "lat": 24.1523856,
+        "lng": 120.6298079
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%9C%89%E7%A8%AE+%F0%9D%97%A3%F0%9D%97%9C%F0%9D%97%AD%F0%9D%97%AD%F0%9D%97%94+%F0%9D%97%A6%F0%9D%97%A7%F0%9D%97%94%F0%9D%97%A5%F0%9D%97%A7%F0%9D%97%98%F0%9D%97%A5&query_place_id=ChIJFXy_Zx89aTQRpdu3z0FvDsk",
+      "coordinateNote": "Google 地圖商家圖釘：有種 𝗣𝗜𝗭𝗭𝗔 𝗦𝗧𝗔𝗥𝗧𝗘𝗥，臺中市南屯區黎明里干城街145巷15弄4號",
+      "source": "https://breman7.pixnet.net/blog/posts/5071575033",
+      "social": {
+        "website": "https://linktr.ee/PIZZASTARTER",
+        "facebook": "https://www.facebook.com/pizzastarter"
+      },
+      "shopPhoto": {
+        "url": "./media/library/pizza-starter-taichung/logo.webp?v=4c9bf39229d6f1e4",
+        "source": "https://www.facebook.com/pizzastarter",
+        "platform": "facebook",
+        "status": "verified",
+        "checkedAt": "2026-12-12",
+        "note": "官方帳號 og:url 相符；個人頭像 CDN 路徑；有種 PIZZA Starter | Nantun District ；本站 Logo 最長邊 256 px、完整置中、小圖不放大；來源尺寸 720 × 719。"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
