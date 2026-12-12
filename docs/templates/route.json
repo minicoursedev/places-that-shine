@@ -1,0 +1,14 @@
+{
+  "id": "example-route",
+  "name": "範例散步",
+  "type": "route",
+  "detailMode": "itinerary",
+  "seo": { "title": "範例散步", "description": "依序走訪兩站的行程與散步紀錄。" },
+  "generatedShareImage": true,
+  "shareImageAlt": "範例散步行程",
+  "groups": [{ "name": "第一組", "storeIds": ["example-a", "example-b"] }],
+  "itinerary": [
+    { "item": "第一站", "description": "替換第一站介紹", "storeId": "example-a" },
+    { "item": "第二站", "description": "替換第二站介紹", "storeId": "example-b" }
+  ]
+}

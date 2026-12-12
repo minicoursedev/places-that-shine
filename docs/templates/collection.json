@@ -1,0 +1,10 @@
+{
+  "id": "example-collection",
+  "name": "範例選物",
+  "type": "collection",
+  "detailMode": "standard",
+  "seo": { "title": "範例選物", "description": "按主題瀏覽選物店與店家資訊。" },
+  "generatedShareImage": true,
+  "shareImageAlt": "範例選物店家",
+  "groups": [{ "name": "選物", "storeIds": ["example-a"] }]
+}

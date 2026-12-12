@@ -1,0 +1,11 @@
+{
+  "stores": [{
+    "id": "example-video",
+    "name": "範例影片店家",
+    "addressCountry": "JP",
+    "sourceAddress": { "text": "影片提及、尚未確認的地址" },
+    "sourceEpisodes": ["https://www.youtube.com/watch?v=EXAMPLE0001"],
+    "sourceEpisodeLabels": { "EXAMPLE0001": "第 1 集" },
+    "businessStatus": "unverified"
+  }]
+}

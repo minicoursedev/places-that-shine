@@ -1,0 +1,12 @@
+{
+  "id": "example-map",
+  "name": "範例探店地圖",
+  "type": "map",
+  "detailMode": "video",
+  "storeFeed": "/data/example-stores.json",
+  "introduction": "範例節目收錄的店家與影片",
+  "seo": { "title": "範例探店地圖", "description": "依店名找出節目影片及到訪位置。" },
+  "generatedShareImage": true,
+  "shareImageAlt": "範例探店地圖",
+  "groups": [{ "name": "全部", "storeIds": ["example-video"] }]
+}

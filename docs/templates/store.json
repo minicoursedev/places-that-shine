@@ -1,0 +1,9 @@
+{
+  "id": "example-bookstore",
+  "name": "示範書店",
+  "addressCountry": "TW",
+  "address": "臺北市中正區範例路1號",
+  "category": "書店",
+  "businessStatus": "open",
+  "draft": true
+}
