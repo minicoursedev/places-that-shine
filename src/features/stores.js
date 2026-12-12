@@ -1,3 +1,4 @@
+import { onCardVisible } from './store-profile.js';
 import { eventOptions, independentFeed, mergeCatalogue } from '../lib/store-event-rules.mjs';
 import { readStores } from '../lib/oshen-store-data';
 import { latestVisitPerStore } from '../lib/store-visit-feed.mjs';
@@ -180,7 +181,7 @@ function createLatestVisitsPanel(mapPanel) {
 }
 
 function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, pageEvent) {
-  const { id, name, address, category, serviceType, logo, socialLinks, contactLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
+  const { id, name, address, category, serviceType, independent, sourceEpisodes, sourceAddress } = shop;
   const card = element(tag, 'store-card');
   const showEpisodePlayers = eventOptions(pageEvent).video && independent && sourceEpisodes.length > 0;
   if (showEpisodePlayers) card.classList.add('has-episode-players');
@@ -202,19 +203,6 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, pageEven
   text.append(element('p', 'store-address', address || (sourceAddress ? `影片所列地址（待確認）：${sourceAddress}` : '地址待確認')));
   summary.append(text);
 
-  if (logo) {
-    const img = element('img', 'store-photo');
-    img.alt = '';
-    img.width = 54;
-    img.height = 54;
-    img.loading = 'lazy';
-    img.decoding = 'async';
-    img.referrerPolicy = 'no-referrer';
-    img.addEventListener('error', () => img.remove(), { once: true });
-    img.src = logo.url.href;
-    summary.append(img);
-  }
-
   const actions = element('div', 'store-card-actions');
   if ((!independent || pageEvent) && typeof id === 'string' && id) {
     const share = element('button', 'store-action', '分享');
@@ -225,11 +213,6 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, pageEven
     share.addEventListener('click', () => openShare({ id, name }));
     actions.append(share);
   }
-  if (visitUrl) {
-    const link = externalLink('探店', visitUrl, name);
-    link.className = 'store-action store-visit';
-    actions.append(link);
-  }
   if (address) {
     const directions = new URL('https://www.google.com/maps/dir/');
     directions.searchParams.set('api', '1');
@@ -238,63 +221,88 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, pageEven
     navigation.className = 'store-navigation';
     actions.append(navigation);
   }
-  const links = element('div', 'store-links');
-  for (const { label, icon: file, url } of socialLinks) {
-    const link = externalLink(label, url, name);
-    link.title = label;
-    const icon = element('img');
-    icon.alt = '';
-    icon.width = icon.height = 20;
-    icon.decoding = 'async';
-    icon.loading = 'lazy';
-    icon.src = `/designers/assets/buttons/${file}`;
-    link.replaceChildren(icon);
-    links.append(link);
-  }
-
-  for (const { label, url } of contactLinks) {
-    const link = url.protocol === 'mailto:' ? element('a', 'store-link', label) : externalLink(label, url, name);
-    link.href = url.href;
-    link.textContent = label;
-    link.dataset.clickLabel = label;
-    link.classList.add('store-contact-link');
-    links.append(link);
-  }
-
   card.append(summary, actions);
-  if (links.childElementCount) card.append(links);
-  if (businessStatusNote) card.append(element('p', 'store-visit-note', businessStatusNote));
-  if (photos.length || openingHours || visitNote || (independent && sourceEpisodes.length)) {
-    const details = element('details', 'store-details store-introduction');
-    details.open = true;
-    details.append(element('summary', '', '店家簡介'));
-    if (photos.length) details.append(renderStoreGallery(photos, openPhotos, id, '店家照片', { inIntroduction: true }));
-    if (openingHours) {
-      details.append(element('strong', '', openingHours.label), element('p', 'store-hours', openingHours.text));
-      if (openingHours.note) details.append(element('p', 'store-visit-note', openingHours.note));
+  function appendDetails(details) {
+    const { logo, socialLinks, contactLinks, openingHours, visitNote, visitUrl,
+      visitRecords, photos, sourceEpisodeLabels, businessStatusNote } = details;
+    if (logo) {
+      const img = element('img', 'store-photo');
+      img.alt = '';
+      img.width = 54;
+      img.height = 54;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.referrerPolicy = 'no-referrer';
+      img.addEventListener('error', () => img.remove(), { once: true });
+      img.src = logo.url.href;
+      summary.append(img);
     }
-    if (visitNote) details.append(element('p', 'store-visit-note', visitNote));
-    if (independent) sourceEpisodes.forEach(url => {
-      const episodeLabel = sourceEpisodeLabels?.[url.searchParams.get('v')];
-      const label = typeof episodeLabel === 'string' && episodeLabel.trim() ? episodeLabel : '觀看影片';
-      if (showEpisodePlayers) {
-        const player = element('iframe', 'store-episode-player');
-        player.title = label;
-        player.loading = 'lazy';
-        player.src = `https://www.youtube-nocookie.com/embed/${url.searchParams.get('v')}?playsinline=1`;
-        player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        player.allowFullscreen = true;
-        details.append(player);
-      }
+
+    if (visitUrl) {
+      const link = externalLink('探店', visitUrl, name);
+      link.className = 'store-action store-visit';
+      actions.insertBefore(link, actions.querySelector('.store-navigation'));
+    }
+    const links = element('div', 'store-links');
+    for (const { label, icon: file, url } of socialLinks) {
       const link = externalLink(label, url, name);
-      link.className = 'store-visit-source';
-      const paragraph = element('p', 'store-visit-note');
-      paragraph.append(link);
-      details.append(paragraph);
-    });
-    card.append(details);
+      link.title = label;
+      const icon = element('img');
+      icon.alt = '';
+      icon.width = icon.height = 20;
+      icon.decoding = 'async';
+      icon.loading = 'lazy';
+      icon.src = `/designers/assets/buttons/${file}`;
+      link.replaceChildren(icon);
+      links.append(link);
+    }
+
+    for (const { label, url } of contactLinks) {
+      const link = url.protocol === 'mailto:' ? element('a', 'store-link', label) : externalLink(label, url, name);
+      link.href = url.href;
+      link.textContent = label;
+      link.dataset.clickLabel = label;
+      link.classList.add('store-contact-link');
+      links.append(link);
+    }
+
+    if (links.childElementCount) card.append(links);
+    if (businessStatusNote) card.append(element('p', 'store-visit-note', businessStatusNote));
+    if (photos.length || openingHours || visitNote || (independent && sourceEpisodes.length)) {
+      const details = element('details', 'store-details store-introduction');
+      details.open = true;
+      details.append(element('summary', '', '店家簡介'));
+      if (photos.length) details.append(renderStoreGallery(photos, openPhotos, id, '店家照片', { inIntroduction: true }));
+      if (openingHours) {
+        details.append(element('strong', '', openingHours.label), element('p', 'store-hours', openingHours.text));
+        if (openingHours.note) details.append(element('p', 'store-visit-note', openingHours.note));
+      }
+      if (visitNote) details.append(element('p', 'store-visit-note', visitNote));
+      if (independent) sourceEpisodes.forEach(url => {
+        const episodeLabel = sourceEpisodeLabels?.[url.searchParams.get('v')];
+        const label = typeof episodeLabel === 'string' && episodeLabel.trim() ? episodeLabel : '觀看影片';
+        if (showEpisodePlayers) {
+          const player = element('iframe', 'store-episode-player');
+          player.title = label;
+          player.loading = 'lazy';
+          player.src = `https://www.youtube-nocookie.com/embed/${url.searchParams.get('v')}?playsinline=1`;
+          player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          player.allowFullscreen = true;
+          details.append(player);
+        }
+        const link = externalLink(label, url, name);
+        link.className = 'store-visit-source';
+        const paragraph = element('p', 'store-visit-note');
+        paragraph.append(link);
+        details.append(paragraph);
+      });
+      card.append(details);
+    }
+    if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name, openPhotos, id));
+    if (!independent && tag === 'article') void appendStoreWorkPreview(card);
   }
-  if (visitRecords.length) card.append(renderVisitRecords(visitRecords, name, openPhotos, id));
+  if (independent) appendDetails(shop);
+  else onCardVisible(card, id, appendDetails);
   return card;
 }
 
@@ -334,12 +342,12 @@ function loadAsset(tag, url) {
 
 function createStorePin(ClickIcon, shop, largeServiceMarkers, stopNumber, portraitScale) {
   const artwork = shop.mapMarker;
-  const photo = (largeServiceMarkers || portraitScale) && !stopNumber && !shop.visitRecords.length ? localPhotoUrl(artwork?.image) : null;
+  const photo = (largeServiceMarkers || portraitScale) && !stopNumber && !shop.hasVisits ? localPhotoUrl(artwork?.image) : null;
   const isArtwork = Boolean(photo && artwork.artwork);
   const badgeClass = photo ? (isArtwork && !portraitScale ? 'store-artwork-pin' : 'store-portrait-pin') : 'store-category-pin';
   const badge = element('div', badgeClass);
   badge.classList.toggle('is-unverified', shop.verification === false);
-  badge.classList.toggle('has-visit-records', shop.visitRecords.length > 0);
+  badge.classList.toggle('has-visit-records', shop.hasVisits);
 
   const width = portraitScale ? 34 * portraitScale : photo ? artwork.width : 34;
   const height = portraitScale ? width : photo ? artwork.height : 40;
@@ -973,7 +981,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
         pins.push(marker);
         if (standaloneScale) standaloneMarkers.addLayer(marker);
         else if (portraitScale) servicePins.push(marker);
-        else if (shop.visitRecords.length) visitedPins.push(marker);
+        else if (shop.hasVisits) visitedPins.push(marker);
         else unvisitedPins.push(marker);
       }
       if (connections && !hasMapRoute) {
@@ -1053,7 +1061,6 @@ export async function mountStores(root) {
     if (pageEvent?.plainTitleStoreIds?.includes(shop.id)) {
       card.querySelector('.store-name').textContent = shop.name;
     }
-    if (!shop.independent) void appendStoreWorkPreview(card);
     return card;
   }
 

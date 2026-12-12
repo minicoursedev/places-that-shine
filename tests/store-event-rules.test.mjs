@@ -6,7 +6,7 @@ import { readStores } from '../src/lib/oshen-store-data.ts';
 import { planStoreBuild } from '../scripts/store-build-plan.mjs';
 
 const site = 'https://minicourse.dev';
-const read = path => JSON.parse(readFileSync(new URL('../public/data/' + path, import.meta.url), 'utf8'));
+const read = path => JSON.parse(readFileSync(new URL((path.startsWith('store-events/') ? '../public/data/' : '../data/') + path, import.meta.url), 'utf8'));
 const main = read('stores.json');
 const video = read('store-events/xian-zai-tainan.json');
 

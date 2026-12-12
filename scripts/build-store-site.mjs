@@ -4,11 +4,13 @@ import { constants } from 'node:fs';
 import { copyFile, cp, mkdir, mkdtemp, readFile, readdir, rename, rm, rmdir, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { readStores } from '../src/lib/oshen-store-data.ts';
+import { indexEntry } from '../src/lib/store-public.mjs';
 import { planStoreBuild } from './store-build-plan.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = resolve(root, 'build');
-const catalogue = 'public/data/stores.json';
+const catalogue = 'data/stores.json';
 const storeMedia = /^public\/media\/library\/([a-z0-9-]+)\/[\w.-]+\.(?:avif|gif|jpe?g|png|webp)$/i;
 const git = (...args) => execFileSync('git', args, { cwd: root, maxBuffer: 32 * 1024 * 1024 });
 
@@ -91,12 +93,15 @@ async function removeOutput(site, relative) {
 async function incremental(baseline, baseSha) {
   const inputs = await changedInputs(baseSha);
   const oldData = git('show', `${baseSha}:${catalogue}`);
-  if (!oldData.equals(await readFile(join(baseline, 'data/stores.json')))) {
+  const old = JSON.parse(oldData);
+  const index = Buffer.from(JSON.stringify({ copyright: old.copyright, stores: readStores(old, 'https://minicourse.dev').map(indexEntry) }));
+  if (!index.equals(await readFile(join(baseline, 'data/stores.json')))) {
     throw new Error('Baseline catalogue does not match its commit');
   }
   const data = JSON.parse(await readFile(join(root, catalogue)));
   const changedMediaPaths = inputs.map(input => input.path).filter(path => path !== catalogue);
   const plan = planStoreBuild(JSON.parse(oldData), data, { changedMediaPaths });
+  if (inputs.some(input => input.path === catalogue)) plan.paths.push('/data/stores.json');
   const scratch = await mkdtemp(join(root, '.astro/store-update-'));
   try {
     const partial = join(scratch, 'partial');
@@ -114,6 +119,7 @@ async function incremental(baseline, baseSha) {
       await copyInto(join(partial, relative), join(site, relative));
     }
     for (const { path, deleted } of inputs) {
+      if (path === catalogue) continue;
       const relative = path.slice('public/'.length);
       if (deleted) await removeOutput(site, relative);
       else await copyInto(join(root, path), join(site, relative));

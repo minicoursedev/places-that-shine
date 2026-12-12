@@ -62,7 +62,7 @@ export function planStoreBuild(previousData, currentData, {
   for (const event of events) {
     const path = independentFeed(event);
     if (!path || feeds.has(path)) continue;
-    const raw = JSON.parse(readFileSync(new URL('../public' + path, import.meta.url), 'utf8'));
+    const raw = JSON.parse(readFileSync(new URL('..' + path, import.meta.url), 'utf8'));
     feeds.set(path, readStores(raw, site, { independent: true }));
   }
   const before = outputInputs(previousData, events, site, feeds);

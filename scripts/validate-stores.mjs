@@ -5,7 +5,7 @@ import { readStores } from '../src/lib/oshen-store-data.ts';
 import { STORE_ID } from '../src/lib/oshen-store-links.mjs';
 import { eventMembers, independentFeed } from '../src/lib/store-event-rules.mjs';
 
-const directory = 'public/data';
+const directory = 'data';
 const json = file => JSON.parse(readFileSync(file, 'utf8'));
 const feeds = new Map();
 for (const file of readdirSync(directory).filter(f => /(^|-)stores\.json$/.test(f))) {

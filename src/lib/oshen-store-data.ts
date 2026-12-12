@@ -75,7 +75,7 @@ function readHours(value: unknown) {
   const { status, text } = hours;
   if (status !== 'verified' && status !== 'reference' && status !== 'appointment') return;
   const label = status === 'reference' ? '營業時間（參考）' : '營業時間與預約';
-  return { label, text, note: readText(hours.note) };
+  return { label, status, text, note: readText(hours.note) };
 }
 
 function readCoordinates(value: unknown) {

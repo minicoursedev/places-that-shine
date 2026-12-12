@@ -14,7 +14,7 @@
 1. 新增時選用小寫英數和連字號組成的唯一 id。搜尋既有檔名和 id，避免覆蓋。複製範本後清除範例專屬的日期、人物、網址、遊戲、標記與分享圖設定。
 2. 填寫 id、name、type、detailMode、groups。每一組填 name 和 storeIds。店家 ID 從名冊核對，不要從店名推測。route 預設依群組順序連線，connectMarkers 可覆寫。mapRoute 至少兩點時優先，格式為緯度、經度。
 3. detailMode 可獨立選擇。itinerary 依 itinerary 陣列的 storeId、description 和順序顯示走讀內容。舊欄位 itineraryFormat 保留給既有資料，切換模式請改 detailMode。video 只會為有 sourceEpisodes 的獨立名冊店家產生播放器。plainTitleStoreIds 可列出地圖詳情標題不連到一般店家頁的 ID。
-4. 一般活動沿用 public/data/stores.json。獨立活動用 storeFeed 指向 /data/<名稱>-stores.json，在 public/data/ 放置同名檔案。要加入主名冊店家，需同時列入 sharedStoreIds 與對應群組的 storeIds。相同 ID 以獨立名冊優先。
+4. 一般活動沿用 data/stores.json。獨立活動用 storeFeed 指向 /data/<名稱>-stores.json，在 data/ 放置同名檔案。要加入主名冊店家，需同時列入 sharedStoreIds 與對應群組的 storeIds。相同 ID 以獨立名冊優先。
 5. showInTrips 未指定時，在有效期間預設列入文創之旅。tripHeading 只改清單抬頭。series 只填已確認系列。設定 startsAt 或 endsAt 時使用含時區的日期時間，注意過期活動目前會導回店家首頁並從下次建置的 sitemap 排除。
 6. 填寫 seo.title、seo.description、shareImageAlt。依範本提供 src/assets/store-events/<id>.png 或設定 generatedShareImage、shareImageHeader 與 shareImageCaption。確認標題沒有重複系列名稱。
 

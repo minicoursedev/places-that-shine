@@ -1,4 +1,4 @@
-import storeCatalogue from '../../public/data/stores.json';
+import storeCatalogue from '../../data/stores.json';
 import { readStores } from './oshen-store-data';
 
 export { storePath, storeCity, storeCategoryPath } from './oshen-store-links.mjs';

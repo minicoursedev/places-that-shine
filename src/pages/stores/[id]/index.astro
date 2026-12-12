@@ -1,4 +1,5 @@
 ---
+import { detailEntry } from '../../../lib/store-public.mjs';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import StoreShareDialog from '../../../components/StoreShareDialog.astro';
@@ -135,6 +136,7 @@ const structuredData = {
     <script is:inline type="application/ld+json" set:html={serializeStructuredData(structuredData)} />
   </Fragment>
 
+  <script is:inline type="application/json" data-store-details set:html={serializeStructuredData(detailEntry(store))} />
   <article data-click-placement="store_profile" data-click-item={store.id} class="store-profile page-width" aria-labelledby="shop-name">
     <nav data-click-placement="store_breadcrumb" class="store-breadcrumb" aria-label="麵包屑導覽">
       <a href="/stores/" data-return-to-map><span aria-hidden="true">←</span> 回到地圖</a>

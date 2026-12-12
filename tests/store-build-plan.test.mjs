@@ -27,8 +27,8 @@ test('an hours edit rebuilds only the profile and the time-dependent sitemap', (
   check(plan([first, second], [updated, second]), ['/stores/one/']);
 });
 
-test('a country change rebuilds the profile and existing stores default to TW', () => {
-  check(plan([first, second], [{ ...first, addressCountry: 'JP' }, second]), ['/stores/one/']);
+test('a country change invalidates region-dependent pages and existing stores default to TW', () => {
+  check(plan([first, second], [{ ...first, addressCountry: 'JP' }, second]), ['/stores/one/', '/stores/', dayTrip, '/stores/one/og.webp']);
   check(plan([first, second], [{ ...first, addressCountry: 'TW' }, second]), []);
 });
 
