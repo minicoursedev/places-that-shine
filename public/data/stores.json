@@ -4656,7 +4656,26 @@
       },
       "verification": false,
       "visitNote": "🛎 OPEN 10:30-17:50 \n☎️（03）9534-160\n🍰 甜點依當日限動公告/生日蛋糕預購請參考以下官網\n☕️ 每人低消飲品一杯（甜點不計）\n⏳ 客滿候位限時90分鐘",
-      "verificationNote": "使用者指定收錄的宜蘭暖流・台派市集攤商；是否同意收錄尚未確認。"
+      "verificationNote": "使用者指定收錄的宜蘭暖流・台派市集攤商；是否同意收錄尚未確認。",
+      "visitRecords": [
+        {
+          "recordedAt": "2026-12-12T06:19:26Z",
+          "url": "https://www.threads.com/@ya_ting1007/post/Dg1naKkEsTY",
+          "author": "yaya",
+          "source": "Threads",
+          "excerpt": "終於來大葛瑪蘭帝國啦啦啦\n宜蘭的空氣有自由的味道（？\n好喜歡這間咖啡店☕️ @maslowwalker \n很好拍 也有讓人放鬆的感覺\n開心果巴斯克好吃\n謝謝 @lmanliang 製作/整理的地圖 \n能定位快速找到想去的台派店家\nminicourse.dev",
+          "photo": {
+            "url": "/media/library/yilan-20261107-05/visit-Dg1naKkEsTY-1.webp",
+            "alt": "Threads 貼文照片 1"
+          },
+          "photos": [
+            {
+              "url": "/media/library/yilan-20261107-05/visit-Dg1naKkEsTY-2.webp",
+              "alt": "Threads 貼文照片 2"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "yilan-20261107-07",
