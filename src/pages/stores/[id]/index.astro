@@ -25,7 +25,13 @@ const type = category === '洋流服務站' && serviceType ? `${category}・${se
 const [, postalCode, region, localAddress] = address.match(/^(?:(\d{3,6})\s*)?([\p{Script=Han}]{2}[縣市])(.+)$/u) ?? [];
 const locality = localAddress?.match(region?.endsWith('縣') ? /^[\p{Script=Han}]{1,4}?[鄉鎮市]/u : /^[\p{Script=Han}]{1,4}?區/u)?.[0];
 const area = [region, locality].filter(Boolean).join('');
-const streetAddress = localAddress?.slice(locality?.length ?? 0).trim() || address;
+// Preserve the visible address and historic page title. Only strip confirmed prefixes.
+const addressRegion = store.addressRegion ?? (store.addressCountry === 'TW' ? region : undefined);
+const addressLocality = store.addressLocality ?? (store.addressCountry === 'TW' ? locality : undefined);
+const prefix = (addressRegion ?? '') + (addressLocality ?? '');
+const localLine = store.addressCountry === 'JP' ? address.replace(/^日本(?:〒\d{3}-\d{4}\s*)?/, '') : address.replace(/^\d{3,6}\s*/, '');
+const streetAddress = prefix && localLine.startsWith(prefix) ? localLine.slice(prefix.length).trim() || address : address;
+const zip = store.addressCountry === 'JP' ? address.match(/^日本〒(\d{3}-\d{4})/)?.[1] : postalCode;
 const title = `${name}｜${area ? `${area}${category}` : category}｜發光的店家｜我們的洋流地圖`;
 const summary = [`${name}位於${address}。`, visitNote?.trim() || openingHours?.text.trim()]
   .filter(Boolean).join(' ').replace(/\s+/g, ' ');
@@ -94,9 +100,9 @@ const structuredData = {
         '@type': 'PostalAddress',
         streetAddress,
         addressCountry: store.addressCountry,
-        ...(postalCode ? { postalCode } : {}),
-        ...(region ? { addressRegion: region } : {}),
-        ...(locality ? { addressLocality: locality } : {}),
+        ...(zip ? { postalCode: zip } : {}),
+        addressRegion,
+        addressLocality,
       },
       ...(geo ? { geo } : {}),
       ...(visitNote ? { description: visitNote } : {}),

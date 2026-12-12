@@ -32,3 +32,8 @@ export function eventMembers(event, main, independent) {
   const ids = new Set(event.groups.flatMap(group => group.storeIds));
   return mergeCatalogue(event, main, independent).filter(shop => ids.has(shop.id));
 }
+
+/** @param {string} id */
+export function storeEventPath(id) {
+  return `/stores/events/${encodeURIComponent(id)}/`;
+}

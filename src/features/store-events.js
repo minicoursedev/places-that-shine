@@ -1,17 +1,16 @@
-import { storeEventPath, storeEvents } from '../lib/store-events.js';
+import { storeEventPath } from '../lib/store-event-rules.mjs';
 
-const events = storeEvents.map(event => ({
-  ...event,
-  start: event.startsAt === undefined ? -Infinity : Date.parse(event.startsAt),
-  end: event.endsAt === undefined ? Infinity : Date.parse(event.endsAt),
-  storeIds: new Set(event.groups.flatMap(group => group.storeIds)),
-}));
-
-export function createStoreEventFilter(directory, pageEventId, onChange) {
+export function createStoreEventFilter(directory, pageEventId, storeEvents, onChange) {
+  const events = storeEvents.map(event => ({
+    ...event,
+    start: event.startsAt === undefined ? -Infinity : Date.parse(event.startsAt),
+    end: event.endsAt === undefined ? Infinity : Date.parse(event.endsAt),
+    storeIds: new Set(event.groups?.flatMap(group => group.storeIds)),
+  }));
   const tripList = directory.querySelector('#store-trips-list');
   const emptyTrips = directory.querySelector('#store-trips-empty');
   const groupSelect = directory.querySelector('.store-event-group select');
-  let available = [];
+  let available;
   let selected;
   let timer;
 
@@ -21,7 +20,7 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
     const next = events.filter(event => event.start <= now && now < event.end);
     const url = new URL(location.href);
     const legacyId = url.searchParams.get('event');
-    const nextSelected = next.find(event => event.id === (pageEventId || legacyId));
+    const nextSelected = events.find(event => event.id === (pageEventId || legacyId));
     url.searchParams.delete('event');
     if ((nextSelected?.id || '') !== pageEventId) {
       url.pathname = nextSelected ? storeEventPath(nextSelected.id) : '/stores/';
@@ -30,8 +29,10 @@ export function createStoreEventFilter(directory, pageEventId, onChange) {
     }
     if (legacyId !== null) history.replaceState(history.state, '', url);
     selected = nextSelected;
+    const archived = directory.querySelector('[data-event-archive]');
+    if (archived && selected) archived.hidden = selected.end > now;
     const listed = next.filter(event => event.showInTrips !== false);
-    if (tripList && (listed.length !== available.length || listed.some((event, i) => event !== available[i]))) {
+    if (tripList && (!available || listed.length !== available.length || listed.some((event, i) => event !== available[i]))) {
       available = listed;
       const withoutHeading = [];
       const headingGroups = new Map();

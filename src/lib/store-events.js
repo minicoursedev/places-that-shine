@@ -62,7 +62,4 @@ const files = import.meta.glob('../../public/data/store-events/*.json', { eager:
 /** @type {StoreEvent[]} */
 export const storeEvents = Object.values(files);
 
-/** @param {string} id */
-export function storeEventPath(id) {
-  return `/stores/events/${encodeURIComponent(id)}/`;
-}
+export { storeEventPath } from './store-event-rules.mjs';

@@ -8,7 +8,7 @@ import { eventOptions, independentFeed, mergeCatalogue } from '../lib/store-even
 import { readStores } from '../lib/oshen-store-data';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId } from '../lib/oshen-store-links.mjs';
-import { storeEvents, storeEventPath } from '../lib/store-events.js';
+import { storeEventPath } from '../lib/store-event-rules.mjs';
 import { setFullscreenScroll } from '../../public/js/fullscreen-scroll.js';
 import { createStoreCategoryNavigation, storeCategoryFromPath } from './store-category-navigation.js';
 import { createStoreEventFilter } from './store-events.js';
@@ -21,6 +21,7 @@ const PAGE_SIZE = 12;
 export async function mountStores(root) {
   const directory = root.closest('.stores-directory');
   const pageEventId = root.dataset.eventId || '';
+  const storeEvents = JSON.parse(directory.querySelector('[data-event-data]').textContent);
   const pageEvent = storeEvents.find(event => event.id === pageEventId);
   const options = eventOptions(pageEvent);
   const navigateCategoryPage = createStoreCategoryNavigation(root);
@@ -81,7 +82,7 @@ export async function mountStores(root) {
   city.dataset.clickLabel = '篩選縣市';
   const category = element('select', 'store-input');
   category.dataset.clickLabel = '篩選店別';
-  setOptions(city, '全部縣市', []);
+  setOptions(city, '全部地區', []);
   setOptions(category, '全部店別', []);
   const filterToggle = element('button', 'store-action store-filter-toggle', '篩選');
   filterToggle.type = 'button';
@@ -90,7 +91,7 @@ export async function mountStores(root) {
   filterToggle.setAttribute('aria-expanded', 'false');
   const filters = element('div', 'store-filters');
   filters.id = 'store-filters';
-  filters.append(labelField('縣市', city), labelField('店別', category));
+  filters.append(labelField('地區', city), labelField('店別', category));
   controls.append(labelField('搜尋', search));
   if (options.searchOnly) {
     controls.classList.add('is-search-only');
@@ -210,7 +211,7 @@ export async function mountStores(root) {
   let firstMobileStoreSelected = false;
   rememberMapViewOnClick(directory, 'a[href]', link =>
     showingMap && /^\/stores\/[a-z0-9-]+\/$/.test(link.pathname) ? map?.currentView() : null);
-  const eventFilter = createStoreEventFilter(directory, pageEventId, () => {
+  const eventFilter = createStoreEventFilter(directory, pageEventId, storeEvents, () => {
     cancelAutomaticLocation();
     if (!search.disabled) filterStores();
   });
@@ -459,7 +460,7 @@ export async function mountStores(root) {
         if (stores.some(shop => shop.id === link.dataset.eventStore)) link.dataset.clickDestination = '';
         else delete link.dataset.clickDestination;
       }
-      setOptions(city, '全部縣市', stores.map(shop => shop.city));
+      setOptions(city, '全部地區', stores.map(shop => shop.city));
       setOptions(category, '全部店別', stores.map(shop => shop.category),
         pageEventId ? undefined : value => value ? storeCategoryPath(value) : '/stores/');
       category.value = activeCategory;
