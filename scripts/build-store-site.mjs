@@ -6,11 +6,12 @@ import { dirname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { readStores } from '../src/lib/oshen-store-data.ts';
 import { indexEntry } from '../src/lib/store-public.mjs';
-import { planStoreBuild } from './store-build-plan.mjs';
+import { planSiteUpdate } from './store-build-plan.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = resolve(root, 'build');
 const catalogue = 'data/stores.json';
+const eventInput = /^(?:public\/data\/store-events\/[a-z0-9-]+\.json|data\/[a-z0-9-]+-stores\.json|src\/assets\/store-events\/[a-z0-9-]+\.png)$/;
 const storeMedia = /^public\/media\/library\/([a-z0-9-]+)\/[\w.-]+\.(?:avif|gif|jpe?g|png|webp)$/i;
 const git = (...args) => execFileSync('git', args, { cwd: root, maxBuffer: 32 * 1024 * 1024 });
 
@@ -24,7 +25,7 @@ async function changedInputs(baseSha) {
   for (let i = 0; i < changes.length - 1; i += 2) {
     const path = changes[i + 1];
     const match = storeMedia.exec(path);
-    if (path !== catalogue && (!match || designerIds.has(match[1]))) {
+    if (path !== catalogue && !eventInput.test(path) && (!match || designerIds.has(match[1]))) {
       throw new Error(`Change outside store data: ${path}`);
     }
     // Only regular tracked files can be copied into the published site.
@@ -99,9 +100,8 @@ async function incremental(baseline, baseSha) {
     throw new Error('Baseline catalogue does not match its commit');
   }
   const data = JSON.parse(await readFile(join(root, catalogue)));
-  const changedMediaPaths = inputs.map(input => input.path).filter(path => path !== catalogue);
-  const plan = planStoreBuild(JSON.parse(oldData), data, { changedMediaPaths });
-  if (inputs.some(input => input.path === catalogue)) plan.paths.push('/data/stores.json');
+  const since = Number(git('show', '-s', '--format=%ct', baseSha)) * 1000;
+  const plan = planSiteUpdate(old, data, inputs, since);
   const scratch = await mkdtemp(join(root, '.astro/store-update-'));
   try {
     const partial = join(scratch, 'partial');
@@ -119,7 +119,7 @@ async function incremental(baseline, baseSha) {
       await copyInto(join(partial, relative), join(site, relative));
     }
     for (const { path, deleted } of inputs) {
-      if (path === catalogue) continue;
+      if (!path.startsWith('public/')) continue;
       const relative = path.slice('public/'.length);
       if (deleted) await removeOutput(site, relative);
       else await copyInto(join(root, path), join(site, relative));

@@ -91,3 +91,18 @@ test('records that the public parser ignores add no pages, and ambiguous dynamic
   assert.throws(() => plan([first], [first, first]), /Duplicate store route/);
   assert.throws(() => plan([first], [{ ...first, category: '..' }]), /Cannot incrementally map category/);
 });
+
+test('independent and event edits invalidate HTML, the game, menus and generated feeds', async () => {
+  const { planSiteUpdate } = await import('../scripts/store-build-plan.mjs');
+  const data = { stores: [first] };
+  const plan = planSiteUpdate(data, data, [
+    { path: 'data/xian-zai-tainan-stores.json' },
+    { path: 'public/data/store-events/day-trip.json' },
+    { path: 'public/data/store-events/past.json', deleted: true },
+  ], Date.now(), events);
+  assert.deepEqual(plan.remove, ['/stores/events/past/', '/stores/events/past/og.png']);
+  for (const path of [dayTrip, dayTrip + 'og.png', '/stores/', books, '/data/xian-zai-tainan-stores.json', '/stores/events/xian-zai-tainan/game/']) {
+    assert.ok(plan.paths.includes(path), path);
+  }
+  assert.ok(!plan.paths.includes('/stores/one/'));
+});
