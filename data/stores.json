@@ -17303,6 +17303,36 @@
       },
       "verification": true,
       "disabled": false
+    },
+    {
+      "id": "zhuanjiao-market-beitou",
+      "name": "轉角小市場",
+      "address": "臺北市北投區長安里光明路148-1號",
+      "addressCountry": "TW",
+      "addressRegion": "臺北市",
+      "addressLocality": "北投區",
+      "area": "臺北市北投區",
+      "category": "正餐",
+      "phone": "02 2891 4562",
+      "latlng": {
+        "lat": 25.134363,
+        "lng": 121.5024853
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E8%BD%89%E8%A7%92%E5%B0%8F%E5%B8%82%E5%A0%B4&query_place_id=ChIJK6DAeVCuQjQRaf0HHeCGHfc",
+      "coordinateNote": "Google 地圖商家圖釘：轉角小市場，臺北市北投區長安里光明路148-1號",
+      "source": "https://www.fonfood.com/store/7743112",
+      "social": {},
+      "shopPhoto": {
+        "url": "",
+        "source": "https://facebook.com/%E8%BD%89%E8%A7%92%E5%B0%8F%E5%B8%82%E5%A0%B4-417282151979790/",
+        "platform": "facebook",
+        "status": "unverified",
+        "checkedAt": "",
+        "note": "Google 地圖與 FonFood 將此 Facebook 頁連至本店；個人檔案頭像尚未核對。"
+      },
+      "giftStatus": "可能有小物",
+      "verification": true,
+      "disabled": false
     }
   ]
 }
