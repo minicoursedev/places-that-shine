@@ -79,6 +79,8 @@ jobs:
           echo "STORE_BUILD_BASE_SHA=$BASE_SHA" >> "$GITHUB_ENV"
       - name: Build the site
         run: node scripts/build-store-site.mjs
+      - name: Validate public catalogue, profiles and SEO before upload
+        run: npm run validate:output
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:

@@ -9,6 +9,7 @@ npm ci
 npm run validate
 npm test
 npm run build
+npm run validate:output
 git diff --check
 ```
 

@@ -21,6 +21,6 @@
 ## 資料流
 
 - [公開欄位](../src/lib/store-public.mjs)將一般名冊投影成 /data/stores.json 精簡索引。舊網址維持可用，欄位集合已改變。外部若依賴原始完整 JSON，發布前需通知對方遷移。
-- [店頁](../src/pages/stores/[id]/index.astro)輸出可直接閱讀的 HTML 和經篩選的 data-store-details。地圖只讀取該頁資料區，按可見範圍載入。獨立名冊無詳情頁，沿用原網址並提供公開欄位及影片。
+- [店頁](../src/pages/stores/%5Bid%5D/index.astro)輸出可直接閱讀的 HTML 和經篩選的 data-store-details。地圖只讀取該頁資料區，按可見範圍載入。獨立名冊無詳情頁，沿用原網址並提供公開欄位及影片。
 - [活動設定](../src/lib/store-events.js)供建置讀取。[活動規則](../src/lib/store-event-rules.mjs)處理名冊合併、模式與預設值。瀏覽器只讀頁面內當次需要的設定。
 - src/features/stores.js 協調介面。store-search、store-location、store-map、store-pin、store-sheet、store-cards、store-profile 分別處理搜尋、定位、地圖、標記、面板、卡片與讀取。src/styles/stores.css 依原順序匯入四組 CSS。

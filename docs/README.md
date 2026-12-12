@@ -12,3 +12,5 @@
 | 測試、SEO、建置、部署、復原 | [交付流程](store-release.md) | scripts/、.github/workflows/pages.yml |
 
 每次改完執行 `npm run validate && npm test && git diff --check`，三項都須結束碼 0。接著按交付流程檢查畫面和建置。回報修改的 ID、網址、檔案、驗證結果、尚缺證據及是否已部署。無法確認地址、系列、授權或相同店名是否同一店時保留舊值，列出待確認項目。
+
+本次遷移結果與測試限制見 [1212 驗收紀錄](1212-verification.md)。
