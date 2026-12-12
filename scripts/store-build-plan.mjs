@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { isDeepStrictEqual } from 'node:util';
+import { eventMembers, independentFeed } from '../src/lib/store-event-rules.mjs';
 import { readStores } from '../src/lib/oshen-store-data.ts';
 import { buildStoreVisitFeed } from '../src/lib/store-visit-feed.mjs';
 import { STORE_ID, storeCategoryPath, storeCity, storePath } from '../src/lib/oshen-store-links.mjs';
@@ -11,7 +12,7 @@ function readEvents() {
     .map(name => JSON.parse(readFileSync(new URL(name, directory), 'utf8')));
 }
 
-function outputInputs(data, events, site) {
+function outputInputs(data, events, site, feeds) {
   const stores = readStores(data, site);
   const byCategory = Map.groupBy(stores, store => store.category);
   const categories = [...byCategory.keys()].sort(new Intl.Collator('zh-Hant-TW').compare);
@@ -45,10 +46,9 @@ function outputInputs(data, events, site) {
 
   for (const event of events) {
     if (!STORE_ID.test(event.id)) throw new Error(`Cannot incrementally map event: ${event.id}`);
-    const ids = new Set(event.groups.flatMap(group => group.storeIds));
-    const members = stores.filter(store => ids.has(store.id));
+    const members = eventMembers(event, stores, feeds.get(event.storeFeed));
     const path = `/stores/events/${event.id}/`;
-    routes.set(path, { data: [categories, members.map(directoryRow)] });
+    routes.set(path, { data: [categories, members.map(store => [...directoryRow(store), Boolean(store.latlng)])] });
     routes.set(path + 'og.png', { data: members.length });
   }
   return routes;
@@ -57,8 +57,16 @@ function outputInputs(data, events, site) {
 export function planStoreBuild(previousData, currentData, {
   changedMediaPaths = [], events = readEvents(), site = 'https://minicourse.dev',
 } = {}) {
-  const before = outputInputs(previousData, events, site);
-  const after = outputInputs(currentData, events, site);
+  // Feed file changes already force a full build. Reuse the same feed for both snapshots.
+  const feeds = new Map();
+  for (const event of events) {
+    const path = independentFeed(event);
+    if (!path || feeds.has(path)) continue;
+    const raw = JSON.parse(readFileSync(new URL('../public' + path, import.meta.url), 'utf8'));
+    feeds.set(path, readStores(raw, site, { independent: true }));
+  }
+  const before = outputInputs(previousData, events, site, feeds);
+  const after = outputInputs(currentData, events, site, feeds);
   const media = new Set(changedMediaPaths);
   // The sitemap also depends on the current time because an event may have started or ended.
   const paths = ['/sitemap.xml'];

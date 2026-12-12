@@ -1,5 +1,7 @@
 {
   "id": "tainan-vote-count",
+  "type": "route",
+  "detailMode": "standard",
   "name": "台南開票大串連",
   "startsAt": "2026-11-25T20:29:55+08:00",
   "endsAt": "2026-11-28T19:00:00+08:00",

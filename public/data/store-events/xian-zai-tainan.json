@@ -1,5 +1,8 @@
 {
   "id": "xian-zai-tainan",
+  "type": "map",
+  "detailMode": "video",
+  "plainTitleStoreIds": ["letsgolin-service-office"],
   "name": "憲在台南美食地圖",
   "showInTrips": true,
   "tripHeading": "發光的人",

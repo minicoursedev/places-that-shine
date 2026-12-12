@@ -1,5 +1,7 @@
 {
   "id": "taiwan-souvenirs",
+  "type": "collection",
+  "detailMode": "standard",
   "name": "台派兇派-伴手禮篇",
   "series": "台派兇派",
   "seo": {

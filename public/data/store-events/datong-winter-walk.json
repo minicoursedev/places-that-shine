@@ -1,5 +1,7 @@
 {
   "id": "datong-winter-walk",
+  "type": "route",
+  "detailMode": "itinerary",
   "name": "台北-冬日暖陽大同區散散步",
   "series": "台派兇派",
   "seo": {

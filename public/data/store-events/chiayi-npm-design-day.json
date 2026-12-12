@@ -1,5 +1,7 @@
 {
   "id": "chiayi-npm-design-day",
+  "type": "route",
+  "detailMode": "standard",
   "name": "故宮南院・嘉義設計文創一日遊",
   "compactControls": true,
   "introductionOpen": true,

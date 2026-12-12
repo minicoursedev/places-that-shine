@@ -3,7 +3,7 @@ import { createCanvas, GlobalFonts, loadImage, type SKRSContext2D } from '@napi-
 import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
-import { stores } from '../../../../lib/oshen-stores';
+import { storesForEvent } from '../../../../lib/store-event-members';
 import { storeEvents } from '../../../../lib/store-events.js';
 
 const width = 1200;
@@ -14,12 +14,11 @@ GlobalFonts.registerFromPath(resolve('scripts/fonts/NotoSansTC-Bold.otf'), 'Stor
 
 export function getStaticPaths() {
   return storeEvents.map(event => {
-    const ids = new Set(event.groups.flatMap(group => group.storeIds));
     return {
       params: { id: event.id },
       props: {
         name: event.name,
-        count: stores.filter(store => ids.has(store.id)).length,
+        count: storesForEvent(event).length,
         generatedShareImage: event.generatedShareImage,
         shareImageHeader: event.shareImageHeader,
         shareImageCaption: event.shareImageCaption,

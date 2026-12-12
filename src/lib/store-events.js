@@ -1,5 +1,8 @@
 /**
  * @typedef {Object} StoreEvent
+ * @property {'route' | 'map' | 'collection'} type
+ * @property {'standard' | 'video' | 'itinerary'} detailMode
+ * @property {string[]} [plainTitleStoreIds] Show plain titles in map details for these members.
  * @property {string} id
  * @property {string} name
  * @property {string} [series]

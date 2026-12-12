@@ -2,7 +2,8 @@
 import StoreShareDialog from './StoreShareDialog.astro';
 import StorePhotoViewer from './StorePhotoViewer.astro';
 import { categories, stores, storeCategoryPath, storeCity, storePath } from '../lib/oshen-stores';
-import { readStores } from '../lib/oshen-store-data';
+import { storesForEvent } from '../lib/store-event-members';
+import { eventOptions } from '../lib/store-event-rules.mjs';
 import type { StoreEvent } from '../lib/store-events.js';
 import '../../public/css/fullscreen-scroll.css';
 import '../styles/stores.css';
@@ -12,24 +13,16 @@ interface Props { category?: string; event?: StoreEvent }
 const { category, event } = Astro.props;
 const title = event?.name || category || '發光的店家';
 const description = '發光的店家整理台灣各地的小店與生活服務，可搜尋店家並查看到訪資訊與地圖位置。';
-const isWalk = event?.itineraryFormat === 'walk-records';
+const isWalk = eventOptions(event).walk;
 const compactControls = event?.compactControls === true;
 const hasIntroduction = event && (event.organizerUrl || event.introduction || event.sourceUrl || event.person || event.itinerary?.length);
 const hasGroups = event && event.groups.length > 1;
 const showIntroductionToggle = compactControls && !!hasIntroduction;
-const eventStores = event && new Set(event.groups.flatMap(group => group.storeIds));
-const independentCatalogues = import.meta.glob('../../public/data/*-stores.json', { eager: true, import: 'default' });
-const independentPath = event?.storeFeed?.replace(/^\/data\//, '../../public/data/');
-const independentCatalogue = independentPath && independentCatalogues[independentPath];
-if (event?.storeFeed && !independentCatalogue) throw new Error(`找不到獨立店家資料：${event.storeFeed}`);
+const independentCatalogue = Boolean(event?.storeFeed);
 const sharedStoreIds = new Set(event?.sharedStoreIds ?? []);
-const independentStores = independentCatalogue ? readStores(independentCatalogue, Astro.site?.href ?? import.meta.env.SITE, { independent: true }) : [];
-const independentStoreIds = new Set(independentStores.map(store => store.id));
-const directoryStores = independentCatalogue
-  ? [...independentStores, ...stores.filter(store => sharedStoreIds.has(store.id) && !independentStoreIds.has(store.id))]
-  : stores;
+const directoryStores = event ? storesForEvent(event) : stores;
 const compareText = new Intl.Collator('zh-Hant-TW').compare;
-const categoryStores = directoryStores.filter(store => (!category || store.category === category) && (!eventStores || eventStores.has(store.id)))
+const categoryStores = directoryStores.filter(store => (!category || store.category === category))
   .sort((a, b) => compareText(a.name, b.name));
 const byCity = new Map<string, (typeof stores)[number][]>();
 for (const store of categoryStores) {

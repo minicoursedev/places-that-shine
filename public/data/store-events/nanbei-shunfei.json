@@ -1,5 +1,7 @@
 {
   "id": "nanbei-shunfei",
+  "type": "collection",
+  "detailMode": "standard",
   "name": "台南-南北順妃",
   "disableClusteringAtZoom": 0,
   "organizerUrl": "https://www.threads.com/@xillinna.daily",

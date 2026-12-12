@@ -1,8 +1,9 @@
+import { eventOptions, independentFeed, mergeCatalogue } from '../lib/store-event-rules.mjs';
 import { readStores } from '../lib/oshen-store-data';
 import { latestVisitPerStore } from '../lib/store-visit-feed.mjs';
 import { rememberMapViewOnClick, takeMapView } from './store-map-return.js';
 import { storeCategoryPath, storeCity, storeLocateId, storeMapCenterParam, storeMapId, storePath } from '../lib/oshen-store-links.mjs';
-import { storeEventPath } from '../lib/store-events.js';
+import { storeEvents, storeEventPath } from '../lib/store-events.js';
 import { setFullscreenScroll } from '../../public/js/fullscreen-scroll.js';
 import { createStoreCategoryNavigation, storeCategoryFromPath } from './store-category-navigation.js';
 import { storeCategoryIcon } from './store-marker-icons.js';
@@ -178,10 +179,10 @@ function createLatestVisitsPanel(mapPanel) {
   };
 }
 
-function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId = '') {
+function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, pageEvent) {
   const { id, name, address, category, serviceType, logo, socialLinks, contactLinks, openingHours, visitNote, visitUrl, visitRecords, photos, independent, sourceEpisodes, sourceEpisodeLabels, sourceAddress, businessStatusNote } = shop;
   const card = element(tag, 'store-card');
-  const showEpisodePlayers = eventId === 'xian-zai-tainan' && independent && sourceEpisodes.length > 0;
+  const showEpisodePlayers = eventOptions(pageEvent).video && independent && sourceEpisodes.length > 0;
   if (showEpisodePlayers) card.classList.add('has-episode-players');
   card.dataset.clickItem = id;
   const summary = element('div', 'store-summary');
@@ -215,7 +216,7 @@ function renderStore(shop, openShare, openPhotos, tag = 'li', onSelect, eventId 
   }
 
   const actions = element('div', 'store-card-actions');
-  if ((!independent || eventId) && typeof id === 'string' && id) {
+  if ((!independent || pageEvent) && typeof id === 'string' && id) {
     const share = element('button', 'store-action', '分享');
     share.type = 'button';
     share.setAttribute('aria-label', '分享店家');
@@ -664,7 +665,7 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
   }
   const mapRoute = event?.mapRoute ?? [];
   const hasMapRoute = mapRoute.length > 1;
-  const connectedGroups = !hasMapRoute && event?.connectMarkers ? event.groups : [];
+  const connectedGroups = !hasMapRoute && eventOptions(event).connect ? event.groups : [];
   const connections = hasMapRoute || connectedGroups.length ? L.polyline(mapRoute, {
     color: '#9a451e', weight: 4, opacity: .95, dashArray: hasMapRoute ? undefined : '7 6',
     interactive: false,
@@ -1004,6 +1005,8 @@ async function createStoreMap(container, layout, message, sortCenterButton, shee
 export async function mountStores(root) {
   const directory = root.closest('.stores-directory');
   const pageEventId = root.dataset.eventId || '';
+  const pageEvent = storeEvents.find(event => event.id === pageEventId);
+  const options = eventOptions(pageEvent);
   const navigateCategoryPage = createStoreCategoryNavigation(root);
   const initialCategory = root.dataset.category || '';
   let activeCategory = initialCategory;
@@ -1046,8 +1049,8 @@ export async function mountStores(root) {
   }
 
   function renderStoreDetails(shop) {
-    const card = addWalkRecord(renderStore(shop, shareStore, openPhotos, 'article', undefined, pageEventId), shop, true);
-    if (pageEventId === 'xian-zai-tainan' && shop.id === 'letsgolin-service-office') {
+    const card = addWalkRecord(renderStore(shop, shareStore, openPhotos, 'article', undefined, pageEvent), shop, true);
+    if (pageEvent?.plainTitleStoreIds?.includes(shop.id)) {
       card.querySelector('.store-name').textContent = shop.name;
     }
     if (!shop.independent) void appendStoreWorkPreview(card);
@@ -1074,7 +1077,7 @@ export async function mountStores(root) {
   filters.id = 'store-filters';
   filters.append(labelField('縣市', city), labelField('店別', category));
   controls.append(labelField('搜尋', search));
-  if (pageEventId === 'xian-zai-tainan') {
+  if (options.searchOnly) {
     controls.classList.add('is-search-only');
     directory.querySelector('.store-category-directory')?.remove();
   } else {
@@ -1209,7 +1212,7 @@ export async function mountStores(root) {
     toolbar.classList.add('has-independent-store-feed');
     toolbar.append(independentMode);
   }
-  const walkStops = walk?.itineraryFormat === 'walk-records' && walk.itinerary?.length
+  const walkStops = options.walk && walk?.itinerary?.length
     ? new Map(walk.itinerary.map(({ storeId, description }, index) => [storeId, { number: index + 1, description }]))
     : null;
   sortCenterButton.hidden = Boolean(walkStops);
@@ -1345,7 +1348,7 @@ export async function mountStores(root) {
 
   function maybeLocateAutomatically() {
     if (automaticLocation !== 'waiting' || locating || !map || !showingMap || mapElement.hidden || document.hidden
-      || (pageEventId && pageEventId !== 'xian-zai-tainan') || linkedStoreId() || locationPermission?.state !== 'granted') return;
+      || !options.autoLocate || linkedStoreId() || locationPermission?.state !== 'granted') return;
     automaticLocation = 'pending';
     locateMe(true);
   }
@@ -1473,7 +1476,7 @@ export async function mountStores(root) {
           return;
         }
         if (!map?.focusStore(shop.id, trigger)) storeSheet.open(shop, undefined, undefined, trigger);
-      }, pageEventId);
+      }, pageEvent);
       syncListDestination(card.querySelector('.store-name a'));
       return addWalkRecord(card, shop, false);
     });
@@ -1512,7 +1515,7 @@ export async function mountStores(root) {
       && (!category.value || shop.category === category.value)
       && terms.every(term => shop.searchText.includes(term))
     ));
-    feedback.textContent = matches.length ? '' : pageEventId === 'xian-zai-tainan'
+    feedback.textContent = matches.length ? '' : options.searchOnly
       ? '找不到符合條件的店家。試試其他店名或地址。'
       : '找不到符合條件的店家。試試其他店名、地址或篩選條件。';
     renderList();
@@ -1544,22 +1547,18 @@ export async function mountStores(root) {
     retry.hidden = true;
     feedback.textContent = '正在載入店家資料…';
     try {
-      const feed = eventFilter.selected?.storeFeed;
-      const independent = typeof feed === 'string' && /^\/data\/[a-z0-9-]+-stores\.json$/.test(feed);
-      if (feed && !independent) throw new Error('獨立店家資料路徑不正確');
+      const feed = independentFeed(pageEvent);
+      const independent = Boolean(feed);
       const response = await fetch(independent ? feed : STORE_FEED, { cache: 'no-cache' });
       if (!response.ok) throw new Error(`店家資料回傳 ${response.status}`);
       const catalogueStores = readStores(await response.json(), location.origin, { independent });
-      const sharedIds = independent ? new Set(eventFilter.selected?.sharedStoreIds ?? []) : new Set();
-      let sharedStores = [];
-      if (sharedIds.size) {
+      let main = catalogueStores;
+      if (independent && pageEvent.sharedStoreIds?.length) {
         const sharedResponse = await fetch(STORE_FEED, { cache: 'no-cache' });
         if (!sharedResponse.ok) throw new Error(`店家資料回傳 ${sharedResponse.status}`);
-        const existingIds = new Set(catalogueStores.map(shop => shop.id));
-        sharedStores = readStores(await sharedResponse.json(), location.origin)
-          .filter(shop => sharedIds.has(shop.id) && !existingIds.has(shop.id));
+        main = readStores(await sharedResponse.json(), location.origin);
       }
-      stores = [...catalogueStores, ...sharedStores].map(shop => {
+      stores = mergeCatalogue(pageEvent, main, catalogueStores).map(shop => {
         const address = normalize(shop.address);
         return {
           ...shop,
