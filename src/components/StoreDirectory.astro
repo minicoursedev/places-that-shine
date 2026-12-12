@@ -206,7 +206,7 @@ const itineraryPlaceId = (row: number, place: number) => `store-itinerary-place-
   </noscript>}
   {category && (
     <details class="store-static-directory" data-click-placement="store_category_list">
-      <summary>{category}清單（{categoryStores.length} 家）</summary>
+      <summary>{category}清單</summary>
       <ul class="store-results" aria-label={`${category}清單`}>
         {categoryStores.map(store => (
           <li class="store-card" data-shop-id={store.id} data-click-item={store.id}>
