@@ -26,7 +26,7 @@ const categoryStores = directoryStores.filter(store => (!category || store.categ
   .sort((a, b) => compareText(a.name, b.name));
 const byCity = new Map<string, (typeof stores)[number][]>();
 for (const store of categoryStores) {
-  const city = storeCity(store.address) || '其他地區';
+  const city = storeCity(store.address, store) || '其他地區';
   if (!byCity.has(city)) byCity.set(city, []);
   byCity.get(city)!.push(store);
 }

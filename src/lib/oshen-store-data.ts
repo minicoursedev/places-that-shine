@@ -89,7 +89,7 @@ function readCoordinates(value: unknown) {
 
 function readStore(value: unknown, base: URL, independent: boolean) {
   const store = asRecord(value);
-  if (!store || store.disabled === true) return;
+  if (!store || store.disabled === true || store.draft === true) return;
 
   const { id, name, address, category } = store;
   if (typeof id !== 'string' || !STORE_ID.test(id) || !hasText(name)) return;
@@ -107,6 +107,9 @@ function readStore(value: unknown, base: URL, independent: boolean) {
     id, name, address: readText(address) ?? '', category: readText(category) ?? '', independent,
     addressCountry: typeof store.addressCountry === 'string' && /^[A-Z]{2}$/.test(store.addressCountry)
       ? store.addressCountry : 'TW',
+    addressRegion: readText(store.addressRegion),
+    addressLocality: readText(store.addressLocality),
+    hasVisits: store.hasVisits === true || visitRecords.length > 0,
     serviceType: readText(store.serviceType),
     latlng: readCoordinates(store.latlng),
     mapMarker: store.mapMarker,
@@ -116,7 +119,8 @@ function readStore(value: unknown, base: URL, independent: boolean) {
     visitUrl: readHttpsUrl(store.visitUrl),
     booking: bookingLabel && bookingUrl ? { label: bookingLabel, url: bookingUrl } : undefined,
     sourceAddress: independent ? readText(asRecord(store.sourceAddress)?.text) : undefined,
-    businessStatusNote: independent ? readText(store.businessStatusNote) : undefined,
+    businessStatusNote: readText(store.businessStatusNote)
+      ?? (store.businessStatus === 'closed' ? '永久歇業' : store.businessStatus === 'paused' ? '暫停營業' : undefined),
     sourceEpisodeLabels: independent ? asRecord(store.sourceEpisodeLabels) : undefined,
     sourceEpisodes: independent && Array.isArray(store.sourceEpisodes) ? store.sourceEpisodes.flatMap(value => {
       const url = readHttpsUrl(value);

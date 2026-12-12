@@ -15399,6 +15399,8 @@
       "id": "iam-hotel-osaka",
       "name": "IAM HOTEL",
       "address": "日本〒542-0074 大阪府大阪市中央区千日前1丁目5−13",
+      "addressRegion": "大阪府",
+      "addressLocality": "大阪市",
       "addressCountry": "JP",
       "category": "其它",
       "serviceType": "飯店",
@@ -15432,6 +15434,8 @@
       "id": "maruko-cafe-osaka",
       "name": "MARUKO CAFE",
       "address": "日本〒542-0081 大阪府大阪市中央区南船場2丁目7−6 セレニテ心斎橋グランデ 1F",
+      "addressRegion": "大阪府",
+      "addressLocality": "大阪市",
       "addressCountry": "JP",
       "category": "咖啡廳",
       "latlng": {
@@ -15518,6 +15522,8 @@
       "id": "lee-taiwan-yatai-honten",
       "name": "李さんの台湾名物屋台 本店",
       "address": "日本愛知県名古屋市中区大須３丁目３５−１０",
+      "addressRegion": "愛知県",
+      "addressLocality": "名古屋市",
       "addressCountry": "JP",
       "category": "小吃",
       "latlng": {
@@ -15550,6 +15556,8 @@
       "id": "lee-taiwan-yatai-banshoji",
       "name": "李さんの台湾名物屋台 万松寺通り店",
       "address": "日本愛知県名古屋市中区大須３丁目２９−２２",
+      "addressRegion": "愛知県",
+      "addressLocality": "名古屋市",
       "addressCountry": "JP",
       "category": "小吃",
       "latlng": {
@@ -15582,6 +15590,8 @@
       "id": "lee-taiwan-yatai-shintenchi",
       "name": "李さんの台湾名物屋台 新天地通店",
       "address": "日本愛知県名古屋市中区大須３丁目３０−９３",
+      "addressRegion": "愛知県",
+      "addressLocality": "名古屋市",
       "addressCountry": "JP",
       "category": "小吃",
       "latlng": {
@@ -15614,6 +15624,8 @@
       "id": "chuka-seitaigo-higashinakano",
       "name": "中華 西太后",
       "address": "日本東京都中野区東中野１丁目５８−８ タキカワ東中野ビル",
+      "addressRegion": "東京都",
+      "addressLocality": "中野区",
       "addressCountry": "JP",
       "category": "正餐",
       "latlng": {
@@ -15631,6 +15643,8 @@
       "id": "shinchinmi-ikebukuro",
       "name": "新珍味",
       "address": "日本東京都豊島区西池袋１丁目２３−４ １F",
+      "addressRegion": "東京都",
+      "addressLocality": "豊島区",
       "addressCountry": "JP",
       "category": "正餐",
       "latlng": {
@@ -15653,6 +15667,8 @@
       "id": "iff-coffee-roastery-aoyama",
       "name": "iff coffee roastery aoyama",
       "address": "日本東京都港区南青山４丁目５−８",
+      "addressRegion": "東京都",
+      "addressLocality": "港区",
       "addressCountry": "JP",
       "category": "咖啡廳",
       "latlng": {
@@ -15684,6 +15700,8 @@
       "id": "the-arte-clinic",
       "name": "The Arte Clinic（ジ・アルテクリニック）",
       "address": "日本東京都新宿区西新宿５丁目５−１ ザ・パークハウス西新宿タワー60 2階",
+      "addressRegion": "東京都",
+      "addressLocality": "新宿区",
       "addressCountry": "JP",
       "category": "日常生活",
       "latlng": {
@@ -16026,6 +16044,7 @@
     },
     {
       "id": "oh-snow-xinyi-eca751924b",
+      "draft": true,
       "phone": "02-2765-9701",
       "sources": [
         "https://www.google.com/maps/search/?api=1&query=Oh+Snow+%E7%B6%B2%E7%BE%8E%E6%97%97%E8%89%A6%E5%BA%97&query_place_id=ChIJIXB02larQjQRkEgkON5-QYc"
@@ -17162,6 +17181,7 @@
     },
     {
       "id": "aiyu-yu-xiancao-yonghe-5c159f849d",
+      "draft": true,
       "name": "愛玉羽仙草 原愛來愛玉 新店民族店",
       "address": "新北市永和區民生里民生路17號",
       "latlng": {

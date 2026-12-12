@@ -149,6 +149,7 @@ const structuredData = {
         {logo && <img class="store-logo" src={logo.src} width="144" height="144" alt={`${name}的頭像`} decoding="async" />}
       </div>
       <p class="store-address">{address}</p>
+      {store.businessStatusNote && <p class="store-visit-note">{store.businessStatusNote}</p>}
     </header>
 
     <nav class="store-actions" aria-label="店家連結">

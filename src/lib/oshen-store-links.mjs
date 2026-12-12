@@ -29,6 +29,8 @@ function idFromHash(hash, prefix) {
 export const storeMapId = hash => idFromHash(hash, MAP_HASH_PREFIX);
 export const storeLocateId = hash => idFromHash(hash, LOCATE_HASH_PREFIX);
 
-export function storeCity(address) {
+export function storeCity(address, store) {
+  if (store?.addressRegion) return store.addressRegion.normalize('NFKC').replaceAll('台', '臺').trim();
+  if (store?.addressCountry && store.addressCountry !== 'TW') return '';
   return address.normalize('NFKC').replaceAll('台', '臺').trim().match(CITY_PREFIX)?.[1] || '';
 }

@@ -76,7 +76,7 @@ export const GET: APIRoute = async ({ props }) => {
   drawName(ctx, store.name, image ? imageLeft - inset - 44 : width - 2 * inset);
   ctx.font = 'bold 34px "Store Card"';
   ctx.fillStyle = '#66584b';
-  ctx.fillText([storeCity(store.address), store.category].filter(Boolean).join(' · '), inset, 535);
+  ctx.fillText([storeCity(store.address, store), store.category].filter(Boolean).join(' · '), inset, 535);
 
   return new Response(new Uint8Array(await canvas.encode('webp', 90)), {
     headers: { 'Content-Type': 'image/webp' },

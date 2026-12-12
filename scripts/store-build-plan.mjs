@@ -17,7 +17,7 @@ function outputInputs(data, events, site, feeds) {
   const byCategory = Map.groupBy(stores, store => store.category);
   const categories = [...byCategory.keys()].sort(new Intl.Collator('zh-Hant-TW').compare);
   const routes = new Map();
-  const directoryRow = store => [store.id, store.name, storeCity(store.address)];
+  const directoryRow = store => [store.id, store.name, storeCity(store.address, store)];
   routes.set('/stores/', { data: [categories, stores.map(directoryRow)] });
   routes.set('/data/store-visits.json', { data: buildStoreVisitFeed(stores) });
 
@@ -39,7 +39,7 @@ function outputInputs(data, events, site, feeds) {
     const visitPhotos = store.visitRecords.filter(record => record.photo).map(record => 'public' + record.photo.url.pathname);
     routes.set(path, { data: store, media: [...sharePhotos, ...visitPhotos] });
     routes.set(path + 'og.webp', {
-      data: [store.name, store.category, storeCity(store.address), sharePhotos],
+      data: [store.name, store.category, storeCity(store.address, store), sharePhotos],
       media: sharePhotos,
     });
   }

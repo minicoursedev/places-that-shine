@@ -1562,7 +1562,7 @@ export async function mountStores(root) {
         const address = normalize(shop.address);
         return {
           ...shop,
-          city: storeCity(shop.address),
+          city: storeCity(shop.address, shop),
           searchText: `${normalize(shop.name)} ${address}`,
         };
       });
