@@ -17256,6 +17256,33 @@
       },
       "coordinateSource": "https://raw.githubusercontent.com/zhengda/taiwan-address-data/1e95dee43859a8bb5f1fb588cd46784e3fa6a935/roads/63-%E9%95%B7%E5%AE%89%E8%A5%BF%E8%B7%AF.csv",
       "coordinateNote": "TGOS 門牌資料快照：臺北市大同區建功里13鄰長安西路145巷16號"
+    },
+    {
+      "id": "chhun-hok-cafe",
+      "name": "春福 Chhun Hok Café",
+      "address": "高雄市鹽埕區新樂里鹽埕街36巷3號",
+      "area": "高雄市鹽埕區",
+      "category": "咖啡廳",
+      "giftStatus": "可能有小物",
+      "latlng": {
+        "lat": 22.6253541,
+        "lng": 120.2835382
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%98%A5%E7%A6%8F+Chhun+Hok+Caf%C3%A9&query_place_id=ChIJz2VTDAAFbjQRR7syjcM_JIk",
+      "coordinateNote": "Google 地圖商家圖釘：春福 Chhun Hok Café，高雄市鹽埕區新樂里鹽埕街36巷3號",
+      "social": {
+        "instagram": "https://www.instagram.com/chhun_hok/"
+      },
+      "shopPhoto": {
+        "url": "",
+        "source": "https://www.instagram.com/chhun_hok/",
+        "platform": "instagram",
+        "status": "pending",
+        "checkedAt": "",
+        "note": "班班美食生活圈將此帳號列為店家 IG；頭像尚未驗證。來源：https://benlife.tw/chhun-hok-cafe/"
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
