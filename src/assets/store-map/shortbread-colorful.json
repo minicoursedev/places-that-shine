@@ -4,7 +4,6 @@
   "metadata": {
     "license": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
-  "glyphs": "https://vector.openstreetmap.org/styles/shortbread/fonts/{fontstack}/{range}.pbf",
   "sprite": [
     {
       "id": "basics",
@@ -17459,7 +17458,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -17628,7 +17627,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -17713,7 +17712,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -17796,7 +17795,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -17929,7 +17928,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -18012,7 +18011,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -18093,7 +18092,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "icon-image": [
           "match",
@@ -18172,7 +18171,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ]
       },
       "paint": {
@@ -18237,7 +18236,7 @@
         "symbol-placement": "point",
         "icon-optional": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ]
       },
       "paint": {
@@ -18669,7 +18668,7 @@
       "layout": {
         "text-field": "{housenumber}",
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "point",
         "text-anchor": "center",
@@ -18708,7 +18707,8 @@
       "layout": {
         "text-field": "{ref}",
         "text-font": [
-          "noto_sans_bold"
+          "Noto Sans Bold",
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18757,7 +18757,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18802,7 +18802,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18847,7 +18847,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18892,7 +18892,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18937,7 +18937,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -18982,7 +18982,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -19027,7 +19027,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -19072,7 +19072,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -19117,7 +19117,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "symbol-placement": "line",
         "text-anchor": "center",
@@ -19187,7 +19187,7 @@
         "symbol-avoid-edges": true,
         "icon-image": "basics:marking-arrow",
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ]
       },
       "minzoom": 16,
@@ -19270,7 +19270,7 @@
         "symbol-avoid-edges": true,
         "icon-image": "basics:marking-arrow",
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ]
       },
       "minzoom": 16,
@@ -19342,7 +19342,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19392,7 +19392,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19459,7 +19459,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19526,7 +19526,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19602,7 +19602,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19662,7 +19662,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19719,7 +19719,7 @@
         "symbol-placement": "point",
         "icon-keep-upright": true,
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": 10,
         "icon-anchor": "bottom",
@@ -19766,7 +19766,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -19817,7 +19817,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -19868,7 +19868,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -19923,7 +19923,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -19977,7 +19977,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -20031,7 +20031,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -20080,7 +20080,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-transform": "uppercase",
         "text-anchor": "top",
@@ -20142,7 +20142,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -20196,7 +20196,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -20250,7 +20250,7 @@
           ]
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-size": {
           "stops": [
@@ -20310,7 +20310,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-transform": "uppercase",
         "text-anchor": "top",
@@ -20386,7 +20386,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-transform": "uppercase",
         "text-anchor": "top",
@@ -20454,7 +20454,7 @@
           "name"
         ],
         "text-font": [
-          "noto_sans_regular"
+          "system-ui"
         ],
         "text-transform": "uppercase",
         "text-anchor": "top",

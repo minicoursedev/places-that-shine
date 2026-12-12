@@ -13,11 +13,14 @@ function withoutIconProperties(properties = {}) {
   return Object.fromEntries(Object.entries(properties).filter(([name]) => !name.startsWith('icon-')));
 }
 
-function hidePointIcons(layer) {
-  const layout = layer.layout;
-  if (layer.type !== 'symbol' || !layout?.['icon-image'] || (layout['symbol-placement'] ?? 'point') !== 'point') {
-    return [layer];
+function withoutSprites(layer) {
+  // Keep the base fill colour and opacity, without the overlaid texture.
+  if (layer.paint?.['fill-pattern']) {
+    const { 'fill-pattern': pattern, ...paint } = layer.paint;
+    return [{ ...layer, paint }];
   }
+  const layout = layer.layout;
+  if (layer.type !== 'symbol' || !layout?.['icon-image']) return [layer];
   if (!layout['text-field']) return [];
   const textLayout = withoutIconProperties(layout);
   delete textLayout['text-optional'];
@@ -25,16 +28,18 @@ function hidePointIcons(layer) {
 }
 
 export function addStoreBasemap(map, onUnavailable, onLoad) {
+  // MapLibre fetches a declared sprite atlas even when no layer uses it.
+  const { sprite, layers: baseLayers, ...style } = baseStyle;
   const visibleLandUse = ['!', ['in', ['get', 'kind'], ['literal', HIDDEN_LAND_USES]]];
-  const layers = baseStyle.layers
+  const layers = baseLayers
     .filter(layer => layer.type !== 'symbol' || !HIDDEN_PLACE_SYMBOL_SOURCES.has(layer['source-layer']))
-    .flatMap(hidePointIcons)
+    .flatMap(withoutSprites)
     .map(layer => {
       if (layer.type !== 'fill' || layer['source-layer'] !== 'land') return layer;
       return { ...layer, filter: layer.filter ? ['all', layer.filter, visibleLandUse] : visibleLandUse };
     });
 
-  const layer = maplibreGL({ style: { ...baseStyle, layers }, prefetchZoomDelta: 0 });
+  const layer = maplibreGL({ style: { ...style, layers }, prefetchZoomDelta: 0 });
   const removeLayer = layer.onRemove;
   // WebGL can fail before the adapter creates its MapLibre map.
   layer.onRemove = function (leafletMap) {
