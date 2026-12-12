@@ -17171,6 +17171,32 @@
       "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E6%84%9B%E7%8E%89%E7%BE%BD%E4%BB%99%E8%8D%89+%E5%8E%9F%E6%84%9B%E4%BE%86%E6%84%9B%E7%8E%89+%E6%96%B0%E5%BA%97%E6%B0%91%E6%97%8F%E5%BA%97&query_place_id=ChIJn010Y_cBaDQRlE6rKamoJDY",
       "coordinateNote": "Google 地圖商家圖釘：愛玉羽仙草 原愛來愛玉 新店民族店，新北市永和區民生里民生路17號",
       "verification": true
+    },
+    {
+      "id": "bamingcha-xinzhuang",
+      "name": "八茗茶🌿純茗手作🍊 新莊總店",
+      "address": "新北市新莊區榮和里中華路一段8號",
+      "area": "新北市新莊區",
+      "category": "甜點飲料",
+      "phone": "02 2992 9817",
+      "latlng": {
+        "lat": 25.0369627,
+        "lng": 121.4521333
+      },
+      "coordinateSource": "https://www.google.com/maps/search/?api=1&query=%E5%85%AB%E8%8C%97%E8%8C%B6%F0%9F%8C%BF%E7%B4%94%E8%8C%97%E6%89%8B%E4%BD%9C%F0%9F%8D%8A+%E6%96%B0%E8%8E%8A%E7%B8%BD%E5%BA%97&query_place_id=ChIJQVTIR6WpQjQRiz8vFFR5h1A",
+      "coordinateNote": "Google 地圖商家圖釘：八茗茶🌿純茗手作🍊 新莊總店，新北市新莊區榮和里中華路一段8號",
+      "social": {},
+      "giftStatus": "可能有小物",
+      "shopPhoto": {
+        "url": "",
+        "source": "",
+        "platform": "",
+        "status": "",
+        "checkedAt": "",
+        "note": ""
+      },
+      "verification": true,
+      "disabled": false
     }
   ]
 }
